@@ -72,6 +72,46 @@ Dataset IDs of the Adaptive Data runs behind the final dataset, newest last.
 | `ng_fix14` | Hausa, Nigeria | `77e4dcf9-9ba0-4799-8464-9af94394809a` |
 | `english_fix14` | English | `a4137d88-f742-448d-87dd-826a29658346` |
 | `english_fix15` | English | `99b64bd2-e7c1-4337-82c6-10321a684831` |
+| `ng_fix21` | Hausa, Nigeria | `1d472d2b-7904-46aa-b32d-5aa9f93be625` |
+| `bd_fix21` | Bengali, Bangladesh | `8997d103-3d66-4cff-a6d9-a41caad5ac97` |
+| `in_fix21` | Bengali, India | `914410a8-49a2-4419-b79c-64a3bd4e513c` |
+| `ng_fix22` | Hausa, Nigeria | `9e9a94f9-c2fe-4dab-8058-2319a1d71b4a` |
+| `in_fix22` | Bengali, India | `66fe35e0-3288-47e4-a3d6-bb3c1f09e622` |
+| `ng_fix23` | Hausa, Nigeria | `3c7a3422-d057-4a2f-a7f4-45415ad568a4` |
+| `in_fix23` | Bengali, India | `5ddd1bc0-553c-484b-a5e9-cba30bb14cd7` |
+| `ng_fix24` | Hausa, Nigeria | `7f29affe-3028-42bd-b7ef-a4ac5db20cc3` |
+| `in_fix24` | Bengali, India | `2a9983c9-0564-4975-a3a4-3d39244c22d2` |
+| `ng_fix25` | Hausa, Nigeria | `44da31f4-9ee1-4d20-8a83-50e246361f1c` |
+| `in_fix25` | Bengali, India | `480517aa-8ecd-4636-9ffb-651a0a0464c1` |
+| `in_fix26` | Bengali, India | `05f94fd1-96cc-4128-81e0-43adf3da97d5` |
+| `ng_fix26` | Hausa, Nigeria | `b195b70a-52a7-4ecf-b4e7-2ade219db545` |
+| `ng_fix27` | Hausa, Nigeria | `b94bff45-01df-44c9-9623-ef31d286a9e6` |
+| `ng_fix28` | Hausa, Nigeria | `f8b57adc-1f20-465b-a9bb-c651ddf7c58b` |
+| `ng_fix29` | Hausa, Nigeria | `88d64cf3-7f62-44ab-9ff9-25553f7b6fb3` |
+| `ng_fix30` | Hausa, Nigeria | `82e90274-2d62-4271-ba61-b2b1d47aa058` |
+| `ng_fix31` | Hausa, Nigeria | `b46220a7-34ff-4a20-97a0-9a1a25f83fc4` |
+| `ng_fix32` | Hausa, Nigeria | `ae165d6c-74c8-453f-ab55-e8ded6ab884a` |
+| `ng_fix33` | Hausa, Nigeria | `e984857b-2d3e-490b-82a3-144d2320f358` |
+| `ng_fix34` | Hausa, Nigeria | `0c240acd-2bf8-48c4-8ec9-b25035235fad` |
+| `ng_fix35` | Hausa, Nigeria | `f89a2859-b406-4b49-a9d2-ef896fc57426` |
+| `ng_fix36` | Hausa, Nigeria | `b7711999-9d16-453c-aa6b-e157ef42b13b` |
+| `ng_fix37` | Hausa, Nigeria | `bf629d25-db1d-4ad0-a647-7e4f5372d6eb` |
+| `bd_fix38` | Bengali, Bangladesh | `97533531-2990-40bc-906b-fe6f20dbb312` |
+| `ng_fix38` | Hausa, Nigeria | `5d0d70f1-c68c-402c-aa35-346f458d10a3` |
+| `in_fix39` | Bengali, India | `ee2b1cfe-2dd0-4f1c-9990-442e091a2b85` |
+| `ng_fix40` | Hausa, Nigeria | `ce20028e-475d-4e89-b3c8-a688cdd03d67` |
+| `bd_fix41` | Bengali, Bangladesh | `f89b4a5e-0283-474c-aa22-41ed2d3a723c` |
+| `ng_fix42` | Hausa, Nigeria | `1da29029-6fc6-405a-ae11-c9c0c88301ef` |
+| `in_fix43` | Bengali, India | `d0697117-7773-45f0-819e-2a37de95b3d6` |
+| `ng_fix44` | Hausa, Nigeria | `1e32c93a-ea57-4809-a3c6-c17e77ecce2a` |
+| `bd_fix45` | Bengali, Bangladesh | `eb36d9fc-bc27-4b26-b0b0-5c7783558bca` |
+| `ng_fix46` | Hausa, Nigeria | `c73730d2-0028-4f27-aa1c-98a0472b8f42` |
+| `in_fix47` | Bengali, India | `431acb92-e13f-40f1-bce6-69f83eb339ee` |
+| `ng_fix48` | Hausa, Nigeria | `aa563ca9-4803-487f-9446-6456c93ad52d` |
+| `in_fix49` | Bengali, India | `b640294c-3e29-4e7a-8a31-494e9578d9c6` |
+| `ng_fix50` | Hausa, Nigeria | `4ec138b5-b43c-4626-8ef4-8266f323e45f` |
+| `ng_fix51` | Hausa, Nigeria | `69bf727d-ab32-4a71-878d-42333b8e6b8d` |
+| `bd_fix52` | Bengali, Bangladesh | `64cecb58-a4cb-4a4e-a307-112b5ebc1734` |
 
 Earlier runs with all languages in one run (a few final rows come from them; their Blueprints were earlier versions):
 
@@ -79,3 +119,11 @@ Earlier runs with all languages in one run (a few final rows come from them; the
 - full v6, 25 Nov: `0d18ed53-cbe7-4d3e-9760-be242fa11ce0`
 
 Invent a Dataset (300 questions): `0f4258e6-513a-4da5-9a9f-42be507bfa94`
+
+Runs that are not part of the final file:
+
+- pilot runs, 24 Nov (20 rows): `6c4ed4b0-833f-4e1e-9e7b-2e971ce1f9c8`, `1a355dfb-c73d-46ef-a5b2-1e8697c2ebcd`
+- score probe, 26 Nov (40 English rows, one setting removed per run; see `evaluation/score_probe/`): `full` `d55e25ed-90ff-4301-b40d-fa3b0f9d5ccb`, `no_concise` `4e36ad8a-b7b1-42ab-9e1f-c00484ceb1f4`, `no_context` `e2f290f6-7c19-4eda-bd72-180d03328ef6`, `no_blueprint` `0fe08b82-56a2-4c3c-9140-4efd1a03025b`
+- AutoScientist fine-tune (on an earlier version of the rows): `b1af2cd9-f69b-4222-853d-9cefdea471e2`
+
+The quality-score screenshot in `evidence/` shows dataset `c53e4e56-…`, the platform's adapted copy of the India `v1` run above; each Custom Eval file in `evaluation/` is named after the dataset it ran on (the first full runs, before the fix runs).
