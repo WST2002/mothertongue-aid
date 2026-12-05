@@ -213,7 +213,7 @@ main { padding-bottom: 32px; }
 .source:hover { text-decoration: underline; }
 
 .also { margin-top: 14px; }
-.also .chips { margin-top: 6px; }
+.also .chips, .choices { margin-top: 6px; }
 
 .fallback {
   display: flex; gap: 14px; padding: 18px 20px; border-radius: 16px; animation: rise 0.45s ease both;

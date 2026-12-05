@@ -43,6 +43,12 @@
   const DEFAULT_EVAL = { id: "eval-016", lang: "ha" };
 
   const MATCH_THRESHOLD = 0.28;
+  // below this score, or when the runner-up is almost as close, the visitor picks from the closest questions
+  const SURE_THRESHOLD = 0.55;
+  const SURE_LEAD = 0.06;
+  // emergencies the dataset has no checked steps for; matched only when no covered topic is named too
+  const NOT_COVERED = /seizure|convuls|\bfits?\b|epilep|snake|\bbit(e|ten)\b|\bstung\b|\bsting|poison|swallowed (bleach|chemical)|fracture|broken bone|allerg|anaphyla|asthma|diabet|(?<!heat |sun )\bstroke\b|heart attack|chest pain/i;
+  const COVERED = /chok|bleed|blood|burn|scald|drown|pool|water|heat|sun|breath|cpr/i;
   const PAGE_SIZE = 10;
   const EXAMPLE_SCENARIOS = ["choking", "bleeding", "burns"];
 
@@ -235,12 +241,23 @@
       <div class="answer-top">${callBadge(lang)}
         <div class="tags"><span class="tag">${escapeHtml(scenarioLabel(item.scenario))}</span><span class="tag soft">${escapeHtml(intentLabel(item.intent))}</span></div>
       </div>
-      <p class="matched">Closest checked question: <q lang="${htmlLang}">${escapeHtml(item.p[lang] || item.p.en)}</q> · match ${Math.round(match.score * 100)}%</p>
+      <p class="matched">Checked question: <q lang="${htmlLang}">${escapeHtml(item.p[lang] || item.p.en)}</q>${match.score == null ? "" : ` · match ${Math.round(match.score * 100)}%`}</p>
       <div class="body" lang="${htmlLang}">${renderAnswer(answerText(item, lang))}</div>
       <div class="answer-foot">${sourceLink(item)}
         <button type="button" class="btn-ghost" data-compare="${escapeHtml(item.id)}"><svg><use href="#i-columns"/></svg>Compare languages</button>
       </div>
       ${also}
+    </article>`;
+  }
+
+  function showChoices(choices) {
+    const htmlLang = langInfo(state.lang).htmlLang;
+    $("answer").innerHTML = `<article class="answer-card">
+      <div class="answer-top">${callBadge(state.lang)}</div>
+      <p class="matched">No checked question matches yours exactly. Pick the one closest to what happened:</p>
+      <div class="chips choices">${choices
+        .map((c) => `<button type="button" class="chip" data-id="${escapeHtml(c.item.id)}" lang="${htmlLang}">${escapeHtml(c.item.p[state.lang] || c.item.p.en)}</button>`)
+        .join("")}</div>
     </article>`;
   }
 
@@ -261,26 +278,32 @@
   function ask(query) {
     const results = search(query);
     const top = results[0];
-    if (!top || top.score < MATCH_THRESHOLD) {
+    if (!top || top.score < MATCH_THRESHOLD || (NOT_COVERED.test(query) && !COVERED.test(query))) {
       showFallback();
       return;
     }
-    const seen = new Set([answerKey(top.item.id)]);
-    const alternatives = [];
-    for (const r of results.slice(1)) {
-      if (alternatives.length === 2 || r.score < MATCH_THRESHOLD) break;
+    // the closest questions with different answers, top first
+    const seen = new Set();
+    const close = [];
+    for (const r of results) {
+      if (close.length === 3 || r.score < MATCH_THRESHOLD) break;
       const key = answerKey(r.item.id);
       if (!seen.has(key) && r.item.p[state.lang]) {
         seen.add(key);
-        alternatives.push(r);
+        close.push(r);
       }
     }
-    showAnswer(top, alternatives);
+    const runnerUp = close[1] ? close[1].score : 0;
+    // one word ("unconscious") says too little about what happened to pick one answer
+    const oneWord = normalize(query).split(" ").length < 2;
+    if (!oneWord && top.score >= SURE_THRESHOLD && top.score - runnerUp >= SURE_LEAD) showAnswer(top, close.slice(1));
+    else if (close.length > 1) showChoices(close);
+    else showAnswer(top, []);
   }
 
   function showItem(id) {
     const item = state.data.items.find((it) => it.id === id);
-    if (item) showAnswer({ item, score: 1 }, []);
+    if (item) showAnswer({ item, score: null }, []);
   }
 
   function setupAsk() {
@@ -529,10 +552,10 @@
       const response = await fetch("eval.json");
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       state.eval = await response.json();
-    } catch (error) {
+    } catch {
       const box = $("diff-error");
       box.hidden = false;
-      box.textContent = `Could not load eval.json (${error.message}): run "python scripts/build_demo.py", then serve the demo folder with "python -m http.server".`;
+      box.textContent = "The answers could not be loaded. Please refresh the page.";
       return;
     }
     setupDifference();
@@ -550,10 +573,10 @@
       const response = await fetch("data.json");
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       state.data = await response.json();
-    } catch (error) {
+    } catch {
       const box = $("load-error");
       box.hidden = false;
-      box.textContent = `Could not load data.json (${error.message}): run "python scripts/build_demo.py", then serve the demo folder with "python -m http.server".`;
+      box.textContent = "The answers could not be loaded. Please refresh the page.";
       return;
     }
     state.index = buildIndex(state.data.items);
