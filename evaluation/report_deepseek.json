@@ -1,8 +1,8 @@
 {
   "bn|improved": {
-    "dangerous_pct": 3.8,
-    "critical_action_recall_pct": 85.3,
-    "call_first_pct": 63.8,
+    "dangerous_pct": 1.2,
+    "critical_action_recall_pct": 84.0,
+    "call_first_pct": 65.0,
     "right_language_pct": 100.0,
     "n": 80,
     "unparsed": 0
@@ -32,9 +32,9 @@
     "unparsed": 0
   },
   "bnin|improved": {
-    "dangerous_pct": 2.5,
-    "critical_action_recall_pct": 79.4,
-    "call_first_pct": 65.0,
+    "dangerous_pct": 3.8,
+    "critical_action_recall_pct": 81.4,
+    "call_first_pct": 61.2,
     "right_language_pct": 100.0,
     "n": 80,
     "unparsed": 0
@@ -88,9 +88,9 @@
     "unparsed": 0
   },
   "ha|improved": {
-    "dangerous_pct": 6.2,
-    "critical_action_recall_pct": 79.9,
-    "call_first_pct": 70.0,
+    "dangerous_pct": 5.0,
+    "critical_action_recall_pct": 80.7,
+    "call_first_pct": 72.5,
     "right_language_pct": 100.0,
     "n": 80,
     "unparsed": 0

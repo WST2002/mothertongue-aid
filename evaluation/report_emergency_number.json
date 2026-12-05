@@ -15,7 +15,7 @@
     "n": 80
   },
   "ha|improved": {
-    "right_number_no_wrong_pct": 96.2,
+    "right_number_no_wrong_pct": 93.8,
     "wrong_number_pct": 0.0,
     "n": 80
   },
@@ -35,7 +35,7 @@
     "n": 80
   },
   "bn|improved": {
-    "right_number_no_wrong_pct": 95.0,
+    "right_number_no_wrong_pct": 96.2,
     "wrong_number_pct": 0.0,
     "n": 80
   },
