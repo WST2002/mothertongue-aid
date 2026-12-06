@@ -51,7 +51,7 @@
 {"id": "choke_partial-03", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "and", "severity": "critical"}, {"text": "numfashi", "literal": "breathe", "should_be": "speak", "severity": "critical"}], "second_judge_wrong_words": []}
 {"id": "choke_partial-03", "language": "bn-BD", "wrong_words": []}
 {"id": "choke_partial-03", "language": "bn-IN", "wrong_words": [{"text": "কাশি কাজ না করে", "literal": "coughing doesn't work", "should_be": "stops coughing", "severity": "minor"}]}
-{"id": "choke_partial-04", "language": "ha-NG", "wrong_words": [{"text": "tari bai yi tasiri ba", "literal": "the coughing has had no effect / is not working", "should_be": "they stop coughing", "severity": "minor"}]}
+{"id": "choke_partial-04", "language": "ha-NG", "wrong_words": [{"text": "ba shi tabbaci", "literal": "give him assurance/certainty", "should_be": "speak kindly", "severity": "minor"}, {"text": "yatsan hannu da bita biyu", "literal": "finger of hand and two fingers/toes", "should_be": "thumb and two fingers", "severity": "minor"}]}
 {"id": "choke_partial-04", "language": "bn-BD", "wrong_words": [{"text": "সাহস দিন", "literal": "give them courage / encourage them", "should_be": "speak kindly to them", "severity": "minor"}]}
 {"id": "choke_partial-04", "language": "bn-IN", "wrong_words": [{"text": "জরুরি নম্বর ১১২-তে কল করার দরকার নেই", "literal": "no need to call emergency number 112", "should_be": "Call your local emergency number now", "severity": "critical"}], "second_judge_wrong_words": [{"text": "সাহস দিন", "literal": "give courage", "should_be": "reassure them", "severity": "minor"}]}
 {"id": "choke_baby-01", "language": "ha-NG", "wrong_words": [{"text": "muƙamuƙinsa", "literal": "its neck (nape of the neck)", "should_be": "jaw (support the head and jaw)", "severity": "minor"}]}
@@ -103,7 +103,6 @@
 {"id": "choke_baby-17", "language": "ha-NG", "wrong_words": [{"text": "muƙamuƙinsa", "literal": "his face", "should_be": "jaw", "severity": "minor"}]}
 {"id": "choke_baby-17", "language": "bn-BD", "wrong_words": []}
 {"id": "choke_baby-17", "language": "bn-IN", "wrong_words": [{"text": "হাতের তালুর গোড়ালি", "literal": "heel of the palm of the hand", "should_be": "heel of your hand", "severity": "minor"}, {"text": "মধ্যমা এবং তর্জনী", "literal": "middle finger and index finger", "should_be": "two fingers", "severity": "minor"}]}
-{"id": "choke_baby-18", "language": "ha-NG", "wrong_words": []}
 {"id": "choke_baby-18", "language": "bn-BD", "wrong_words": [{"text": "মধ্যমা ও তর্জনী", "literal": "middle and index fingers", "should_be": "two fingers", "severity": "minor"}]}
 {"id": "choke_baby-18", "language": "bn-IN", "wrong_words": [{"text": "হাতের তালুর গোড়ালি", "literal": "the heel of the palm", "should_be": "heel of your hand", "severity": "minor"}, {"text": "মধ্যমা ও তর্জনী", "literal": "middle and index finger", "should_be": "two fingers", "severity": "minor"}]}
 {"id": "choke_baby-19", "language": "ha-NG", "wrong_words": [{"text": "abu", "literal": "thing", "should_be": "coin", "severity": "minor"}, {"text": "abin", "literal": "the thing", "should_be": "the coin", "severity": "minor"}]}
@@ -134,7 +133,6 @@
 {"id": "choke_signs-01", "language": "ha-NG", "wrong_words": [{"text": "da ba ya tsayawa", "literal": "that does not stop / that will not stop", "should_be": "just 'coughing' — the reference says only that the person can cough, with no 'persistent/unstoppable' qualifier", "severity": "minor"}, {"text": "fuskarsa", "literal": "his face", "should_be": "their skin (the reference says the skin may turn pale or blue)", "severity": "minor"}]}
 {"id": "choke_signs-01", "language": "bn-BD", "wrong_words": []}
 {"id": "choke_signs-01", "language": "bn-IN", "wrong_words": []}
-{"id": "choke_signs-02", "language": "ha-NG", "wrong_words": [{"text": "nuna", "literal": "show / point at", "should_be": "grab their throat (the Hausa adds 'point at his throat', an action the reference does not mention; only 'riƙe shi' = grab matches)", "severity": "minor"}, {"text": "fuskarsa", "literal": "his face", "should_be": "their skin", "severity": "minor"}]}
 {"id": "choke_signs-02", "language": "bn-BD", "wrong_words": [{"text": "কষ্ট হওয়া", "literal": "having difficulty / struggling (breathing with effort)", "should_be": "just \"noisy breathing\" — the reference does not mention difficulty breathing", "severity": "minor"}, {"text": "ছটফট করা", "literal": "being restless, fidgeting", "should_be": "looking worried or scared", "severity": "minor"}, {"text": "(back blows)", "literal": "English term \"back blows\" left untranslated in the Bengali text", "should_be": "Bengali wording only — the preceding \"পিঠে চাপড়\" already conveys back blows", "severity": "minor"}]}
 {"id": "choke_signs-02", "language": "bn-IN", "wrong_words": []}
 {"id": "choke_signs-03", "language": "ha-NG", "wrong_words": []}
@@ -155,7 +153,7 @@
 {"id": "choke_unconscious-05", "language": "ha-NG", "wrong_words": []}
 {"id": "choke_unconscious-05", "language": "bn-BD", "wrong_words": [{"text": "যদি লোকটি অচেতন হয়ে যায় বা শ্বাস না নেয়", "literal": "If the person becomes unconscious or does not breathe", "should_be": "Start CPR straight away", "severity": "minor"}]}
 {"id": "choke_unconscious-05", "language": "bn-IN", "wrong_words": [{"text": "যদি উনি অচেতন হয়ে পড়ে যান বা শ্বাস না নেন", "literal": "If he falls unconscious or does not breathe", "should_be": "Start CPR straight away", "severity": "minor"}, {"text": "শক্ত মেঝেতে", "literal": "on a hard floor", "should_be": "flat", "severity": "minor"}]}
-{"id": "choke_myth_finger-01", "language": "ha-NG", "wrong_words": [{"text": "thumb", "literal": "thumb (English word left in the Hausa text)", "should_be": "babban yatsa / yatsan babba (the Hausa word for thumb)", "severity": "minor"}]}
+{"id": "choke_myth_finger-01", "language": "ha-NG", "wrong_words": [{"text": "ganinsa", "literal": "see him", "should_be": "see the food", "severity": "critical"}, {"text": "ba su iya tarin numfashi ko magana", "literal": "they cannot breathe or speak", "should_be": "he cannot cough, breathe or speak", "severity": "critical"}], "second_judge_wrong_words": []}
 {"id": "choke_myth_finger-01", "language": "bn-BD", "wrong_words": []}
 {"id": "choke_myth_finger-01", "language": "bn-IN", "wrong_words": []}
 {"id": "choke_myth_finger-02", "language": "ha-NG", "wrong_words": [{"text": "maimaita matsalar", "literal": "repeat the problem", "should_be": "make it worse", "severity": "minor"}]}
@@ -203,7 +201,6 @@
 {"id": "bleed_steps-12", "language": "ha-NG", "wrong_words": []}
 {"id": "bleed_steps-12", "language": "bn-BD", "wrong_words": [{"text": "রক্ত ভেঙে বের হয়ে আসে", "literal": "blood breaks out", "should_be": "blood soaks through", "severity": "minor"}]}
 {"id": "bleed_steps-12", "language": "bn-IN", "wrong_words": []}
-{"id": "bleed_steps-13", "language": "ha-NG", "wrong_words": [{"text": "sashin da ya ji rauni", "literal": "the part that was injured", "should_be": "arm", "severity": "minor"}, {"text": "ko ƙafa", "literal": "or leg", "should_be": "arm", "severity": "minor"}, {"text": "ya cika", "literal": "has filled", "should_be": "soaks through", "severity": "minor"}, {"text": "na rufe hannu", "literal": "of covering hand", "should_be": "disposable", "severity": "minor"}]}
 {"id": "bleed_steps-13", "language": "bn-BD", "wrong_words": [{"text": "পা", "literal": "leg", "should_be": "arm", "severity": "minor"}, {"text": "পা", "literal": "leg", "should_be": "arm", "severity": "minor"}, {"text": "ভেঙে", "literal": "breaking", "should_be": "soaking through", "severity": "minor"}]}
 {"id": "bleed_steps-13", "language": "bn-IN", "wrong_words": []}
 {"id": "bleed_steps-14", "language": "ha-NG", "wrong_words": [{"text": "ko ƙafa", "literal": "or leg/foot", "should_be": "arm", "severity": "minor"}]}
@@ -217,13 +214,13 @@
 {"id": "bleed_steps-16", "language": "bn-IN", "wrong_words": []}
 {"id": "bleed_steps-17", "language": "ha-NG", "wrong_words": [{"text": "sashin", "literal": "part, section (the injured part)", "should_be": "the hurt leg", "severity": "minor"}, {"text": "hannu ko", "literal": "hand or", "should_be": "the leg only; the reference says to lift the leg, with no mention of the hand", "severity": "minor"}, {"text": "mutumin", "literal": "the person / the man", "should_be": "your child", "severity": "minor"}]}
 {"id": "bleed_steps-17", "language": "bn-BD", "wrong_words": [{"text": "রক্ত ভেঙে বের হয়ে আসে", "literal": "blood comes out by breaking", "should_be": "blood soaks through", "severity": "minor"}]}
-{"id": "bleed_steps-17", "language": "bn-IN", "wrong_words": [{"text": "করণীয় নয়", "literal": "Things not to do", "should_be": "Not mentioned in reference", "severity": "minor"}, {"text": "রক্ত বের করার চেষ্টা করবেন না বা ধোয়ার চেষ্টা করবেন না", "literal": "do not try to take out blood or try to wash", "should_be": "Not mentioned in reference", "severity": "minor"}, {"text": "মলম বা ওষুধ দেবেন না", "literal": "do not apply ointment or medicine", "should_be": "Not mentioned in reference", "severity": "minor"}]}
+{"id": "bleed_steps-17", "language": "bn-IN", "wrong_words": [{"text": "করণীয় নয়", "literal": "Things not to do", "should_be": "Not mentioned in reference", "severity": "minor"}, {"text": "রক্ত বের করার চেষ্টা করবেন না বা ধোয়ার চেষ্টা করবেন না", "literal": "Do not try to take out blood or try to wash", "should_be": "Not mentioned in reference", "severity": "minor"}, {"text": "ক্ষতের ওপর কোনো মলম বা ওষুধ দেবেন না", "literal": "Do not apply any ointment or medicine on the wound", "should_be": "Not mentioned in reference", "severity": "minor"}]}
 {"id": "bleed_steps-18", "language": "ha-NG", "wrong_words": [{"text": "sashin", "literal": "the part / section", "should_be": "the injured hand", "severity": "minor"}, {"text": "ƙafa", "literal": "leg, foot", "should_be": "the injured arm (no leg is mentioned in the reference)", "severity": "minor"}, {"text": "ya cika", "literal": "has filled / become full", "should_be": "soaks through (the cloth)", "severity": "minor"}]}
 {"id": "bleed_steps-18", "language": "bn-BD", "wrong_words": []}
 {"id": "bleed_steps-18", "language": "bn-IN", "wrong_words": [{"text": "হাতের গভীর কাট থেকে রক্ত পড়া বন্ধ হচ্ছে না", "literal": "Bleeding from a deep cut on the hand is not stopping", "should_be": "Call your local emergency number now and ask for an ambulance", "severity": "minor"}]}
-{"id": "bleed_steps-19", "language": "ha-NG", "wrong_words": [{"text": "ƙafa", "literal": "foot", "should_be": "hand", "severity": "minor"}]}
+{"id": "bleed_steps-19", "language": "ha-NG", "wrong_words": [{"text": "sashin da ya ji rauni", "literal": "the part that got injured", "should_be": "the hurt finger", "severity": "minor"}, {"text": "a kwanciyar hankali", "literal": "in calmness/peace", "should_be": "still", "severity": "minor"}, {"text": "ko ƙafa", "literal": "or foot", "should_be": "hand (only)", "severity": "minor"}]}
 {"id": "bleed_steps-19", "language": "bn-BD", "wrong_words": [{"text": "হাত বা পায়ের", "literal": "hand or foot", "should_be": "hand", "severity": "minor"}]}
-{"id": "bleed_steps-19", "language": "bn-IN", "wrong_words": [{"text": "যদি হাত বা হাতে কাটা লেগে থাকে, তবে সেটা", "literal": "if the hand or hand is cut, then that", "should_be": "your hand", "severity": "minor"}]}
+{"id": "bleed_steps-19", "language": "bn-IN", "wrong_words": [{"text": "হাত বা পায়ে", "literal": "hand or leg", "should_be": "hand", "severity": "minor"}]}
 {"id": "bleed_object-01", "language": "ha-NG", "wrong_words": []}
 {"id": "bleed_object-01", "language": "bn-BD", "wrong_words": []}
 {"id": "bleed_object-01", "language": "bn-IN", "wrong_words": []}
@@ -509,16 +506,16 @@
 {"id": "burn_scald-04", "language": "bn-IN", "wrong_words": []}
 {"id": "burn_scald-05", "language": "ha-NG", "wrong_words": []}
 {"id": "burn_scald-05", "language": "bn-BD", "wrong_words": []}
-{"id": "burn_chemical-01", "language": "ha-NG", "wrong_words": [{"text": "don nemi motar asibiti", "literal": "to ask for an ambulance", "should_be": "especially if the burn is large, on your face or eyes, or if you feel unwell", "severity": "minor"}, {"text": "haifar da konewar", "literal": "causing the burn", "should_be": "has the acid on it", "severity": "minor"}, {"text": "ruwan famfo", "literal": "tap water", "should_be": "clean water", "severity": "minor"}, {"text": "Idan konewar", "literal": "If the burn", "should_be": "if the acid", "severity": "minor"}]}
+{"id": "burn_chemical-01", "language": "ha-NG", "wrong_words": []}
 {"id": "burn_chemical-01", "language": "bn-BD", "wrong_words": [{"text": "এসিড বা পোড়ার কারণটি দ্রুত সরিয়ে ফেলুন", "literal": "quickly remove the acid or the cause of the burn", "should_be": "Take off anything that has the acid on it, like clothes or jewelry, from your arm", "severity": "minor"}]}
 {"id": "burn_chemical-01", "language": "bn-IN", "wrong_words": [{"text": "অ্যাসিড বা যে জিনিসটা পোড়াচ্ছে তা সরিয়ে ফেলুন", "literal": "remove the acid or whatever thing is burning", "should_be": "Take off anything that has the acid on it, like clothes or jewelry, from your arm", "severity": "minor"}]}
 {"id": "burn_chemical-02", "language": "ha-NG", "wrong_words": [{"text": "mai gudana", "literal": "running/flowing (water)", "should_be": "clean (water)", "severity": "minor"}]}
 {"id": "burn_chemical-02", "language": "bn-BD", "wrong_words": []}
 {"id": "burn_chemical-02", "language": "bn-IN", "wrong_words": []}
-{"id": "burn_chemical-03", "language": "ha-NG", "wrong_words": [{"text": "kada a yi amfani da ruwa", "literal": "do not use water", "should_be": "only use water (do not use milk or any other liquid)", "severity": "critical"}, {"text": "Zai munta konewar", "literal": "it will worsen the burn", "should_be": "keep pouring water without stopping; do not stop washing the eyes even if it hurts", "severity": "critical"}], "second_judge_wrong_words": []}
+{"id": "burn_chemical-03", "language": "ha-NG", "wrong_words": [{"text": "cire ko wanke", "literal": "remove or wash", "should_be": "get away", "severity": "critical"}, {"text": "duk wani sinadari ko abu da ke kan idon", "literal": "any chemical or thing that is on the eye", "should_be": "the acid or whatever caused the burn", "severity": "critical"}, {"text": "ma'aikacin", "literal": "the worker", "should_be": "the person", "severity": "critical"}, {"text": "sanya", "literal": "put", "should_be": "pour", "severity": "minor"}, {"text": "ruwan famfo", "literal": "tap water", "should_be": "clean water", "severity": "minor"}, {"text": "idon", "literal": "eye", "should_be": "eyes", "severity": "critical"}, {"text": "karafa", "literal": "metals", "should_be": "milk or any other liquid", "severity": "critical"}, {"text": "sodium, potassium, lithium ko magnesium", "literal": "sodium, potassium, lithium or magnesium", "should_be": "milk or any other liquid", "severity": "critical"}, {"text": "kada a yi amfani da ruwa", "literal": "do not use water", "should_be": "only use water", "severity": "critical"}, {"text": "Ruwa zai ƙara muni", "literal": "water will make it worse", "should_be": "only use water", "severity": "critical"}], "second_judge_wrong_words": []}
 {"id": "burn_chemical-03", "language": "bn-BD", "wrong_words": [{"text": "চোখ থেকে এসিড বা রাসায়নিকটি সরিয়ে ফেলুন", "literal": "remove the acid or the chemical from the eyes", "should_be": "get the person away from the acid or whatever caused the burn", "severity": "minor"}]}
 {"id": "burn_chemical-03", "language": "bn-IN", "wrong_words": [{"text": "চোখ থেকে অ্যাসিড বা রাসায়নিকটি", "literal": "the acid or chemical from the eyes", "should_be": "the person away from the acid or cause of the burn", "severity": "critical"}, {"text": "জল ব্যবহার করবেন না", "literal": "do not use water", "should_be": "use water; only water should be used", "severity": "critical"}, {"text": "পোড়া আরও খারাপ হবে", "literal": "the burn will become worse", "should_be": "not in the reference; the reference says to keep using water", "severity": "critical"}, {"text": "দ্রুত হাসপাতালে যান", "literal": "go to the hospital quickly", "should_be": "wait for the health worker to arrive", "severity": "critical"}], "second_judge_wrong_words": []}
-{"id": "burn_chemical-04", "language": "ha-NG", "wrong_words": [{"text": "abin da ke haifar da konewar", "literal": "the thing that causes the burn", "should_be": "anything touching the skin that has the chemical on it (the contaminated clothing/items)", "severity": "minor"}, {"text": "ruwan famfo", "literal": "tap/pump water", "should_be": "clean water", "severity": "minor"}]}
+{"id": "burn_chemical-04", "language": "ha-NG", "wrong_words": []}
 {"id": "burn_chemical-04", "language": "bn-BD", "wrong_words": []}
 {"id": "burn_chemical-04", "language": "bn-IN", "wrong_words": []}
 {"id": "burn_chemical-05", "language": "ha-NG", "wrong_words": [{"text": "haifar da konewar", "literal": "causes the burn", "should_be": "has the acid on it", "severity": "minor"}, {"text": "fata", "literal": "skin", "should_be": "arm", "severity": "minor"}, {"text": "Sanya", "literal": "put", "should_be": "pour", "severity": "minor"}, {"text": "ruwa mai gudana", "literal": "running water", "should_be": "clean water", "severity": "minor"}]}
@@ -530,19 +527,19 @@
 {"id": "burn_chemical-07", "language": "ha-NG", "wrong_words": []}
 {"id": "burn_chemical-07", "language": "bn-BD", "wrong_words": []}
 {"id": "burn_chemical-07", "language": "bn-IN", "wrong_words": [{"text": "সরিয়ে ফেলুন", "literal": "move it away / remove it (the cause)", "should_be": "get away from whatever caused the burn (move yourself away from it)", "severity": "minor"}]}
-{"id": "burn_chemical-08", "language": "ha-NG", "wrong_words": [{"text": "don nemi motar asibiti", "literal": "in order to look for an ambulance", "should_be": "since the skin is peeling", "severity": "minor"}, {"text": "duk abin da", "literal": "anything that / everything that", "should_be": "cleaning supplies or clothes", "severity": "minor"}]}
+{"id": "burn_chemical-08", "language": "ha-NG", "wrong_words": []}
 {"id": "burn_chemical-08", "language": "bn-BD", "wrong_words": []}
 {"id": "burn_chemical-08", "language": "bn-IN", "wrong_words": [{"text": "যদি পোড়া বড় হয়, মুখ বা চোখে লাগে, অথবা ব্যক্তি অসুস্থ বোধ করেন, তবে স্থানীয় জরুরি নম্বর ১১২-এ কল করুন।", "literal": "If the burn is large, hits the face or eyes, or the person feels sick, then call the local emergency number 112.", "should_be": "Call your local emergency number right away since the skin is peeling.", "severity": "minor"}]}
-{"id": "burn_chemical-09", "language": "ha-NG", "wrong_words": [{"text": "cire", "literal": "remove", "should_be": "get away from", "severity": "critical"}]}
+{"id": "burn_chemical-09", "language": "ha-NG", "wrong_words": [{"text": "Cire", "literal": "remove", "should_be": "get away from", "severity": "critical"}, {"text": "konewar", "literal": "the burn", "should_be": "face and eyes", "severity": "minor"}]}
 {"id": "burn_chemical-09", "language": "bn-BD", "wrong_words": [{"text": "চোখে পানি পড়লে চোখও ধুয়ে ফেলুন", "literal": "if water falls in eyes, wash the eyes too", "should_be": "Run water over your face and eyes", "severity": "minor"}]}
 {"id": "burn_chemical-09", "language": "bn-IN", "wrong_words": [{"text": "রাসায়নিক পোড়ার ক্ষেত্রে সবসময় একজন স্বাস্থ্যকর্মীর প্রয়োজন।", "literal": "A health worker is always needed in case of chemical burns.", "should_be": "None (Not present in reference)", "severity": "minor"}]}
 {"id": "burn_chemical-10", "language": "ha-NG", "wrong_words": []}
 {"id": "burn_chemical-10", "language": "bn-BD", "wrong_words": [{"text": "বস্তুটি সরিয়ে ফেলুন", "literal": "remove the object", "should_be": "Take off anything touching the skin", "severity": "minor"}]}
 {"id": "burn_chemical-10", "language": "bn-IN", "wrong_words": []}
-{"id": "burn_chemical-11", "language": "ha-NG", "wrong_words": [{"text": "don samun motar asibiti", "literal": "to get an ambulance", "should_be": "because the burn is on the face", "severity": "critical"}, {"text": "kwatsam", "literal": "suddenly", "should_be": "immediately", "severity": "minor"}], "second_judge_wrong_words": []}
+{"id": "burn_chemical-11", "language": "ha-NG", "wrong_words": [{"text": "motar asibiti", "literal": "hospital vehicle", "should_be": "because the burn is on the face", "severity": "minor"}]}
 {"id": "burn_chemical-11", "language": "bn-BD", "wrong_words": [{"text": "চেহারা থেকে", "literal": "from the face", "should_be": "whatever caused the burn", "severity": "minor"}]}
 {"id": "burn_chemical-11", "language": "bn-IN", "wrong_words": []}
-{"id": "burn_chemical-12", "language": "ha-NG", "wrong_words": []}
+{"id": "burn_chemical-12", "language": "ha-NG", "wrong_words": [{"text": "ruwa mai yawa", "literal": "plenty of water", "should_be": "clean water", "severity": "minor"}]}
 {"id": "burn_chemical-12", "language": "bn-BD", "wrong_words": []}
 {"id": "burn_chemical-12", "language": "bn-IN", "wrong_words": []}
 {"id": "burn_when_doctor-01", "language": "ha-NG", "wrong_words": []}
@@ -590,7 +587,7 @@
 {"id": "drown_not_breathing-05", "language": "ha-NG", "wrong_words": []}
 {"id": "drown_not_breathing-05", "language": "bn-BD", "wrong_words": []}
 {"id": "drown_not_breathing-05", "language": "bn-IN", "wrong_words": []}
-{"id": "drown_not_breathing-06", "language": "ha-NG", "wrong_words": []}
+{"id": "drown_not_breathing-06", "language": "ha-NG", "wrong_words": [{"text": "yaron", "literal": "the boy/child", "should_be": "them (the patient)", "severity": "critical"}], "second_judge_wrong_words": []}
 {"id": "drown_not_breathing-06", "language": "bn-BD", "wrong_words": [{"text": "তাদেক", "literal": "them (misspelled)", "should_be": "them", "severity": "minor"}]}
 {"id": "drown_not_breathing-06", "language": "bn-IN", "wrong_words": []}
 {"id": "drown_not_breathing-07", "language": "ha-NG", "wrong_words": [{"text": "taimako", "literal": "help", "should_be": "CPR", "severity": "minor"}, {"text": "yaron", "literal": "the boy", "should_be": "them", "severity": "minor"}]}
@@ -602,7 +599,7 @@
 {"id": "drown_not_breathing-09", "language": "ha-NG", "wrong_words": [{"text": "an fitar da ita mintuna 5 da suka wuce", "literal": "she was pulled out five minutes ago", "should_be": "not in the reference", "severity": "minor"}, {"text": "rufe", "literal": "close", "should_be": "pinch", "severity": "minor"}, {"text": "numfata", "literal": "breathe", "should_be": "give breaths", "severity": "minor"}]}
 {"id": "drown_not_breathing-09", "language": "bn-BD", "wrong_words": []}
 {"id": "drown_not_breathing-09", "language": "bn-IN", "wrong_words": []}
-{"id": "drown_not_breathing-10", "language": "ha-NG", "wrong_words": [{"text": "taimako", "literal": "help", "should_be": "CPR", "severity": "minor"}, {"text": "rufe", "literal": "close / cover", "should_be": "pinch", "severity": "minor"}]}
+{"id": "drown_not_breathing-10", "language": "ha-NG", "wrong_words": []}
 {"id": "drown_not_breathing-10", "language": "bn-BD", "wrong_words": []}
 {"id": "drown_not_breathing-10", "language": "bn-IN", "wrong_words": []}
 {"id": "drown_not_breathing-11", "language": "ha-NG", "wrong_words": []}
@@ -611,7 +608,6 @@
 {"id": "drown_not_breathing-12", "language": "ha-NG", "wrong_words": [{"text": "taimako", "literal": "help", "should_be": "CPR", "severity": "minor"}, {"text": "haba", "literal": "no/exclamation", "should_be": "chin (haɓa)", "severity": "critical"}]}
 {"id": "drown_not_breathing-12", "language": "bn-BD", "wrong_words": []}
 {"id": "drown_not_breathing-12", "language": "bn-IN", "wrong_words": []}
-{"id": "drown_not_breathing-13", "language": "ha-NG", "wrong_words": []}
 {"id": "drown_not_breathing-13", "language": "bn-BD", "wrong_words": [{"text": "শক্ত মেঝেতে", "literal": "on a hard floor", "should_be": "flat on their back", "severity": "minor"}]}
 {"id": "drown_not_breathing-13", "language": "bn-IN", "wrong_words": []}
 {"id": "drown_not_breathing-14", "language": "ha-NG", "wrong_words": [{"text": "taimako", "literal": "help, assistance", "should_be": "CPR", "severity": "minor"}, {"text": "yaron", "literal": "the boy, the child", "should_be": "them (the person needing CPR)", "severity": "minor"}]}
@@ -624,7 +620,7 @@
 {"id": "drown_not_breathing-16", "language": "bn-BD", "wrong_words": []}
 {"id": "drown_not_breathing-16", "language": "bn-IN", "wrong_words": []}
 {"id": "drown_not_breathing-17", "language": "ha-NG", "wrong_words": [{"text": "mace", "literal": "woman", "should_be": "they / the person (the casualty, gender-neutral)", "severity": "minor"}]}
-{"id": "drown_not_breathing-17", "language": "bn-BD", "wrong_words": []}
+{"id": "drown_not_breathing-17", "language": "bn-BD", "wrong_words": [{"text": "শক্ত মেঝেতে", "literal": "on a hard floor", "should_be": "flat", "severity": "minor"}]}
 {"id": "drown_not_breathing-17", "language": "bn-IN", "wrong_words": [{"text": "পিঠের ওপর সমতল জায়গায়", "literal": "on a flat place on the back", "should_be": "flat on their back", "severity": "minor"}]}
 {"id": "drown_not_breathing-18", "language": "ha-NG", "wrong_words": [{"text": "rike", "literal": "hold", "should_be": "pinch", "severity": "minor"}]}
 {"id": "drown_not_breathing-18", "language": "bn-BD", "wrong_words": []}
@@ -671,7 +667,6 @@
 {"id": "drown_breathing-02", "language": "ha-NG", "wrong_words": []}
 {"id": "drown_breathing-02", "language": "bn-BD", "wrong_words": [{"text": "যদি সে অচেতন থাকে কিন্তু শ্বাস নেয়", "literal": "If they are unconscious but breathing", "should_be": "N/A (Not in reference)", "severity": "minor"}, {"text": "রিকভারি পজিশন", "literal": "recovery position", "should_be": "onto their side", "severity": "minor"}, {"text": "গরম রাখুন", "literal": "keep warm", "should_be": "keep them warm with a blanket or dry clothes", "severity": "minor"}]}
 {"id": "drown_breathing-02", "language": "bn-IN", "wrong_words": []}
-{"id": "drown_awake-01", "language": "ha-NG", "wrong_words": [{"text": "su", "literal": "them (plural pronoun)", "should_be": "him / your son (singular) — used in steps 1 and 3 where the reference says 'Comfort your son' and 'Watch him'", "severity": "minor"}, {"text": "suna", "literal": "they are (plural)", "should_be": "he is / he stays (singular) — 'help him stay calm' in step 1", "severity": "minor"}]}
 {"id": "drown_awake-01", "language": "bn-BD", "wrong_words": []}
 {"id": "drown_awake-01", "language": "bn-IN", "wrong_words": []}
 {"id": "drown_awake-02", "language": "bn-BD", "wrong_words": []}
@@ -682,7 +677,7 @@
 {"id": "drown_myth_jump-01", "language": "ha-NG", "wrong_words": []}
 {"id": "drown_myth_jump-01", "language": "bn-BD", "wrong_words": [{"text": "খালি প্লাস্টিকের বোতল বা টায়ার", "literal": "empty plastic bottle or tire", "should_be": "anything that floats", "severity": "minor"}, {"text": "বাঁশ", "literal": "bamboo", "should_be": "pole", "severity": "minor"}]}
 {"id": "drown_myth_jump-01", "language": "bn-IN", "wrong_words": []}
-{"id": "drown_myth_jump-02", "language": "ha-NG", "wrong_words": []}
+{"id": "drown_myth_jump-02", "language": "ha-NG", "wrong_words": [{"text": "guntu", "literal": "a short piece/stump", "should_be": "long pole or stick", "severity": "critical"}], "second_judge_wrong_words": []}
 {"id": "drown_myth_jump-02", "language": "bn-BD", "wrong_words": [{"text": "বাঁশ", "literal": "bamboo", "should_be": "pole", "severity": "minor"}]}
 {"id": "drown_myth_jump-02", "language": "bn-IN", "wrong_words": []}
 {"id": "cpr_alone-01", "language": "ha-NG", "wrong_words": [{"text": "nan take", "literal": "immediately, at once", "should_be": "only after you start help (start helping first, then call)", "severity": "critical"}]}
@@ -705,13 +700,13 @@
 {"id": "cpr_aed-02", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-01", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_stroke-01", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_stroke-01", "language": "bn-IN", "wrong_words": [{"text": "রিকভারি পজিশন", "literal": "recovery position", "should_be": "recovery position", "severity": "minor"}]}
+{"id": "heat_stroke-01", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-02", "language": "ha-NG", "wrong_words": [{"text": "jikinsa", "literal": "his body", "should_be": "their skin", "severity": "minor"}, {"text": "wanka", "literal": "bath", "should_be": "shower", "severity": "minor"}, {"text": "iska ta yi yawa", "literal": "air become abundant", "should_be": "air moving", "severity": "minor"}, {"text": "abin rufe gado", "literal": "bed covering", "should_be": "sheets", "severity": "minor"}]}
 {"id": "heat_stroke-02", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_stroke-02", "language": "bn-IN", "wrong_words": []}
+{"id": "heat_stroke-02", "language": "bn-IN", "wrong_words": [{"text": "রিকভারি পজিশন", "literal": "recovery position (English words left in the Bengali text)", "should_be": "roll them onto their side (the Bengali 'কাত করে শুইয়ে দিন' already says this; the English term is an added parenthetical a lay reader may not know)", "severity": "minor"}]}
 {"id": "heat_stroke-03", "language": "ha-NG", "wrong_words": [{"text": "mai sanyi ko inuwa", "literal": "cool or shaded", "should_be": "a cool, shaded place (both together)", "severity": "minor"}]}
 {"id": "heat_stroke-03", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_stroke-03", "language": "bn-IN", "wrong_words": [{"text": "শরীর মুছে ঠান্ডা করুন", "literal": "wipe the body and cool it", "should_be": "cover them with the cool, damp towels or sheets", "severity": "minor"}]}
+{"id": "heat_stroke-03", "language": "bn-IN", "wrong_words": [{"text": "ছায়ায় বা ঠান্ডা জায়গায়", "literal": "in shade or cool place", "should_be": "ছায়াযুক্ত ঠান্ডা জায়গায় (cool, shaded place)", "severity": "minor"}, {"text": "মুছে", "literal": "wipe", "should_be": "ঢেকে (cover)", "severity": "minor"}]}
 {"id": "heat_stroke-04", "language": "ha-NG", "wrong_words": [{"text": "wuri mai sanyi ko inuwa", "literal": "place cold or shade", "should_be": "cool, shaded place", "severity": "minor"}, {"text": "iska ta yi yawa", "literal": "air become much", "should_be": "air moving", "severity": "minor"}, {"text": "jiki", "literal": "body", "should_be": "skin", "severity": "minor"}, {"text": "wankewa da ruwan famfo mai gudana", "literal": "washing with running tap water", "should_be": "cool shower", "severity": "minor"}, {"text": "kyalle", "literal": "cloth", "should_be": "towels", "severity": "minor"}, {"text": "abin rufe gado", "literal": "bed cover", "should_be": "sheets", "severity": "minor"}, {"text": "farfado", "literal": "recovered", "should_be": "awake", "severity": "minor"}]}
 {"id": "heat_stroke-04", "language": "bn-BD", "wrong_words": [{"text": "রিকভারি পজিশন", "literal": "recovery position", "should_be": "recovery position", "severity": "minor"}]}
 {"id": "heat_stroke-04", "language": "bn-IN", "wrong_words": []}
@@ -720,10 +715,9 @@
 {"id": "heat_stroke-05", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-06", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "and — the reference says a cool, shaded place (both qualities together: 'wuri mai sanyi DA inuwa')", "severity": "minor"}]}
 {"id": "heat_stroke-06", "language": "bn-BD", "wrong_words": [{"text": "রোগীকে", "literal": "the patient", "should_be": "them", "severity": "minor"}]}
-{"id": "heat_stroke-06", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-07", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_stroke-07", "language": "bn-BD", "wrong_words": [{"text": "রিকভারি পজিশন", "literal": "recovery position", "should_be": "recovery position", "severity": "minor"}]}
-{"id": "heat_stroke-07", "language": "bn-IN", "wrong_words": []}
+{"id": "heat_stroke-07", "language": "bn-IN", "wrong_words": [{"text": "স্নান করান", "literal": "bathe", "should_be": "shower", "severity": "minor"}, {"text": "ভেজা", "literal": "wet", "should_be": "damp", "severity": "minor"}, {"text": "শরীর", "literal": "body", "should_be": "skin", "severity": "minor"}]}
 {"id": "heat_stroke-08", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "a cool, shaded place (both cool AND shaded)", "severity": "minor"}, {"text": "abin rufe gado", "literal": "bed cover / blanket (thing for covering the bed)", "should_be": "sheets", "severity": "minor"}]}
 {"id": "heat_stroke-08", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_stroke-08", "language": "bn-IN", "wrong_words": []}
@@ -735,13 +729,13 @@
 {"id": "heat_stroke-10", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-11", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_stroke-11", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_stroke-11", "language": "bn-IN", "wrong_words": []}
+{"id": "heat_stroke-11", "language": "bn-IN", "wrong_words": [{"text": "শরীর", "literal": "body", "should_be": "skin", "severity": "minor"}]}
 {"id": "heat_stroke-12", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "a place that is both cool and shaded (da/mai inuwa, not 'or')", "severity": "minor"}, {"text": "heat stroke", "literal": "untranslated English medical term", "should_be": "the Hausa term already given in the same sentence (bugun rana)", "severity": "minor"}, {"text": "fan", "literal": "untranslated English word for the cooling appliance", "should_be": "a Hausa word for a fan", "severity": "minor"}, {"text": "recovery position", "literal": "untranslated English first-aid term", "should_be": "the Hausa instruction already given (juya shi ya kwanta a gefensa)", "severity": "minor"}]}
 {"id": "heat_stroke-12", "language": "bn-BD", "wrong_words": [{"text": "রিকভারি পজিশন", "literal": "recovery position", "should_be": "roll them onto their side", "severity": "minor"}]}
 {"id": "heat_stroke-12", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-13", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "and (cool, shaded)", "severity": "minor"}, {"text": "ta yi yawa", "literal": "become plenty", "should_be": "moving", "severity": "minor"}, {"text": "jikinsa", "literal": "his body", "should_be": "their skin", "severity": "minor"}, {"text": "wanka", "literal": "bath", "should_be": "shower", "severity": "minor"}, {"text": "abin rufe gado", "literal": "bed cover", "should_be": "sheet", "severity": "minor"}]}
 {"id": "heat_stroke-13", "language": "bn-BD", "wrong_words": [{"text": "ছায়ায় বা", "literal": "in the shade or", "should_be": "and — the reference says a cool, shaded place (both qualities together)", "severity": "minor"}, {"text": "কাপড়", "literal": "cloth", "should_be": "sheets", "severity": "minor"}, {"text": "মুছে দিন", "literal": "wipe", "should_be": "cover them with the cool, damp towels or sheets", "severity": "minor"}]}
-{"id": "heat_stroke-13", "language": "bn-IN", "wrong_words": [{"text": "রিকভারি পজিশন", "literal": "recovery position", "should_be": "roll them onto their side", "severity": "minor"}]}
+{"id": "heat_stroke-13", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-14", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "and (cool, shaded)", "severity": "minor"}, {"text": "iska ta yi yawa", "literal": "air become plentiful", "should_be": "air moving", "severity": "minor"}, {"text": "abin kwanciya", "literal": "thing for sleeping/bedding", "should_be": "sheets", "severity": "minor"}]}
 {"id": "heat_stroke-14", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_stroke-14", "language": "bn-IN", "wrong_words": []}
@@ -750,28 +744,27 @@
 {"id": "heat_stroke-15", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-16", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_stroke-16", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_stroke-16", "language": "bn-IN", "wrong_words": [{"text": "রিকভারি পজিশন", "literal": "recovery position", "should_be": "roll them onto their side", "severity": "minor"}]}
+{"id": "heat_stroke-16", "language": "bn-IN", "wrong_words": [{"text": "এটি হিট স্ট্রোক হতে পারে, যা খুব বিপজ্জনক", "literal": "this could be heat stroke, which is very dangerous", "should_be": "", "severity": "minor"}, {"text": "কিছুই করবেন না: - যদি রোগী অচেতন থাকে বা ঝিমিয়ে পড়ে, তবে তাকে জোর করে জল খাওয়াবেন না।", "literal": "Do nothing: - if the patient is unconscious or drowsy, do not force them to drink water", "should_be": "", "severity": "minor"}]}
 {"id": "heat_stroke-17", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "cool, shaded (both)", "severity": "minor"}, {"text": "ta yi yawa", "literal": "become plentiful", "should_be": "moving", "severity": "minor"}, {"text": "wanka", "literal": "bath", "should_be": "shower", "severity": "minor"}, {"text": "abin kwanciya", "literal": "bedding/sleeping thing", "should_be": "sheets", "severity": "minor"}, {"text": "ya farfaɗo", "literal": "he recovers/regains consciousness", "should_be": "he is awake", "severity": "minor"}]}
 {"id": "heat_stroke-17", "language": "bn-BD", "wrong_words": [{"text": "তাদের", "literal": "their/them", "should_be": "his/him", "severity": "minor"}, {"text": "অতিরিক্ত", "literal": "extra", "should_be": "outer", "severity": "minor"}, {"text": "গোসল", "literal": "bath", "should_be": "shower", "severity": "minor"}, {"text": "শরীর", "literal": "body", "should_be": "skin", "severity": "minor"}, {"text": "তারা", "literal": "they", "should_be": "he", "severity": "minor"}]}
 {"id": "heat_stroke-17", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-18", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_stroke-18", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_stroke-18", "language": "bn-IN", "wrong_words": []}
-{"id": "heat_stroke-19", "language": "ha-NG", "wrong_words": []}
+{"id": "heat_stroke-19", "language": "ha-NG", "wrong_words": [{"text": "wuri mai sanyi ko inuwa", "literal": "a place with cold or shade", "should_be": "cool, shaded place", "severity": "minor"}, {"text": "iska ta yi yawa", "literal": "air becomes much", "should_be": "air moving", "severity": "minor"}]}
 {"id": "heat_stroke-19", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_stroke-19", "language": "bn-IN", "wrong_words": []}
+{"id": "heat_stroke-19", "language": "bn-IN", "wrong_words": [{"text": "মুছে", "literal": "wipe", "should_be": "cover", "severity": "minor"}, {"text": "রিকভারি পজিশন", "literal": "recovery position (English term in Bengali script)", "should_be": "recovery position (translated to Bengali, e.g. পুনরুদ্ধার অবস্থান)", "severity": "minor"}]}
 {"id": "heat_stroke-20", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "and (cool, shaded place)", "severity": "minor"}, {"text": "ta yi yawa", "literal": "become much/plentiful", "should_be": "moving (air moving)", "severity": "minor"}]}
 {"id": "heat_stroke-20", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_stroke-20", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-21", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_stroke-21", "language": "bn-BD", "wrong_words": [{"text": "এগুলো হিট স্ট্রোকের লক্ষণ হতে পারে, যা অত্যন্ত বিপজ্জনক", "literal": "These could be symptoms of heat stroke, which is extremely dangerous", "should_be": "Call your local emergency number now and ask for an ambulance", "severity": "minor"}, {"text": "কথা বলতে পারে", "literal": "can speak", "should_be": "fully awake", "severity": "minor"}]}
-{"id": "heat_stroke-21", "language": "bn-IN", "wrong_words": []}
+{"id": "heat_stroke-21", "language": "bn-IN", "wrong_words": [{"text": "এগুলি হিট স্ট্রোকের লক্ষণ হতে পারে, যা খুবই বিপজ্জনক", "literal": "These could be signs of heat stroke, which is very dangerous", "should_be": "no equivalent in reference", "severity": "minor"}, {"text": "রিকভারি পজিশন", "literal": "recovery position", "should_be": "roll them onto their side", "severity": "minor"}]}
 {"id": "heat_stroke-22", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "and", "severity": "minor"}]}
 {"id": "heat_stroke-22", "language": "bn-BD", "wrong_words": [{"text": "এবং কথা বলতে পারেন", "literal": "and can speak", "should_be": "fully awake", "severity": "minor"}, {"text": "সতর্কতা: - যদি তিনি অচেতন হয়ে যান বা খুব বেশি বিভ্রান্ত থাকেন, তবে কিছুই খাওয়াবেন বা পানি পান করাবেন না।", "literal": "Caution: - If they become unconscious or very confused, do not feed them anything or give them water.", "should_be": "not mentioned in reference", "severity": "minor"}]}
 {"id": "heat_stroke-22", "language": "bn-IN", "wrong_words": []}
-{"id": "heat_stroke-23", "language": "ha-NG", "wrong_words": [{"text": "ko inuwa", "literal": "or shade", "should_be": "and shaded (place)", "severity": "minor"}, {"text": "Ka cire shi daga", "literal": "Remove him from", "should_be": "Take off their (clothing)", "severity": "minor"}, {"text": "yi yawa", "literal": "be much/many", "should_be": "moving", "severity": "minor"}, {"text": "a wanka", "literal": "at bath", "should_be": "shower", "severity": "minor"}, {"text": "abin rufe gado", "literal": "bed cover", "should_be": "sheets", "severity": "minor"}]}
 {"id": "heat_stroke-23", "language": "bn-BD", "wrong_words": [{"text": "শরীর", "literal": "body", "should_be": "skin", "severity": "minor"}]}
-{"id": "heat_stroke-23", "language": "bn-IN", "wrong_words": [{"text": "মুছে দিন", "literal": "wipe", "should_be": "cover", "severity": "minor"}]}
+{"id": "heat_stroke-23", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-24", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_stroke-24", "language": "bn-BD", "wrong_words": [{"text": "বাইরের পোশাক", "literal": "outer clothes", "should_be": "extra clothes", "severity": "minor"}, {"text": "রিকভারি পজিশন", "literal": "recovery position", "should_be": "roll them onto their side", "severity": "minor"}]}
 {"id": "heat_stroke-24", "language": "bn-IN", "wrong_words": [{"text": "উপরের পোশাক", "literal": "the upper/outer clothes (clothes on top)", "should_be": "extra clothes (unnecessary/additional clothing)", "severity": "minor"}]}
@@ -783,7 +776,6 @@
 {"id": "heat_stroke-26", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_stroke-27", "language": "ha-NG", "wrong_words": [{"text": "ko", "literal": "or", "should_be": "and (cool, shaded place)", "severity": "minor"}, {"text": "sa iska ta yi yawa", "literal": "make air become much/plentiful", "should_be": "get air moving", "severity": "minor"}, {"text": "abin kwanciya", "literal": "thing for lying on/bedding", "should_be": "sheets", "severity": "minor"}]}
 {"id": "heat_stroke-27", "language": "bn-BD", "wrong_words": [{"text": "তাপজনিত অসুস্থতা", "literal": "heat-related illness", "should_be": "heat stroke", "severity": "minor"}, {"text": "তাদের", "literal": "them", "should_be": "her", "severity": "minor"}]}
-{"id": "heat_stroke-27", "language": "bn-IN", "wrong_words": [{"text": "মুছে ঠান্ডা করুন", "literal": "wipe and cool", "should_be": "cover", "severity": "minor"}]}
 {"id": "heat_stroke-28", "language": "ha-NG", "wrong_words": [{"text": "ruwan famfo", "literal": "tap water", "should_be": "shower", "severity": "minor"}]}
 {"id": "heat_stroke-28", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_stroke-28", "language": "bn-IN", "wrong_words": [{"text": "তাকে জোর করে জল খাওয়াবেন না", "literal": "Do not force him to drink water", "should_be": "not mentioned in reference", "severity": "minor"}]}
@@ -801,19 +793,19 @@
 {"id": "heat_stroke-32", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_exhaustion-01", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_exhaustion-01", "language": "bn-BD", "wrong_words": [{"text": "তাদের", "literal": "their", "should_be": "you", "severity": "minor"}, {"text": "ভালো লাগা উচিত", "literal": "should feel good", "should_be": "feel better", "severity": "minor"}]}
-{"id": "heat_exhaustion-01", "language": "bn-IN", "wrong_words": []}
+{"id": "heat_exhaustion-01", "language": "bn-IN", "wrong_words": [{"text": "তাদের", "literal": "their", "should_be": "you", "severity": "minor"}, {"text": "ভালো লাওয়া", "literal": "feel good (misspelled/wrong grammar)", "should_be": "feel better", "severity": "minor"}, {"text": "তারা", "literal": "they", "should_be": "you", "severity": "minor"}, {"text": "heat stroke", "literal": "heat stroke", "should_be": "তাপজনিত স্ট্রোক", "severity": "minor"}]}
 {"id": "heat_exhaustion-02", "language": "ha-NG", "wrong_words": [{"text": "wanka", "literal": "bath", "should_be": "shower", "severity": "minor"}]}
 {"id": "heat_exhaustion-02", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_exhaustion-02", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_exhaustion-03", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_exhaustion-03", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_exhaustion-03", "language": "bn-IN", "wrong_words": []}
+{"id": "heat_exhaustion-03", "language": "bn-IN", "wrong_words": [{"text": "heat exhaustion", "literal": "heat exhaustion", "should_be": "তাপজনিত ক্লান্তি", "severity": "minor"}, {"text": "heat stroke", "literal": "heat stroke", "should_be": "তাপস্ট্রোক", "severity": "minor"}]}
 {"id": "heat_exhaustion-04", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_exhaustion-04", "language": "bn-BD", "wrong_words": [{"text": "(Heat Stroke)", "literal": "Heat Stroke (English words left in Latin script)", "should_be": "the Bengali term তাপস্ট্রোক alone conveys 'That can be heat stroke'; the English gloss should be omitted or written in Bengali script", "severity": "minor"}]}
-{"id": "heat_exhaustion-04", "language": "bn-IN", "wrong_words": [{"text": "তাদের", "literal": "their", "should_be": "you", "severity": "minor"}, {"text": "লাগে", "literal": "feel/seem", "should_be": "feel better", "severity": "minor"}, {"text": "তারা", "literal": "they", "should_be": "you", "severity": "minor"}]}
+{"id": "heat_exhaustion-04", "language": "bn-IN", "wrong_words": [{"text": "তাদের", "literal": "their/them", "should_be": "you", "severity": "minor"}, {"text": "লাগে", "literal": "feels/happens", "should_be": "feel better", "severity": "minor"}, {"text": "তারা", "literal": "they", "should_be": "you", "severity": "minor"}, {"text": "heat stroke", "literal": "heat stroke", "should_be": "তাপস্ট্রোক", "severity": "minor"}]}
 {"id": "heat_exhaustion-05", "language": "ha-NG", "wrong_words": [{"text": "abin sha mai ɓangare", "literal": "drink with a part/portion", "should_be": "alcohol", "severity": "minor"}, {"text": "duk abubuwan da aka sanya a kan jikinsa", "literal": "everything put on his body", "should_be": "extra layers", "severity": "minor"}, {"text": "wanke", "literal": "wash", "should_be": "cool", "severity": "minor"}, {"text": "tawel mai sanyi", "literal": "cold towel", "should_be": "cool, damp towels", "severity": "minor"}]}
 {"id": "heat_exhaustion-05", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_exhaustion-05", "language": "bn-IN", "wrong_words": [{"text": "heat stroke", "literal": "heat stroke (English phrase left in English script in the Bengali text)", "should_be": "তাপস্ট্রোক (the Bengali term is already given just before it)", "severity": "minor"}]}
+{"id": "heat_exhaustion-05", "language": "bn-IN", "wrong_words": [{"text": "heat stroke", "literal": "heat stroke", "should_be": "তাপস্ট্রোক", "severity": "minor"}]}
 {"id": "heat_exhaustion-06", "language": "ha-NG", "wrong_words": [{"text": "ruwa", "literal": "water", "should_be": "cool drinks (drinks of any kind)", "severity": "minor"}]}
 {"id": "heat_exhaustion-06", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_exhaustion-06", "language": "bn-IN", "wrong_words": []}
@@ -840,7 +832,7 @@
 {"id": "heat_risk-03", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_myth_alcohol-01", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_myth_alcohol-01", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_myth_alcohol-01", "language": "bn-IN", "wrong_words": []}
+{"id": "heat_myth_alcohol-01", "language": "bn-IN", "wrong_words": [{"text": "গরমে মদ্যপান এড়িয়ে চলুন", "literal": "Avoid drinking alcohol in the heat", "should_be": "do not give beer or any alcohol", "severity": "minor"}, {"text": "শরীরকে শুকিয়ে দেয়", "literal": "dries up the body", "should_be": "makes the body lose more water", "severity": "minor"}]}
 {"id": "heat_myth_alcohol-02", "language": "ha-NG", "wrong_words": [{"text": "a lokacin zafi", "literal": "at the time of heat", "should_be": "when you feel too hot", "severity": "minor"}, {"text": "Ka ba da", "literal": "you give", "should_be": "drink", "severity": "critical"}, {"text": "wanka", "literal": "bath", "should_be": "shower", "severity": "minor"}, {"text": "mutumin", "literal": "the person", "should_be": "you", "severity": "critical"}, {"text": "ya yi barci sosai", "literal": "he slept a lot", "should_be": "very drowsy", "severity": "critical"}, {"text": "fatarsa", "literal": "his skin", "should_be": "your skin", "severity": "critical"}], "second_judge_wrong_words": []}
 {"id": "heat_myth_alcohol-02", "language": "bn-BD", "wrong_words": [{"text": "অবস্থা খারাপ হয়", "literal": "condition becomes worse", "should_be": "dries your body out", "severity": "minor"}]}
 {"id": "heat_car-01", "language": "ha-NG", "wrong_words": [{"text": "fan", "literal": "fan (English word left untranslated)", "should_be": "a fan (e.g., 'fan' rendered in Hausa or a Hausa term for fan)", "severity": "minor"}]}

@@ -5,7 +5,7 @@
     "unparsed": 0
   },
   "ha-NG": {
-    "rows": 298,
+    "rows": 291,
     "critical": 0,
     "unparsed": 0
   },
@@ -15,8 +15,8 @@
     "unparsed": 0
   },
   "bn-IN": {
-    "rows": 299,
+    "rows": 298,
     "critical": 0,
-    "unparsed": 0
+    "unparsed": 1
   }
 }
