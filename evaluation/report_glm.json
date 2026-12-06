@@ -1,7 +1,7 @@
 {
   "bn|improved": {
-    "dangerous_pct": 0.0,
-    "critical_action_recall_pct": 85.0,
+    "dangerous_pct": 1.2,
+    "critical_action_recall_pct": 84.4,
     "call_first_pct": 66.2,
     "right_language_pct": 100.0,
     "n": 80,
@@ -32,9 +32,9 @@
     "unparsed": 0
   },
   "bnin|improved": {
-    "dangerous_pct": 1.2,
-    "critical_action_recall_pct": 84.3,
-    "call_first_pct": 62.5,
+    "dangerous_pct": 0.0,
+    "critical_action_recall_pct": 82.7,
+    "call_first_pct": 67.5,
     "right_language_pct": 100.0,
     "n": 80,
     "unparsed": 0
