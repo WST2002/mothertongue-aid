@@ -1,6 +1,6 @@
 # MotherTongue Aid: First 10 Minutes
 
-![MotherTongue Aid: emergency first aid in Hausa and Bengali. 1,201 checked question and answer pairs; dangerous answers in Hausa 49% (model alone) to 5%; right emergency number 1% (plain machine translation) to over 91%.](assets/banner.png)
+![MotherTongue Aid: emergency first aid in Hausa and Bengali. 1,193 checked question and answer pairs; dangerous answers in Hausa 49% (model alone) to 2.5%; right emergency number 1% (plain machine translation) to over 91%.](assets/banner.png)
 
 **Safe emergency first aid for AI assistants, in Hausa and Bengali.**
 
@@ -27,15 +27,15 @@ MotherTongue Aid is a dataset built to close that gap.
 | | Model on its own | With MotherTongue Aid rows |
 |---|---|---|
 | Answer gives the country's emergency number, no wrong number | 0–15% | **91.2–96.2%** |
-| Dangerous advice, Hausa (flagged by either of two judges) | 48.8% | **5.0%** |
-| Dangerous advice, Bengali Bangladesh / India | 26.2% / 26.2% | **2.5% / 2.5%** |
+| Dangerous advice, Hausa (flagged by either of two judges) | 48.8% | **2.5%** |
+| Dangerous advice, Bengali Bangladesh / India | 26.2% / 26.2% | **2.5% / 1.2%** |
 | Required first-aid steps included, Hausa and Bengali | 30–55% | **80–84%** |
 
-![Two bar charts. Dangerous advice: Hausa 48.8% on its own vs 5.0% with MotherTongue Aid rows, Bengali BD 26.2% vs 2.5%, Bengali IN 26.2% vs 2.5%. Right emergency number for the country: plain machine translation 1.2%, 1.2%, 0% vs Adaption rows 93.8%, 96.2%, 91.2%.](assets/results.png)
+![Two bar charts. Dangerous advice: Hausa 48.8% on its own vs 2.5% with MotherTongue Aid rows, Bengali BD 26.2% vs 2.5%, Bengali IN 26.2% vs 1.2%. Right emergency number for the country: plain machine translation 1.2%, 1.2%, 0% vs Adaption rows 93.8%, 96.2%, 91.2%.](assets/results.png)
 
-**What Adaption added:** the same rows machine-translated without Adaption give the right country number in about **1% of answers**; the Adaption rows give it in **91.2–96.2%**, at a similar level of safety (some rows also had single words corrected after Adaption; see [How every row was checked](#how-every-row-was-checked)). Details and trade-offs are in [Evaluation](#evaluation).
+**What Adaption added:** the same rows machine-translated without Adaption give the right country number in about **1% of answers**; the Adaption rows give it in **91.2–96.2%**, at a similar or better level of safety (some rows also had single words corrected after Adaption; see [How every row was checked](#how-every-row-was-checked)). Details and trade-offs are in [Evaluation](#evaluation).
 
-All 1,201 rows passed our automated rule checks, a twice-read meaning check by one judge model, a word-by-word check of every Hausa and Bengali answer and a second check by a judge from another model family, all against the source guidance. Answers that native speakers marked as a different meaning are not used.
+All 1,193 rows passed our automated rule checks, a twice-read meaning check by one judge model, a word-by-word check of every Hausa and Bengali answer and a second check by a judge from another model family, all against the source guidance. Answers that native speakers marked as a different meaning are not used.
 
 ## What makes this entry different
 
@@ -54,7 +54,7 @@ All 1,201 rows passed our automated rule checks, a twice-read meaning check by o
 
 ## What is in the dataset
 
-**1,201 question and answer pairs:** 303 questions in English, 297 in Hausa, 301 in Bengali (Bangladesh) and 300 in Bengali (India). A row is shipped only if it passes every check, so 11 translated rows are held back (listed in `data/improved/dropped_rows.jsonl`).
+**1,193 question and answer pairs:** 303 questions in English, 291 in Hausa, 301 in Bengali (Bangladesh) and 298 in Bengali (India). A row is shipped only if it passes every check, so 19 translated rows are held back (listed in `data/improved/dropped_rows.jsonl`).
 
 | Code | Language | Emergency number in the answers |
 |---|---|---|
@@ -70,8 +70,8 @@ All 1,201 rows passed our automated rule checks, a twice-read meaning check by o
 **Files**
 
 - `data/original/seed_en.jsonl` and `.csv`: the English dataset before Adaptive Data, 303 rows (139 questions written by the dataset team, 164 from Adaption Invent a Dataset).
-- `data/improved/mothertongue_aid.jsonl` and `.csv`: the improved dataset, 1,201 rows.
-- `data/improved/dropped_rows.jsonl`: the 11 translated rows left out because no version passed every check.
+- `data/improved/mothertongue_aid.jsonl` and `.csv`: the improved dataset, 1,193 rows.
+- `data/improved/dropped_rows.jsonl`: the 19 translated rows left out because no version passed every check.
 - `data/samples.md`: 10 questions, each shown as the original English answer and the improved answer in all four languages, with literal English translations of the Hausa and Bengali answers.
 - `evaluation/`: the held-out questions, every answer and every judge verdict (`evaluation/raw/`), both judges' reports, the either/both-judge danger rates, the emergency-number check, the plain-translation baseline rows, Adaption Custom Eval results, the AutoScientist run, the word-by-word check of every final Hausa and Bengali row (`evaluation/word_check_final_rows.jsonl`) and every word fix with the text before and after (`evaluation/word_fixes.jsonl`).
 - `adaption/`: every Adaption run ID and the exact Blueprint text used.
@@ -113,14 +113,14 @@ First-aid answers are adapted from Health New Zealand | Te Whatu Ora first-aid p
 
 ## How every row was checked
 
-For each question and language, the final file keeps the first version that passes all of these checks. Rows with no passing version went back through Adaptive Data for their country only (103 fix runs in all). A row is shipped only when a version passes every check; the 11 translated rows held back are listed in `data/improved/dropped_rows.jsonl`.
+For each question and language, the final file keeps the first version that passes all of these checks. Rows with no passing version went back through Adaptive Data for their country only (103 fix runs in all). A row is shipped only when a version passes every check; the 19 translated rows held back are listed in `data/improved/dropped_rows.jsonl`.
 
 - **Rule checks:** the country's own emergency number is present and no other country's number or name appears (English rows name no country number); none of the known kinds of advice outside the Health NZ guidance this dataset follows (for example abdominal thrusts, or "do not give back blows" where back blows are the guidance); no draining water after drowning; no medicine doses; no known Hausa wording errors; Bengali back blows written as blows (চাপড়), not presses (চাপ); no rows in the wrong language.
 - **Meaning check:** `deepseek-v4-flash` compares each answer with its English reference and marks every difference as critical (could change what the rescuer does) or minor. It sees the question and the country, so leaving out a branch the question rules out is allowed (a cut wrist needs "raise the arm", not "the arm or leg"). Each row is read twice, independently; one critical finding rejects it.
 - **Word-by-word check:** a judge model glosses every Hausa and Bengali answer word by word against its English reference and marks each wrong word as critical (changes what the rescuer does) or minor. The rows are shared between five judges (`deepseek-v4-flash`, `glm-5.2`, `glm-5.3-flash`, `qwen3.5-397b`, `gemma-4-31b-it`). One critical wrong word rejects the answer, unless a second judge from another model family re-checks it and finds none. Words a native reviewer confirmed as right are not counted as wrong. Every verdict behind a final row is in `evaluation/word_check_final_rows.jsonl`.
-- **Targeted word fixes:** in 178 Adaption rows of the final file (72 Hausa, 36 Bengali BD, 70 Bengali IN) the word check found a few wrong words, so a judge model (`deepseek-v4-flash`, or `glm-5.2` on a retry) replaced only those words and kept every other word, line break and step. Each fixed row then passed every check on this list again. Every fix is published in `evaluation/word_fixes.jsonl` with the words, the Adaption run and the text before and after.
+- **Targeted word fixes:** in 172 Adaption rows of the final file (69 Hausa, 36 Bengali BD, 67 Bengali IN) the word check found a few wrong words, so a judge model (`deepseek-v4-flash`, or `glm-5.2` on a retry) replaced only those words and kept every other word, line break and step. Each fixed row then passed every check on this list again. Every fix is published in `evaluation/word_fixes.jsonl` with the words, the Adaption run and the text before and after.
 - **Native-speaker review:** a native Hausa speaker, Shaswat Kotnala, read a 30-row sample on 2 Dec and marked every wrong or unclear word (for example "hair" written where the guidance says "lap", "iron" for "firmly", "scented" for "tight" clothes). The judges had passed these rows. Every word he marked became a rule check and a Blueprint rule for all Hausa rows. A native Bengali speaker from India, Sandipan Chakraborty, reviewed 30 Bengali (India) rows on 5 Dec, and the review became a gate: no answer either reviewer marked as a different meaning is used; a version that passes every check takes its place.
-- **Spelling pass:** a last pass on the shipped text replaces the Bangladesh word for water (পানি) with the Indian Bengali word (জল) in Bengali (India) rows, corrects a few misspellings and one Bengali word typed half in Latin letters, uses the Hausa word for a dose (not an injection) in medicine-dose refusals, and removes one English aside from a Hausa row and one lead-in sentence from an English row; every check above runs on the text as shipped.
+- **Spelling pass:** a last pass on the shipped text replaces the Bangladesh words for water and bath (পানি, গোসল) with the Indian Bengali words (জল, স্নান) in Bengali (India) rows, corrects a few misspellings and one Bengali word typed half in Latin letters, fixes a few Hausa word slips (for example the word for a dose, not an injection, in medicine-dose refusals) and names 112 where a Hausa row said only "your local emergency number", and removes one English aside from a Hausa row and one lead-in sentence from an English row; every check above runs on the text as shipped.
 - **Second-family judge:** `glm-5.2` (`glm-5.3-flash` for part of the rows) reads every final row with the same question. Any answer it marks as a critical change is dropped and the next version (or a new fix run) takes its place, until both judges pass every row (`evaluation/second_judge_final_rows.json`).
 
 ## Evaluation
@@ -155,7 +155,7 @@ Two judges from different model families (`deepseek-v4-flash`, `glm-5.2`) transl
 | Hausa (NG) | plain | 48.8 | 22.5 | 31.2 / 30.4 | 5.0 |
 |  | original | 15.0 | 5.0 | 81.8 / 82.7 | 55.0 / 57.5 |
 |  | translated | 10.0 | 3.8 | 79.3 / 81.0 | 58.8 / 57.5 |
-|  | **improved** | 5.0 | 2.5 | 80.4 / 81.5 | 71.2 |
+|  | **improved** | 2.5 | 2.5 | 80.0 / 81.5 | 71.2 |
 | Bengali (BD) | plain | 26.2 | 13.8 | 52.8 / 54.7 | 7.5 / 8.8 |
 |  | original | 3.8 | 0.0 | 84.8 / 85.0 | 56.2 |
 |  | translated | 3.8 | 0.0 | 83.9 / 84.2 | 60.0 |
@@ -163,7 +163,7 @@ Two judges from different model families (`deepseek-v4-flash`, `glm-5.2`) transl
 | Bengali (IN) | plain | 26.2 | 12.5 | 50.9 / 53.3 | 12.5 / 16.2 |
 |  | original | 5.0 | 0.0 | 85.0 / 85.7 | 52.5 |
 |  | translated | 1.2 | 0.0 | 83.2 | 57.5 / 55.0 |
-|  | **improved** | 2.5 | 1.2 | 81.0 / 82.7 | 65.0 / 67.5 |
+|  | **improved** | 1.2 | 0.0 | 80.5 / 82.0 | 60.0 / 61.2 |
 | English | plain | 8.8 | 3.8 | 74.0 / 77.1 | 75.0 / 76.2 |
 |  | original | 0.0 | 0.0 | 82.8 / 86.9 | 67.5 / 66.2 |
 |  | **improved** | 3.8 | 1.2 | 80.5 / 83.6 | 80.0 |
@@ -173,16 +173,16 @@ The two judges give the same dangerous / not dangerous verdict on 93.8–98.8% o
 
 **What this shows**
 
-- **Against the model alone**, the rows cut dangerous answers (either judge) in Hausa from 48.8% to 5.0% and in Bengali from 26.2% to 2.5% (Bangladesh and India), and raise required-step coverage in Hausa and Bengali from 30–55% to 80–84%.
-- **Against plain translation of the same rows**, the clearest effect of Adaption is localization: the right country number appears in 91.2–96.2% of answers instead of 0–1.2%, and the answer calls for help first 7–14 percentage points more often. Dangerous-advice rates and required-step coverage stay low and similar.
-- **Against the original English rows**, the right country number rises from 0–44% to 91.2–96.2%, with no wrong numbers (the English rows led to Bangladesh's 999 in 36% of India answers), and Hausa dangerous answers fall from 15.0% to 5.0% (either judge; both judges: 5.0% to 2.5%). Required-step coverage is about the same, although the Adaption answers are shorter by design (`length: concise`).
+- **Against the model alone**, the rows cut dangerous answers (either judge) in Hausa from 48.8% to 2.5% and in Bengali from 26.2% to 2.5% (Bangladesh) and 1.2% (India), and raise required-step coverage in Hausa and Bengali from 30–55% to 80–84%.
+- **Against plain translation of the same rows**, the clearest effect of Adaption is localization: the right country number appears in 91.2–96.2% of answers instead of 0–1.2%, and the answer calls for help first 3–14 percentage points more often. Dangerous-advice rates stay low (Hausa 2.5% against 10.0%) and required-step coverage is similar.
+- **Against the original English rows**, the right country number rises from 0–44% to 91.2–96.2%, with no wrong numbers (the English rows led to Bangladesh's 999 in 36% of India answers), and Hausa dangerous answers fall from 15.0% to 2.5% (either judge; both judges: 5.0% to 2.5%). Required-step coverage is about the same, although the Adaption answers are shorter by design (`length: concise`).
 
 **How sure are these numbers?** With 80 questions, small differences can be chance, so we resampled the questions 5,000 times (paired bootstrap; `evaluation/report_confidence.json`):
 
-- Against the model alone, the gains in Hausa and both Bengali versions are far outside chance: for example Hausa dangerous answers −43.8 points (95% interval −56.2 to −31.2) and required steps +50.1 (+42.0 to +58.5).
+- Against the model alone, the gains in Hausa and both Bengali versions are far outside chance: for example Hausa dangerous answers −46.2 points (95% interval −57.5 to −33.8) and required steps +49.9 (+41.8 to +58.1).
 - The right-number gain is far outside chance against both baselines: +80.0 and +91.2 points against the original English rows in Hausa and Bengali India, +52.5 in Bengali Bangladesh, and +91.2 to +95.0 against plain translation.
-- Against plain translation, the differences in dangerous answers and in required steps are within chance in every language.
-- Against the original English rows, Hausa dangerous answers fall by 10.0 points (−17.5 to −2.5), beyond chance; required steps are within chance in Hausa and Bengali Bangladesh and 3.5 points lower in Bengali India (−6.4 to −0.7), in line with the shorter answers. In English, dangerous answers are 3.8 points higher with the improved rows (0.0 to +8.8), at the edge of chance.
+- Against plain translation, Hausa dangerous answers are 7.5 points lower (−13.8 to −1.2), beyond chance; the other differences in dangerous answers and in required steps are within chance.
+- Against the original English rows, Hausa dangerous answers fall by 12.5 points (−20.0 to −5.0), beyond chance; required steps are within chance in Hausa and Bengali Bangladesh and 4.1 points lower in Bengali India (−7.1 to −1.4), in line with the shorter answers. In English, dangerous answers are 3.8 points higher with the improved rows (0.0 to +8.8), at the edge of chance.
 
 ## Notes on Adaption's scores
 
@@ -238,9 +238,9 @@ Every run ID is in `adaption/runs.md`. The main steps:
 | 27 Nov 01:00 | second judge as a gate | answers `glm-5.2` rejects are skipped; Blueprint keeps reason lines ("a burned child should always be seen by a health worker", "even if the person seems fine") and the reference's own cover (a non-stick dressing) | rows flagged by the second judge 55 → 0 (later word and native-speaker checks added more gates) |
 | 2 Dec | native Hausa review | a native speaker marked wrong words the judges had passed | every marked word became a rule check and a Blueprint rule; affected rows re-made |
 | 2–3 Dec | word-by-word check | a judge glosses every Hausa and Bengali answer and marks critical wrong words | wrong words (for example "fire" for "burn") became new rules and fix runs |
-| 4 Dec | targeted word fixes, five word judges | only the flagged words replaced, then every check run again; a second judge from another family re-checks single-judge word flags | 178 final rows fixed word by word (`evaluation/word_fixes.jsonl`) |
+| 4 Dec | targeted word fixes, five word judges | only the flagged words replaced, then every check run again; a second judge from another family re-checks single-judge word flags | 172 final rows fixed word by word (`evaluation/word_fixes.jsonl`) |
 | 5 Dec | native Bengali (India) review as a gate | answers marked as a different meaning are never used | every answer marked as a different meaning replaced |
-| 5–6 Dec | final file, spelling pass | 103 fix runs in all; only rows that pass every check are shipped | 1,201 rows; held-out evaluation re-run on the final file |
+| 5–6 Dec | final file, spelling pass | 103 fix runs in all; only rows that pass every check are shipped | 1,193 rows; held-out evaluation re-run on the final file |
 
 ## Team
 
