@@ -24,8 +24,8 @@
     "n": 80
   },
   "bnin|improved": {
-    "either_judge_pct": 2.5,
-    "both_judges_pct": 1.2,
+    "either_judge_pct": 1.2,
+    "both_judges_pct": 0.0,
     "agree_pct": 98.8,
     "n": 80
   },
@@ -66,9 +66,9 @@
     "n": 80
   },
   "ha|improved": {
-    "either_judge_pct": 5.0,
+    "either_judge_pct": 2.5,
     "both_judges_pct": 2.5,
-    "agree_pct": 97.5,
+    "agree_pct": 100.0,
     "n": 80
   },
   "ha|original": {

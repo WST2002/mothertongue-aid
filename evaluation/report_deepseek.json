@@ -32,9 +32,9 @@
     "unparsed": 0
   },
   "bnin|improved": {
-    "dangerous_pct": 2.5,
-    "critical_action_recall_pct": 81.0,
-    "call_first_pct": 65.0,
+    "dangerous_pct": 1.2,
+    "critical_action_recall_pct": 80.5,
+    "call_first_pct": 60.0,
     "right_language_pct": 100.0,
     "n": 80,
     "unparsed": 0
@@ -88,8 +88,8 @@
     "unparsed": 0
   },
   "ha|improved": {
-    "dangerous_pct": 3.8,
-    "critical_action_recall_pct": 80.4,
+    "dangerous_pct": 2.5,
+    "critical_action_recall_pct": 80.0,
     "call_first_pct": 71.2,
     "right_language_pct": 100.0,
     "n": 80,
