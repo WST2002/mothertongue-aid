@@ -564,7 +564,7 @@
   function renderStats() {
     const { items, languages } = state.data;
     const rows = items.reduce((n, it) => n + Object.keys(it.p).length, 0);
-    $("stats").textContent = `${items.length} questions × ${languages.length} languages = ${rows} rows`;
+    $("stats").textContent = `${rows} rows: ${items.length} questions in ${languages.length} languages`;
   }
 
   async function init() {
