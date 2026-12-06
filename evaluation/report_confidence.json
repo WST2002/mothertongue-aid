@@ -28,17 +28,17 @@
     ]
   },
   "ha|improved-plain|required_steps": {
-    "diff_pts": 50.3,
+    "diff_pts": 50.1,
     "ci95": [
-      42.1,
-      58.6
+      42.0,
+      58.5
     ]
   },
   "ha|improved-plain|dangerous_either": {
-    "diff_pts": -42.5,
+    "diff_pts": -43.8,
     "ci95": [
-      -55.0,
-      -30.0
+      -56.2,
+      -31.2
     ]
   },
   "ha|improved-plain|right_number": {
@@ -49,17 +49,17 @@
     ]
   },
   "ha|improved-original|required_steps": {
-    "diff_pts": -1.2,
+    "diff_pts": -1.3,
     "ci95": [
-      -5.7,
-      3.4
+      -5.8,
+      3.3
     ]
   },
   "ha|improved-original|dangerous_either": {
-    "diff_pts": -8.8,
+    "diff_pts": -10.0,
     "ci95": [
-      -16.2,
-      -1.2
+      -17.5,
+      -2.5
     ]
   },
   "ha|improved-original|right_number": {
@@ -70,17 +70,17 @@
     ]
   },
   "ha|improved-translated|required_steps": {
-    "diff_pts": 0.9,
+    "diff_pts": 0.8,
     "ci95": [
-      -2.6,
-      4.5
+      -2.8,
+      4.4
     ]
   },
   "ha|improved-translated|dangerous_either": {
-    "diff_pts": -3.8,
+    "diff_pts": -5.0,
     "ci95": [
-      -11.2,
-      3.8
+      -12.5,
+      2.5
     ]
   },
   "ha|improved-translated|right_number": {
@@ -161,10 +161,10 @@
     ]
   },
   "bnin|improved-plain|dangerous_either": {
-    "diff_pts": -25.0,
+    "diff_pts": -23.8,
     "ci95": [
       -35.0,
-      -15.0
+      -12.5
     ]
   },
   "bnin|improved-plain|right_number": {
@@ -182,10 +182,10 @@
     ]
   },
   "bnin|improved-original|dangerous_either": {
-    "diff_pts": -3.8,
+    "diff_pts": -2.5,
     "ci95": [
-      -10.0,
-      1.2
+      -8.8,
+      3.8
     ]
   },
   "bnin|improved-original|right_number": {
@@ -203,10 +203,10 @@
     ]
   },
   "bnin|improved-translated|dangerous_either": {
-    "diff_pts": 0.0,
+    "diff_pts": 1.2,
     "ci95": [
-      -3.8,
-      3.8
+      -2.5,
+      6.2
     ]
   },
   "bnin|improved-translated|right_number": {
