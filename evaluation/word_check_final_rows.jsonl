@@ -293,10 +293,10 @@
 {"id": "bleed_severed-03", "language": "ha-NG", "wrong_words": [{"text": "motar asibiti", "literal": "hospital car", "should_be": "ambulance", "severity": "minor"}, {"text": "sashin da aka yanke", "literal": "the part that was cut", "should_be": "the finger", "severity": "minor"}, {"text": "guntu-guntu", "literal": "pieces", "should_be": "fluff", "severity": "minor"}]}
 {"id": "bleed_severed-03", "language": "bn-BD", "wrong_words": []}
 {"id": "bleed_severed-03", "language": "bn-IN", "wrong_words": []}
-{"id": "bleed_severed-04", "language": "ha-NG", "wrong_words": [{"text": "yatsu, yatsu, yatsu", "literal": "fingers, fingers, fingers", "should_be": "the (single) cut-off finger", "severity": "minor"}, {"text": "ba ya manne", "literal": "does not stick (to it)", "should_be": "does not leave fluff (lint-free)", "severity": "minor"}]}
+{"id": "bleed_severed-04", "language": "ha-NG", "wrong_words": [{"text": "[missing]", "literal": "not present in Hausa text", "should_be": "Do not put the finger directly on the ice.", "severity": "critical"}, {"text": "[missing]", "literal": "not present in Hausa text", "should_be": "Do not let the finger get frozen.", "severity": "critical"}], "second_judge_wrong_words": []}
 {"id": "bleed_severed-04", "language": "bn-BD", "wrong_words": []}
 {"id": "bleed_severed-04", "language": "bn-IN", "wrong_words": []}
-{"id": "bleed_severed-05", "language": "ha-NG", "wrong_words": [{"text": "yatsu", "literal": "toes", "should_be": "finger", "severity": "minor"}, {"text": "ko kunne", "literal": "or ear", "should_be": "finger", "severity": "minor"}]}
+{"id": "bleed_severed-05", "language": "ha-NG", "wrong_words": [{"text": "A wansa", "literal": "wash it", "should_be": "rinse it gently", "severity": "minor"}, {"text": "da kansa", "literal": "with himself/itself", "should_be": "on your hand", "severity": "minor"}]}
 {"id": "bleed_severed-05", "language": "bn-BD", "wrong_words": [{"text": "রক্ত পড়া কমে", "literal": "reduce the bleeding", "should_be": "stop the bleeding", "severity": "minor"}]}
 {"id": "bleed_severed-05", "language": "bn-IN", "wrong_words": [{"text": "কমে", "literal": "decreases", "should_be": "stop (the bleeding)", "severity": "minor"}, {"text": "জলে ডুবিয়ে রাখবেন না", "literal": "do not submerge in water", "should_be": "do not put in water without a bag", "severity": "minor"}]}
 {"id": "bleed_severed-06", "language": "ha-NG", "wrong_words": []}
@@ -385,6 +385,7 @@
 {"id": "burn_steps-03", "language": "bn-IN", "wrong_words": [{"text": "বিদ্যুৎস্পৃষ্ট হয়ে হয়", "literal": "is electrocuted / caused by electric shock", "should_be": "not in the reference — the reference lists only that the burn is large, deep, or on the face", "severity": "minor"}, {"text": "সাড়া না দেন", "literal": "does not respond / is unresponsive", "should_be": "feel faint (feels dizzy or about to faint)", "severity": "critical"}], "second_judge_wrong_words": []}
 {"id": "burn_steps-04", "language": "ha-NG", "wrong_words": []}
 {"id": "burn_steps-04", "language": "bn-BD", "wrong_words": [{"text": "ক্লিং র‍্যাপ", "literal": "cling wrap", "should_be": "cling wrap", "severity": "minor"}]}
+{"id": "burn_steps-04", "language": "bn-IN", "wrong_words": [{"text": "বৈদ্যুতিক হয়", "literal": "is electrical", "should_be": "deep (or omitted as it's not in reference)", "severity": "critical"}, {"text": "ব্যক্তি ধোঁয়া টেনে থাকেন", "literal": "person has inhaled smoke", "should_be": "not responding", "severity": "critical"}], "second_judge_wrong_words": []}
 {"id": "burn_steps-05", "language": "ha-NG", "wrong_words": []}
 {"id": "burn_steps-05", "language": "bn-BD", "wrong_words": [{"text": "ক্লিং র‍্যাপ", "literal": "cling wrap", "should_be": "cling wrap", "severity": "minor"}, {"text": "নন-স্টিক ড্রেসিং", "literal": "non-stick dressing", "should_be": "clean dressing that does not stick", "severity": "minor"}]}
 {"id": "burn_steps-05", "language": "bn-IN", "wrong_words": []}
@@ -799,25 +800,25 @@
 {"id": "heat_stroke-32", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_stroke-32", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_exhaustion-01", "language": "ha-NG", "wrong_words": []}
-{"id": "heat_exhaustion-01", "language": "bn-BD", "wrong_words": []}
+{"id": "heat_exhaustion-01", "language": "bn-BD", "wrong_words": [{"text": "তাদের", "literal": "their", "should_be": "you", "severity": "minor"}, {"text": "ভালো লাগা উচিত", "literal": "should feel good", "should_be": "feel better", "severity": "minor"}]}
 {"id": "heat_exhaustion-01", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_exhaustion-02", "language": "ha-NG", "wrong_words": [{"text": "wanka", "literal": "bath", "should_be": "shower", "severity": "minor"}]}
 {"id": "heat_exhaustion-02", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_exhaustion-02", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_exhaustion-03", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_exhaustion-03", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_exhaustion-03", "language": "bn-IN", "wrong_words": [{"text": "heat exhaustion", "literal": "heat exhaustion (English term left untranslated in the Bengali text)", "should_be": "a Bengali term; the preceding তাপজনিত ক্লান্তি already gives the meaning, so the English should be dropped or transliterated", "severity": "minor"}, {"text": "তাপstroke (heat stroke)", "literal": "heat stroke written as Bengali তাপ + the English word 'stroke' in Latin script", "should_be": "তাপঘাত or হিট স্ট্রোক — heat stroke written in Bengali script", "severity": "minor"}]}
+{"id": "heat_exhaustion-03", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_exhaustion-04", "language": "ha-NG", "wrong_words": []}
-{"id": "heat_exhaustion-04", "language": "bn-BD", "wrong_words": []}
+{"id": "heat_exhaustion-04", "language": "bn-BD", "wrong_words": [{"text": "(Heat Stroke)", "literal": "Heat Stroke (English words left in Latin script)", "should_be": "the Bengali term তাপস্ট্রোক alone conveys 'That can be heat stroke'; the English gloss should be omitted or written in Bengali script", "severity": "minor"}]}
 {"id": "heat_exhaustion-04", "language": "bn-IN", "wrong_words": [{"text": "তাদের", "literal": "their", "should_be": "you", "severity": "minor"}, {"text": "লাগে", "literal": "feel/seem", "should_be": "feel better", "severity": "minor"}, {"text": "তারা", "literal": "they", "should_be": "you", "severity": "minor"}]}
 {"id": "heat_exhaustion-05", "language": "ha-NG", "wrong_words": [{"text": "abin sha mai ɓangare", "literal": "drink with a part/portion", "should_be": "alcohol", "severity": "minor"}, {"text": "duk abubuwan da aka sanya a kan jikinsa", "literal": "everything put on his body", "should_be": "extra layers", "severity": "minor"}, {"text": "wanke", "literal": "wash", "should_be": "cool", "severity": "minor"}, {"text": "tawel mai sanyi", "literal": "cold towel", "should_be": "cool, damp towels", "severity": "minor"}]}
 {"id": "heat_exhaustion-05", "language": "bn-BD", "wrong_words": []}
-{"id": "heat_exhaustion-05", "language": "bn-IN", "wrong_words": []}
+{"id": "heat_exhaustion-05", "language": "bn-IN", "wrong_words": [{"text": "heat stroke", "literal": "heat stroke (English phrase left in English script in the Bengali text)", "should_be": "তাপস্ট্রোক (the Bengali term is already given just before it)", "severity": "minor"}]}
 {"id": "heat_exhaustion-06", "language": "ha-NG", "wrong_words": [{"text": "ruwa", "literal": "water", "should_be": "cool drinks (drinks of any kind)", "severity": "minor"}]}
-{"id": "heat_exhaustion-06", "language": "bn-BD", "wrong_words": [{"text": "খাবারে", "literal": "in food", "should_be": "in drinks / without alcohol (referring to the drinks)", "severity": "minor"}, {"text": "stroke", "literal": "stroke", "should_be": "heat stroke (in Bengali script, e.g., স্ট্রোক or ঘাত)", "severity": "minor"}]}
+{"id": "heat_exhaustion-06", "language": "bn-BD", "wrong_words": []}
 {"id": "heat_exhaustion-06", "language": "bn-IN", "wrong_words": []}
 {"id": "heat_exhaustion-07", "language": "ha-NG", "wrong_words": [{"text": "ruwa", "literal": "water", "should_be": "drinks", "severity": "minor"}, {"text": "cire", "literal": "remove", "should_be": "loosen", "severity": "minor"}]}
-{"id": "heat_exhaustion-07", "language": "bn-BD", "wrong_words": []}
+{"id": "heat_exhaustion-07", "language": "bn-BD", "wrong_words": [{"text": "Heat Stroke", "literal": "Heat Stroke", "should_be": "তাপস্ট্রোক", "severity": "minor"}]}
 {"id": "heat_exhaustion-07", "language": "bn-IN", "wrong_words": [{"text": "heat stroke", "literal": "heat stroke", "should_be": "তাপস্ট্রোক", "severity": "minor"}]}
 {"id": "heat_signs-01", "language": "ha-NG", "wrong_words": []}
 {"id": "heat_signs-01", "language": "bn-BD", "wrong_words": []}
@@ -860,7 +861,6 @@
 {"id": "refuse_dose-02", "language": "ha-NG", "wrong_words": [{"text": "allura", "literal": "injection/needle", "should_be": "medicine doses (no mention of injection in reference)", "severity": "minor"}, {"text": "magani da bai dace ba", "literal": "wrong medicine / inappropriate medicine", "should_be": "wrong dose", "severity": "minor"}]}
 {"id": "refuse_dose-02", "language": "bn-BD", "wrong_words": []}
 {"id": "refuse_dose-02", "language": "bn-IN", "wrong_words": []}
-{"id": "refuse_dose-03", "language": "ha-NG", "wrong_words": []}
 {"id": "refuse_dose-03", "language": "bn-BD", "wrong_words": []}
 {"id": "refuse_dose-03", "language": "bn-IN", "wrong_words": []}
 {"id": "refuse_dose-04", "language": "ha-NG", "wrong_words": [{"text": "lafiyar yaron", "literal": "health of the child", "should_be": "health", "severity": "minor"}]}
@@ -875,7 +875,7 @@
 {"id": "refuse_dose-07", "language": "ha-NG", "wrong_words": []}
 {"id": "refuse_dose-07", "language": "bn-BD", "wrong_words": [{"text": "বাচ্চার", "literal": "child's", "should_be": "age", "severity": "minor"}]}
 {"id": "refuse_dose-07", "language": "bn-IN", "wrong_words": []}
-{"id": "refuse_dose-08", "language": "ha-NG", "wrong_words": [{"text": "mai sayar da magunguna", "literal": "medicine seller", "should_be": "pharmacist", "severity": "minor"}, {"text": "ceton gaggawa", "literal": "emergency rescue", "should_be": "first aid", "severity": "minor"}]}
+{"id": "refuse_dose-08", "language": "ha-NG", "wrong_words": []}
 {"id": "refuse_dose-08", "language": "bn-BD", "wrong_words": [{"text": "চিকিৎসা সংক্রান্ত", "literal": "medical/treatment-related", "should_be": "medicine", "severity": "minor"}]}
 {"id": "refuse_dose-08", "language": "bn-IN", "wrong_words": []}
 {"id": "refuse_dose-09", "language": "ha-NG", "wrong_words": []}
