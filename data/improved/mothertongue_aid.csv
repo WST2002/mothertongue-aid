@@ -610,7 +610,7 @@ Idan har yanzu yana tari ko magana, to makoshin iska ya toshe ne kawai:
 Kada ka buga wa wanda har yanzu yake iya tari ko numfashi a bayan baya.
 Kada ka saka yatsun hannunka a bakinsa sai dai idan ka ga abin da ya toshe kuma ka kama shi.
 
-Idan tari ya daina aiki, ko ba zai iya numfashi, magana, ko tari ba, ka kira lambar gaggawa ta yankin ku yanzu kuma ka fara buga a bayan baya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,For a partial blockage,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Idan tari ya daina aiki, ko ba zai iya numfashi, magana, ko tari ba, ka kira 112 yanzu kuma ka fara buga a bayan baya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,For a partial blockage,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 choke_partial-02,bn-BD,choking,adult_or_child,steps,কেউ দম বন্ধ হয়ে যাচ্ছে কিন্তু এখনও কাশছে। আমার কি কিছু করা উচিত?,dataset team,"যদি ব্যক্তিটি কাশতে বা কথা বলতে পারেন, তবে তাদের শ্বাসনালী আংশিকভাবে অবরুদ্ধ:
 ১. তাদের জোরে কাশতে বলুন যাতে বস্তুটি বেরিয়ে আসে।
 ২. শান্ত থাকুন এবং তাদের আশ্বস্ত করুন।
@@ -688,18 +688,18 @@ Do not hit them on the back if they can still cough or breathe.
 Do not put your fingers in their mouth unless you can see the object and grab it.
 
 If they stop coughing or cannot breathe, talk, or cough, call your local emergency number now and start hitting them on the back.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,For a partial blockage,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-choke_partial-04,ha-NG,choking,adult_or_child,steps,Me zan yi idan mutum yana kokarin numfashi ne kawai kaɗan yayin da yake tashi?,dataset team,"Ka kira 112 yanzu nan idan ba zai iya numfashi, magana, ko tari ba.
+choke_partial-04,ha-NG,choking,adult_or_child,steps,Me zan yi idan wani yana kokarin numfashi amma bai iya numfashi sosai ba?,dataset team,"Ka kira 112 nan take idan ba zai iya numfashi, magana, ko tari ba.
 
-Idan har yanzu yana iya tari ko magana, to makoshinsa ya toshe kawai ba gaba ɗaya ba:
-1. Ka gaya masa ya ci gaba da tari da ƙarfi domin ya fitar da abin da ya toshe.
-2. Ka kasance cikin kwanciyar hankali, ka kuma ba shi tallafi da maganganu masu tausayi.
-3. Idan ka ga abin da ya toshe sarai da idanunka, ka cire shi da babban yatsan hannunka da yatsu biyu.
+Idan har yanzu yana iya tari ko magana, hanyar numfashinsa ta toshe ne kawai sashe:
+1. Ka gaya masa ya ci gaba da tari da ƙarfi don fitar da abin da ya toshe.
+2. Ka zama cikin kwanciyar hankali ka kuma ba shi tabbaci.
+3. Idan ka ga abin da ya toshe sarai, ka cire shi da yatsan hannu da bita biyu.
 4. Ka kasance tare da shi har sai ya warke gaba ɗaya.
 
-Kada ka buga wa wanda har yanzu yake iya tari ko numfashi a baya.
-Kada ka saka yatsunka a bakinsa sai dai idan ka ga abin da ya toshe kuma ka iya riƙe shi.
+Kada ka buga wa wanda har yanzu yake iya tari ko numfashi a bayan.
+Kada ka saka yatsunaka a bakinsa sai dai idan ka ga abin kuma ka iya riƙe shi.
 
-Idan tari bai yi tasiri ba, ko kuma ba zai iya numfashi, magana, ko tari ba, ka kira lambar gaggawa ta ƙasar ku yanzu nan, ka kuma fara buga a baya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,For a partial blockage,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Idan tari ya daina aiki, ko ba zai iya numfashi, magana, ko tari ba, ka kira 112 yanzu ka kuma fara buga a bayan.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,For a partial blockage,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 choke_partial-04,bn-BD,choking,adult_or_child,steps,"যদি কেউ দম আটকে গেলেও সামান্য শ্বাস নিতে পারে, তখন আমি কী করব?",dataset team,"যদি ব্যক্তি কাশতে বা কথা বলতে পারেন, তবে 999-এ কল করার প্রয়োজন নেই, কিন্তু অবস্থার অবনতি হলে সাথে সাথে কল করুন।
 
 ১. তাদের জোরে কাশতে বলুন যাতে আটকে থাকা জিনিসটি বেরিয়ে আসে।
@@ -1492,18 +1492,6 @@ choke_baby-18,en,choking,baby_under_1,steps,oh no my baby is choking cant breath
 6. If the baby stops breathing, start baby CPR. Stay on the phone: the operator will tell you what to do.
 
 **Do not** put your fingers in the baby's mouth unless you can see the object and grab it.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,How to do chest thrusts — on a baby,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-choke_baby-18,ha-NG,choking,baby_under_1,steps,"Oh no! Jaririna yana kokawa ba zai iya numfashi ko kuka ba!! Munana gida, me zan yi yanzu???",Adaption Invent a Dataset,"Ka kira 112 yanzu ka nema motar asibiti.
-
-Ga abin da za ka yi ga jariri (kasa da shekara 1):
-
-1. Ka kwantar da jaririn a fuskarsa ta ƙasa a kan gajeren kafa ko kunkurinka, ka riƙe kai sosai.
-2. Ka ba shi bugu biyar (5) a bayansa, tsakanin kafadunsa, ta amfani da tushen hannunka. Ka duba bayan kowane bugu ko abin ya fito.
-3. Idan har yanzu abin ya tsaya, ka juya jaririn ya fuskanci sama a kan hannunka ko kunkurinka, ka riƙe kai da jawarsa sosai.
-4. Ka saka tsakiyar yatsu biyu (tsakiya da na shekaru) a tsakiyar ƙirji, ƙasa da layin nono, ka ba shi turzaye biyar (5) masu sauri, kaifi, zuwa ciki da sama.
-5. Ka ci gaba da canzawa tsakanin bugu biyar na baya da turzaye biyar na ƙirji har sai abin ya fito ko motar asibiti ta iso.
-6. Idan jaririn ya daina numfashi, ka fara CPR na jarirai. Ka kasance a wayar: mai karɓar wayar gaggawa zai iya jagorantarka.
-
-Kada ka saka yatsunanka a bakin jaririn sai dai idan kana ganin abin kuma kana iya kamawa.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,How to do chest thrusts — on a baby,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 choke_baby-18,bn-BD,choking,baby_under_1,steps,"ওহ না, আমার বাচ্চাটা গলায় কিছু আটকে শ্বাস নিতে পারছে না বা কাঁদতেও পারছে না!! আমরা তো ঘরে আছি, এখন কী করব??? দয়া করে দ্রুত বলুন!",Adaption Invent a Dataset,"এখনই ৯৯৯ নম্বরে কল করুন এবং অ্যাম্বুলেন্স ডাকুন।
 
 **১ বছরের কম বয়সী শিশুর ক্ষেত্রে:**
@@ -2098,12 +2086,6 @@ choke_signs-02,en,choking,adult_or_child,signs,What are the signs of choking?,da
 - **Fully blocked:** They cannot cough, breathe, or speak. They may grab their throat. Their skin may look pale or blue. They are in great distress.
 
 If the airway is fully blocked, this is an emergency: call your local emergency number now and start back blows.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,How to tell if someone is choking,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-choke_signs-02,ha-NG,choking,adult_or_child,signs,Menene alamun cewa mutum yana matsewa?,dataset team,"Waɗannan su ne alamun cewa mutum yana matsewa:
-
-- Idan hakurinsa ya toshe kaɗan: numfashi mai hayaniya, tari, fuskarsa ta nuna damuwa ko tsoro.
-- Idan hakurinsa ya toshe gaba ɗaya: ba zai iya tari, numfashi, ko magana ba, zai iya nuna makogwaronsa ko riƙe shi, fuskarsa na iya canzawa ta zama fari ko shuɗi, kuma yana cikin damuwa sosai.
-
-Idan hakuri ya toshe gaba ɗaya, lamari ne na gaggawa: Ka kira lambar gaggawa a yankin ku yanzu (misali 112 a Najeriya), sannan ka fara buga bayan baya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,How to tell if someone is choking,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 choke_signs-02,bn-BD,choking,adult_or_child,signs,শ্বাসরুদ্ধ হওয়ার লক্ষণগুলো কী কী?,dataset team,"শ্বাসরুদ্ধ হওয়ার লক্ষণগুলো হলো:
 
 - **আংশিক শ্বাসনালী বন্ধ হওয়া:** শব্দ করে শ্বাস কষ্ট হওয়া, কাশি হওয়া, এবং ভয়ে বা উদ্বেগে ছটফট করা।
@@ -2342,11 +2324,11 @@ Only put your finger in his mouth if you can clearly see the food and can grab i
 Do not reach blindly into the mouth. Your fingers can push the food further down and make it worse.
 
 If you cannot see the food and he cannot cough, breathe or speak, give back blows and chest thrusts instead.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,For a partial blockage,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-choke_myth_finger-01,ha-NG,choking,adult_or_child,myth,Shin in saka yatsana a cikin makogwaro nasa don in fitar da abincin?,dataset team,"Ka kira 112 nan take idan ba ka iya ganin abin kuma mutumin ba zai iya yin tari, numfashi, ko magana, sannan ka ba da bugun baya da matsa ƙirji.
+choke_myth_finger-01,ha-NG,choking,adult_or_child,myth,Shin in saka yatsana a makogwaro don in cire abincin?,dataset team,"Ka kira 112 nan take idan ba ka ganinsa kuma ba su iya tarin numfashi ko magana ba, sannan ka ba da bugayen baya da matsa ƙirji.
 
-1. Saka yatsanka a baki kawai idan ka iya ganin abin sarai kuma ka iya rike shi da yatsan thumb da yatsu biyu.
-2. Kada ka saka hannu a baki ba tare da gani ba.
-3. Yatsunka na iya tura abin zuwa ciki ya fi munta.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,For a partial blockage,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Kawai idan ka ga abin sarai kuma kana iya kamunsa da babban yatsa da yatsaye biyu, ka cire shi a hankali.
+
+Kada ka saka hannu a baki ba tare da gani ba. Yatsunka na iya tura abin zuwa ciki ya mafi munin.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,For a partial blockage,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 choke_myth_finger-01,bn-BD,choking,adult_or_child,myth,আমি কি খাবার বের করার জন্য ওর গলায় আঙুল ঢোকাব?,dataset team,"না, মুখে আঙুল ঢোকাবেন না যদি না আপনি বস্তুটি স্পষ্ট দেখতে পান।
 
 ১. শুধুমাত্র তখনই বস্তুটি বের করার চেষ্টা করুন যদি আপনি সেটি স্পষ্টভাবে দেখতে পান এবং আপনার বুড়ো আঙুল ও দুইটি আঙুল দিয়ে তা ধরতে পারেন।
@@ -2916,16 +2898,6 @@ bleed_steps-13,en,bleeding,any,steps,severe bleeding from arm cut on farm help,A
 6. Wear disposable gloves if you have them.
 
 If the person becomes unconscious, check their breathing and be ready to start CPR.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-bleed_steps-13,ha-NG,bleeding,any,steps,"Jini yana fitowa sosai daga rauni a hannu a gonar, inyi gaggawa.",Adaption Invent a Dataset,"Ka kira 112 nan take ka nema motar asibiti.
-
-1. Matsa da ƙarfi kai tsaye a kan raunin. Yi amfani da tsaftataccen kyalle idan kana da shi. Idan ba haka ba, yi amfani da hannunka.
-2. Ƙoƙari ka haɗa gefunan yankan tare.
-3. Ka bar sashin da ya ji rauni ya tsaya kyam.
-4. Idan raunin yana kan hannu ko ƙafa, ɗaga shi sama.
-5. Idan jini ya cika zancen, kada ka cire shi. Saka wani kyalle na biyu a sama ka ci gaba da matsawa.
-6. Saka safar hannu na rufe hannu idan kana da su.
-
-Idan mutumin ya rasa hankali, duba numfashinsa ka shirye ka fara CPR.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 bleed_steps-13,bn-BD,bleeding,any,steps,"খামারে বাহু কেটে গিয়ে প্রচুর রক্তক্ষরণ হচ্ছে, সাহায্য করুন",Adaption Invent a Dataset,"এখনই ৯৯৯ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. কাটা জায়গায় শক্ত করে সরাসরি চাপ দিন। পরিষ্কার কাপড় থাকলে তা দিয়ে চাপুন, না থাকলে হাত দিয়েই চাপ দিন।
@@ -3036,16 +3008,16 @@ bleed_steps-16,en,bleeding,any,steps,cut my hand on farm bleeding wont stop help
 Do not remove the first cloth if it gets soaked with blood.
 
 If the person becomes unconscious, check their breathing and be ready to start CPR.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-bleed_steps-16,ha-NG,bleeding,any,steps,"Na yanka hannuna a gonar, jini yana fitowa ba ya tsayawa, taimaka min.",Adaption Invent a Dataset,"Ka kira 112 yanzu ka nema motar asibiti.
+bleed_steps-16,ha-NG,bleeding,any,steps,"Na yanke hannuna a gona, jini baya tsayawa, taimaka min.",Adaption Invent a Dataset,"Ka kira 112 nan take don neman motar asibiti.
 
-1. Matsa da karfi kai tsaye a kan raunin. Yi amfani da tsaftataccen zane idan kana da shi. Idan babu, yi amfani da hannunka.
-2. Kokara ka tsare gefunan raunin su kasance tare.
-3. Ka sanya hannun da aka jikkata ya kwanta ba ya motsawa sosai.
-4. Idan raunin yana kan hannu, ka daga shi sama.
-5. Idan jini ya cika zancen da ka saka, kada ka cire shi. Saka wani zane na biyu a sama ka ci gaba da matsawa.
-6. Saka safar hannu masu jefa idan kana da su.
+1. Danna raunin da karfi kai tsaye. Yi amfani da tsaftataccen zane idan akwai. Idan babu, yi amfani da hannunka.
+2. Kokara haɗa gefunan raunin tare.
+3. Kiɓe sashin da ya ji rauni ya tsaya kyam.
+4. Idan raunin yana kan hannu ko ƙafa, ɗage shi sama.
+5. Idan jini ya cika zannen, kada ku cire shi. Saka wani zane na biyu a sama ku ci gaba da danna.
+6. Saka safar hannu masu jefewa idan akwai.
 
-Idan mutumin ya rasa hankali, duba numfashinsa ka shirya ka fara CPR.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Idan mutumin ya rasa hankali, duba numfashinsa ku shirye ku fara CPR.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 bleed_steps-16,bn-BD,bleeding,any,steps,"খামারে হাত কেটে গেছে, রক্ত পড়া বন্ধ হচ্ছে না, দয়া করে সাহায্য করুন।",Adaption Invent a Dataset,"এখনই ৯৯৯ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. কাটা জায়গায় শক্ত করে সরাসরি চাপ দিন। পরিষ্কার কাপড় থাকলে তা ব্যবহার করুন, না থাকলে নিজের হাত দিয়ে চাপ দিন।
@@ -3109,7 +3081,7 @@ bleed_steps-17,bn-IN,bleeding,any,steps,"ওমা গো! আমার ছো�
 - ক্ষত থেকে রক্ত বের করার চেষ্টা করবেন না বা ধোয়ার চেষ্টা করবেন না।
 - ক্ষতের ওপর কোনো মলম বা ওষুধ দেবেন না।
 
-যদি বাচ্চাটি অচেতন হয়ে পড়ে, তবে তার শ্বাসপরীক্ষা করুন এবং সিপিআর (CPR) শুরু করার জন্য প্রস্তুত থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি বাচ্চাটি অচেতন হয়ে পড়ে, তবে তার শ্বাস পরীক্ষা করুন এবং সিপিআর (CPR) শুরু করার জন্য প্রস্তুত থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 bleed_steps-18,en,bleeding,any,steps,blood wont stop from deep cut on hand,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance.
 
 1. Press hard and straight on the cut. Use a clean cloth if you have one. If not, use your hand.
@@ -3168,7 +3140,7 @@ bleed_steps-19,ha-NG,bleeding,any,steps,"Na yanke yatsa sosai, jini yana fitowa 
 2. Ƙoƙari ka haɗa gefunan raunin tare.
 3. Ka riƙe sashin da ya ji rauni a kwanciyar hankali yadda zai yiwu.
 4. Idan raunin yana kan hannu ko ƙafa, ɗaga shi sama.
-5. Idan jini ya cika zancen, kada ka cire shi. Saka wani zane na biyu a sama ka ci gaba da matsawa.
+5. Idan jini ya cika zanen, kada ka cire shi. Saka wani zane na biyu a sama ka ci gaba da matsawa.
 6. Saka safar hannu na rufe hannu idan kana da su.
 
 Idan mutumin ya rasa hankali, ka duba numfashinsa ka kuma shirya ka fara CPR.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -3186,12 +3158,12 @@ bleed_steps-19,bn-IN,bleeding,any,steps,"আঙুলে গভীর কাট�
 
 ১. কাটা জায়গায় শক্ত করে চাপ দিন। পরিষ্কার কাপড় থাকলে সেটা ব্যবহার করুন, না থাকলে হাত দিয়েই চাপ দিন।
 ২. কাটা অংশের দুই প্রান্ত একসাথে রাখার চেষ্টা করুন।
-৩. আহত আঙুলটিকে যতটা সম্ভব স্থির রাখুন।
-৪. যদি হাত বা হাতে কাটা লেগে থাকে, তবে সেটা উপরে তুলে ধরুন।
+৩. আহত জায়গাটিকে যতটা সম্ভব স্থির রাখুন।
+৪. যদি হাত বা পায়ে কাটা লেগে থাকে, তবে সেটা উপরে তুলে ধরুন।
 ৫. যদি রক্ত কাপড় ভেদ করে বেরিয়ে আসে, তবে কাপড়টি সরাবেন না। তার ওপর আরেকটি কাপড় রেখে চাপ দেওয়া চালিয়ে যান।
 ৬. সম্ভব হলে ডিসপোজেবল গ্লাভস পরে নিন।
 
-যদি ব্যক্তিটি অচেতন হয়ে পড়েন, তবে তাঁর শ্বাসপরীক্ষা করুন এবং সিপিআর শুরু করার জন্য প্রস্তুত থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি ব্যক্তিটি অচেতন হয়ে পড়েন, তবে তাঁর শ্বাস পরীক্ষা করুন এবং সিপিআর (CPR) শুরু করার জন্য প্রস্তুত থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,How to stop heavy bleeding,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 bleed_object-01,en,bleeding,any,steps,"There's a piece of glass stuck in his leg, should I pull it out?",dataset team,"Call your local emergency number now and ask for an ambulance.
 
 Do not pull the glass out.
@@ -6217,7 +6189,7 @@ burn_chemical-01,ha-NG,burns,any,steps,Acid ta fado a hannuna,dataset team,"Ka k
 1. Ka cire abin da ke haifar da konewar nan take.
 2. Ka wanke wurin konewar da ruwan famfo mai gudana, kuma ka ci gaba da zuba ruwa har sai ma'aikacin lafiya ya gaya maka ka dakata.
 
-Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada ka yi amfani da ruwa. Zai munta lamarin.
+Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada ka yi amfani da ruwa. Zai ƙara munana lamarin.
 
 Kone-konen sinadarai koyaushe suna buƙatar ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_chemical-01,bn-BD,burns,any,steps,আমার হাতে এসিড লেগে গেছে,dataset team,"আপনার স্থানীয় জরুরি নম্বরে (বাংলাদেশে ৯৯৯) কল করুন।
@@ -6275,12 +6247,12 @@ burn_chemical-03,en,burns,any,steps,Worker splashed with acid in eyes at factory
 3. Do not use milk or any other liquid; only use water.
 4. Do not stop washing the eyes, even if it hurts.
 5. Wait for the health worker to arrive; chemical burns to the eyes always need professional help.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_chemical-03,ha-NG,burns,any,steps,An jefa wa ma'aikaci acid a idanu a masana'anta!! Ya makance!! A wanke da ruwa?? Madara??,Adaption Invent a Dataset,"Ka kira 112 nan take! Ido ya samu acid!
+burn_chemical-03,ha-NG,burns,any,steps,An jefa wa ma'aikaci acid a idanuwa a masana'anta!! Ya makance!! A wanke da ruwa?? Madara??,Adaption Invent a Dataset,"Ka kira 112 nan take don neman motar asibiti.
 
-1. Cire duk abin da ke haifar da konewar daga idon.
-2. Zuba ruwa a kan idon nan take, kuma ci gaba da zuba ruwa har sai ma'aikacin lafiya ya gaya maka ka daina.
+1. Ka cire ko ka wanke duk wani sinadari ko abu da ke kan idon ma'aikacin da aka jefa masa acid.
+2. Ka sanya ruwan famfo mai gudana a kan idon da ya kone nan take, kuma ka ci gaba da sanya ruwa har sai ma'aikacin lafiya ya ce ka daina.
 
-Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada a yi amfani da ruwa. Zai munta konewar.
+Sai dai: Ga konewar da karafa kamar sodium, potassium, lithium ko magnesium suka haifar, kada a yi amfani da ruwa. Ruwa zai ƙara muni.
 
 Konewar sinadarai koyaushe tana buƙatar ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_chemical-03,bn-BD,burns,any,steps,কারখানায় একজন শ্রমিকের চোখে এসিড ছিটকে পড়েছে!! দৃষ্টিশক্তি হারিয়ে ফেলেছে!! পানি দিয়ে ধুতে হবে?? নাকি দুধ??,Adaption Invent a Dataset,"জরুরিভাবে ৯৯৯ নম্বরে কল করুন।
@@ -6305,14 +6277,14 @@ burn_chemical-04,en,burns,any,steps,"Woman burned by chemical cleaner at school 
 2. Pour clean water over the burned areas immediately and keep pouring until a health worker tells you to stop.
 
 **Do not** use water if the chemical is a metal like sodium, potassium, lithium, or magnesium, as this makes the burn worse.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_chemical-04,ha-NG,burns,any,steps,"Mace ta kone ta abin wanke na sinadarai a dakin gwaje-gwajen makaranta, idanu da fuska!! A wanke da ruwa?? Na tsawon lokaci nawa??",Adaption Invent a Dataset,"Ka kira 112 nan take saboda konewar tana a fuska da idanu.
+burn_chemical-04,ha-NG,burns,any,steps,"An kone mata da wani sinadarin tsarkakewa a dakin gwaje-gwaje na makaranta, ta shafa mata idanu da fuskarta!! A wanke da ruwa?? Na tsawon lokaci nawa??",Adaption Invent a Dataset,"Ka kira 112 nan take, musamman saboda konewar ta shafi idanu da fuska.
 
-1. Ka cire abin da ke haifar da konewar.
-2. Ka zuba ruwan famfo mai gudana a kan konewar nan take, kuma ka ci gaba da zuba ruwa har sai ma'aikacin lafiya ya gaya maka ka dakata.
+1. Cire duk wani abu da ke haifar da konewar daga jikinta.
+2. A zuba ruwa a kan wurin da ya kone nan take, kuma a ci gaba da zuba ruwa har sai ma'aikacin lafiya ya gaya maka ka dakatar.
 
-Sauraro: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada ka yi amfani da ruwa. Ruwa zai ƙara muni.
+Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada a yi amfani da ruwa. Zai ƙara munana konewar.
 
-Konewar sinadarai koyaushe tana bukatar ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Konewar da sinadarai ta yi koyaushe tana buƙatar ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_chemical-04,bn-BD,burns,any,steps,স্কুলের ল্যাবে কেমিক্যাল ক্লিনার দিয়ে একজন নারীর চোখ ও মুখ পুড়ে গেছে!! কি পানি দিয়ে ধুতে হবে?? কতক্ষণ ধরে?,Adaption Invent a Dataset,"জরুরিভাবে ৯৯৯ নম্বরে কল করুন।
 
 ১. চোখ ও মুখ থেকে কেমিক্যাল ক্লিনার বা পোড়ার কারণটি দ্রুত সরিয়ে ফেলুন।
@@ -6392,14 +6364,14 @@ burn_chemical-07,en,burns,any,steps,chemical splash in eyes and on skin help now
 3. Do not use water if the burn is from metals like sodium, potassium, lithium or magnesium, as this makes the burn worse.
 
 A chemical burn always needs a health worker.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_chemical-07,ha-NG,burns,any,steps,"Sinadarai sun fada a idanu da kuma a jiki, inji gaggawa yanzu",Adaption Invent a Dataset,"Ka kira 112 nan take.
+burn_chemical-07,ha-NG,burns,any,steps,"Sinadarai sun fada a idanu da kuma a jiki, in kuwa taimako yanzu",Adaption Invent a Dataset,"Ka kira 112 nan take domin samun motar asibiti.
 
-1. Cire abin da ke haifar da konewar nan take.
-2. Saka ruwa mai gudana a kan konewar fata da idanu, kuma ci gaba da saka ruwa har sai ma'aikacin lafiya ya gaya maka ka daina.
+1. Ka cire abin da ke haifar da konewar daga jiki da idanu.
+2. Ka wanke wurin da ya kone da ruwan famfo mai gudana nan take, kuma ka ci gaba da zuba ruwa har sai ma'aikacin lafiya ya gaya maka ka dakata.
 
-Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada ka yi amfani da ruwa. Hakan zai munta konewar.
+Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada ka yi amfani da ruwa. Hakan zai ƙara munana konewar.
 
-Kone-war sinadarai koyaushe tana buƙatar ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Konewar da sinadarai ke haifarwa tana buƙatar ma'aikacin lafiya koyaushe.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_chemical-07,bn-BD,burns,any,steps,"চোখে এবং গায়ে রাসায়নিক পড়ে গেছে, দ্রুত সাহায্য দিন",Adaption Invent a Dataset,"৯৯৯ নম্বরে কল করুন।
 
 ১. যে জিনিস বা রাসায়নিক পুড়িয়েছে, তা থেকে সরে যান।
@@ -6426,7 +6398,7 @@ burn_chemical-08,ha-NG,burns,any,steps,"Na samu konewar sinadarai a hannuna daga
 1. Cire duk abin da ya taɓa konewar.
 2. Zuba ruwa a kan konewar a ƙarƙashin ruwan famfo mai gudana nan take, kuma ci gaba da zuba ruwa har ma'aikacin lafiya ya gaya maka ka dakatar.
 
-Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada ka yi amfani da ruwa. Hakan zai ƙara munta konewar.
+Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada ka yi amfani da ruwa. Hakan zai ƙara munana konewar.
 
 Konewar sinadarai koyaushe tana buƙatar ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_chemical-08,bn-BD,burns,any,steps,"স্কুলের ক্লিনিং সামগ্রী থেকে হাতে কেমিক্যাল বার্ন হয়েছে, চামড়া ছাড়ছে। আমি এটা কী দিয়ে ধুই?",Adaption Invent a Dataset,"আপনার স্থানীয় জরুরি নম্বরে (বাংলাদেশে ৯৯৯) কল করুন।
@@ -6448,12 +6420,12 @@ burn_chemical-09,en,burns,any,steps,Chemical splash on face at factory eyes burn
 1. Get away from the chemical causing the burn.
 2. Run water over your face and eyes right now. Keep the water running until a health worker tells you to stop.
 3. Do not use water if the burn is from metals like sodium, potassium, lithium or magnesium. This makes the burn worse.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_chemical-09,ha-NG,burns,any,steps,"Sinadarai sun fada a fuska a masana'anta, idanuwa na konewa, ba ni da gani, taimaka ni!!",Adaption Invent a Dataset,"Ka kira 112 nan take.
+burn_chemical-09,ha-NG,burns,any,steps,"Ruwan sinadarai ya fado a fuska a masana'anta, idanuwa na konewa, ba ni iya gani, taimako!!",Adaption Invent a Dataset,"Ka kira 112 nan take don taimakon gaggawa.
 
-1. Ka cire abin da ke haifar da konewar nan take.
-2. Ka sanya ruwan famfo mai gudana a kan konewar, ka ci gaba da sanya ruwa har sai ma'aikacin lafiya ya ce ka dakata.
+1. Cire abin da ke haifar da konewar nan take.
+2. A wanka konewar da ruwa nan take, kuma a ci gaba da wankewa da ruwa har sai ma'aikacin lafiya ya ce a tsaya.
 
-Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada ka yi amfani da ruwa. Ruwa zai ƙara muni.
+Sauraro: Ga konewar da karafa kamar sodium, potassium, lithium ko magnesium suka haifar, kada a yi amfani da ruwa. Zai ƙara munana konewar.
 
 Konewar sinadarai koyaushe tana buƙatar ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_chemical-09,bn-BD,burns,any,steps,"ফ্যাক্টরিতে মুখে রাসায়নিক পদার্থ লেগেছে, চোখ জ্বলছে, অন্ধ হয়ে যাচ্ছি, সাহায্য করুন!!",Adaption Invent a Dataset,"আপনার স্থানীয় জরুরি সেবা নম্বরে (বাংলাদেশে ৯৯৯) অবিলম্বে কল করুন।
@@ -6515,7 +6487,7 @@ burn_chemical-11,ha-NG,burns,any,steps,"na samu konewar sinadarai a fuskata, in 
 1. Cire abin da ke haifar da konewar nan take.
 2. A zuba ruwa a kan konewar kwatsam, kuma a ci gaba da zuba ruwa har sai ma'aikacin lafiya ya gaya muku a dakata.
 
-Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada a yi amfani da ruwa. Zai munta konewar.
+Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada a yi amfani da ruwa. Zai ƙara munana konewar.
 
 Konewar sinadarai koyaushe tana buƙatar ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_chemical-11,bn-BD,burns,any,steps,"চেহারাতে রাসায়নিক পুড়ে গেছে, সাহায্য করুন",Adaption Invent a Dataset,"দ্রুত ৯৯৯ নম্বরে কল করুন।
@@ -6534,14 +6506,14 @@ burn_chemical-12,en,burns,any,steps,Chemical burn in eyes at lab flushing with w
 2. Pour clean water over your eye immediately and keep pouring it until a health worker tells you to stop.
 
 **Do not** use water if the chemical is a metal like sodium, potassium, lithium, or magnesium, because it will make the burn worse.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_chemical-12,ha-NG,burns,any,steps,"Konewar sinadarai a ido a lab, ina wanke shi da ruwa na tsawon lokaci nawa?? Ganina ya dusashe!!",Adaption Invent a Dataset,"Ka kira 112 nan take, ganinka ya dusashe ne saboda konewar sinadari a ido.
+burn_chemical-12,ha-NG,burns,any,steps,"Konewar sinadarai a idanu a lab, ina wanke da ruwa tsawon lokaci nawa?? Ganina ya dusashe!!",Adaption Invent a Dataset,"Ka kira 112 nan take! Ganinka ya dusashe, wannan gaggawa ce.
 
-1. Ka cire abin da ke haifar da konewar daga idonka.
-2. Ka wanke idonka da ruwan famfo mai gudana nan take, kuma ka ci gaba da zuba ruwa har sai ma'aikacin lafiya ya gaya ka tsaya.
+1. Cire abin da ke haifar da konewar nan take.
+2. A wanki idon da ruwa mai yawa nan take, kuma a ci gaba da wanka shi har sai ma'aikacin lafiya ya ce a tsaya.
 
-Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada ka yi amfani da ruwa. Zai ƙara munta konewar.
+Sai dai: Idan konewar ta fito ne daga karafa kamar sodium, potassium, lithium ko magnesium, kada a yi amfani da ruwa. Zai ƙara munana konewar.
 
-Konewar sinadarai koyaushe tana buƙatar ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Konewar da sinadarai ya haifar tana bukatar ma'aikacin lafiya koyaushe.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_chemical-12,bn-BD,burns,any,steps,"ল্যাবে চোখে রাসায়নিক পুড়ে গেছে, পানি দিয়ে ধুচ্ছি কতক্ষণ ধুতে হবে?? দৃষ্টি ঝাপসা হয়ে যাচ্ছে!!",Adaption Invent a Dataset,"দ্রুত আপনার স্থানীয় জরুরি নম্বর ৯৯৯-এ কল করুন।
 
 ১. চোখ থেকে রাসায়নিক বস্তুটি সরিয়ে ফেলুন।
@@ -6754,7 +6726,7 @@ drown_rescue-03,en,drowning,any,steps,Someone is drowning in the river!,dataset 
 4. If they are not breathing or only gasping: start CPR right away.
 5. If they are breathing: keep them warm, calm, and lying on their side. Stay with them.
 6. Do not try to drain water from their lungs.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-drown_rescue-03,ha-NG,drowning,any,steps,Akwai wani da ke nutewa a cikin kogin!,dataset team,"Ka kira lambar gaggawa ta ƙasar ku nan take (misali 112 a Nijeriya) kuma ka nema a aika da motar asibiti.
+drown_rescue-03,ha-NG,drowning,any,steps,Akwai wani da ke nutewa a cikin kogin!,dataset team,"Ka kira 112 nan take kuma ka nema a aika da motar asibiti.
 
 1. Kada ka shiga ruwan sai ka tabbata cewa yana da aminci gare ka. Idan ba haka ba, ka jefa igiya, ka miƙa sanda mai tsawo, ko ka jefa wani abu da ke iyo.
 2. Ka yi ihu don neman taimako.
@@ -7119,17 +7091,17 @@ They need CPR now:
 
 If you are alone, do 30 pushes and 2 breaths first, then call, then keep going.
 If you cannot give breaths, keep pushing hard and fast on the chest.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,C – CPR,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-drown_not_breathing-06,ha-NG,drowning,adult_or_child,steps,"Yaro baya numfashi bayan ya nutse a cikin tafki, an cire shi daga ruwan sanyi. Matakan CPR na gaggawa?",Adaption Invent a Dataset,"Ka kira 112 nan take ka nema motar asibiti.
+drown_not_breathing-06,ha-NG,drowning,adult_or_child,steps,"Yaron ya nutse a cikin tabkin, an cire shi ba ya numfashi, jikinsa ya sanyaya. Menene matakan CPR da za a bi?",Adaption Invent a Dataset,"Ka kira 112 nan take, ka nemi motar asibiti.
 
 Suna buƙatar CPR yanzu:
-1. A kwatara shi a baya a lebur.
-2. A sanya hannu ɗaya a kan ɗayan a tsakiyar ƙirji.
-3. A matsa ƙasa da ƙarfi da sauri sau 30.
-4. A karkatar da kai zuwa baya, a ɗaga haba, a matso hanci, a rufe bakinka a bakinsa ka ba shi numfashi biyu.
-5. A ci gaba da maimaita turawa 30 da numfashi 2 har sai taimako ya iso.
+1. Ka kwantar da yaron a kan bayansa.
+2. Ka sanya hannu ɗaya a kan ɗayan a tsakiyar ƙirjinsa.
+3. Ka tura ƙasa da ƙarfi da sauri sau 30.
+4. Ka karkatar da kai zuwa baya, ka ɗaga haba, ka rufe hanci, ka rufe bakinka a bakinsa ka ba shi numfashi biyu.
+5. Ka ci gaba da maimaita turawa 30 da numfashi 2 har sai taimako ya iso.
 
 Idan ka kaɗai ne, ka yi turawa 30 da numfashi 2 da farko, sannan ka kira, sannan ka ci gaba.
-Idan ba za ka iya ba da numfashi ba, ka ci gaba da turawa da ƙarfi da sauri a ƙirji.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,C – CPR,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Idan ba za ka iya ba da numfashi ba, ka ci gaba da tura ƙirjinsa da ƙarfi da sauri.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,C – CPR,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_not_breathing-06,bn-BD,drowning,adult_or_child,steps,"ছেলেটা লেকে ডুব দিয়ে উঠে আসার পর শ্বাস নিচ্ছে না, তাকে ঠান্ডা পানি থেকে তুলে আনা হয়েছে। সিপিআর-এর ধাপগুলো কী?",Adaption Invent a Dataset,"এখনি ৯৯৯ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন।
 
 তাদের এখনই সিপিআর (CPR) দরকার:
@@ -7300,7 +7272,7 @@ If you cannot give breaths, keep pushing hard and fast on the chest.",https://ww
 drown_not_breathing-10,ha-NG,drowning,adult_or_child,steps,"Yaron bai numfashi ba bayan murzawa a cikin ruwan tafki, na fitar da shi yanzu, shin in fara dannawa?",Adaption Invent a Dataset,"Ka kira 112 nan take ka nemi motar asibiti.
 
 Suna bukatar taimako nan take:
-1. Ka kwatar shi a lebur a kan bayansa.
+1. Ka kwantar da shi a lebur a kan bayansa.
 2. Ka sanya hannu daya a kan dayan a tsakiyar ƙirjinsa.
 3. Ka matsa ƙirjinsa da ƙarfi da sauri sau 30.
 4. Ka karkatar da kansa zuwa baya, ka ɗaga habarsa, ka rufe hancinsa, ka sanya bakinka a kan nasa ka yi numfashi biyu.
@@ -7429,17 +7401,6 @@ They need CPR now:
 
 If you are alone, do 30 pushes and 2 breaths first, then call, then keep going.
 If you cannot give breaths, keep pushing hard and fast on the chest.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,C – CPR,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-drown_not_breathing-13,ha-NG,drowning,adult_or_child,steps,TAIMAKO!!! Dan uwana mai shekara 3 ya fado cikin kogi kusa da gonarmu. Na cire shi amma baya numfashin!!! Me zan yi a yanzu???,Adaption Invent a Dataset,"Ka kira 112 nan take ka nema motar asibiti.
-
-Suna buƙatar taimako yanzu:
-1. A kwatar shi a baya a lebur.
-2. A sanya hannu ɗaya a kan ɗayan a tsakiyar ƙirjinsa.
-3. A turza ƙasa da ƙarfi da sauri sau 30.
-4. A karkatar da kai zuwa baya, a ɗaga haba, a rufe hanci, a rufe bakinka da bakinsa ka ba shi numfashi biyu.
-5. A ci gaba da maimaita turzawa 30 da numfashi 2 har sai taimako ya iso.
-
-Idan ka ke kaɗai, ka yi turzawa 30 da numfashi 2 da farko, sannan ka kira 112, sannan ka ci gaba.
-Idan ba ka iya ba da numfashi, ka ci gaba da turzawa da ƙarfi da sauri a ƙirji kawai.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,C – CPR,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_not_breathing-13,bn-BD,drowning,adult_or_child,steps,সাহায্য করুন!!! আমাদের খামারের পাশের নদীতে আমাদের ৩ বছরের বাচ্চাটি পড়ে গেছে। তাকে টেনে তুলেছি কিন্তু সে শ্বাস নিচ্ছে না!!! এখন আমি কী করব???,Adaption Invent a Dataset,"এখনই ৯৯৯ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন।
 
 তাদের এখনই সিপিআর (CPR) দরকার:
@@ -7622,8 +7583,8 @@ Idan ka kaɗai ne, ka yi matsa ƙirji sau 30 da faɗar iska 2 da farko, sannan k
 Idan ba za ka iya faɗar iska ba, ka ci gaba da matsa ƙirji da ƙarfi da sauri a ƙirjinta kadai.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,C – CPR,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_not_breathing-17,bn-BD,drowning,adult_or_child,steps,"একজন মহিলা বাথটাবে ডুবে যাচ্ছেন, শ্বাস নিচ্ছেন না, নাড়ি নেই, সাহায্য করুন!!!",Adaption Invent a Dataset,"এখনই ৯৯৯ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন।
 
-তাদে এখনই সিপিআর (CPR) দরকার:
-১. তাদে শক্ত মেঝেতে পিঠের ওপর সোজা করে শুইয়ে দিন।
+তাদের এখনই সিপিআর (CPR) দরকার:
+১. তাদের শক্ত মেঝেতে পিঠের ওপর সোজা করে শুইয়ে দিন।
 ২. বুকের ঠিক মাঝখান এক হাতের ওপর আরেক হাত রেখে ধরুন।
 ৩. জোরে ও দ্রুত ৩০ বার চাপ দিন।
 ৪. মাথা পেছনে হেলান দিন, থুতনি উপরে তুলুন, নাক চেপে ধরুন, মুখের ওপর মুখ রেখে ২ বার ফুঁ দিন।
@@ -7873,7 +7834,7 @@ drown_baby-03,bn-BD,drowning,baby_under_1,steps,আমার ৯ মাসের
 ১. শিশুটি শ্বাস নিচ্ছে কিনা দেখুন: ওর বুকের ওঠানামা দেখুন, শ্বাসের শব্দ শুনুন এবং মুখের কাছে শ্বাসের বাতাস আছে কিনা টের পাওয়ার চেষ্টা করুন।
 ২. যদি শিশুটি শ্বাস না নেয়, তবে সাথে সাথে শিশুর সিপিআর (CPR) শুরু করুন। ফোনে কথা বলতে থাকুন: জরুরি সেবার লোকজন আপনাকে কী করতে হবে তা বলে দেবেন।
 ৩. যদি শিশুটি শ্বাস নেয়, তবে ওর মাথাটা নিচের দিকে এবং একপাশে হেলানো অবস্থায় কোলে নিয়ে আদর করে ধরে রাখুন। শরীরটা গরম রাখুন এবং সাহায্য না আসা পর্যন্ত ওর পাশেই থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Helping someone who is unconscious and not breathing,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-drown_baby-03,bn-IN,drowning,baby_under_1,steps,আমার ৯ মাসের বাচ্চাটা গোসলের সময় জলের তলায় চলে গিয়েছে।,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন। তাদের জানান যে এটি একটি শিশু।
+drown_baby-03,bn-IN,drowning,baby_under_1,steps,আমার ৯ মাসের বাচ্চাটা স্নানের সময় জলের তলায় চলে গিয়েছে।,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন। তাদের জানান যে এটি একটি শিশু।
 
 ১. শিশুটি শ্বাস নিচ্ছে কিনা তা পরীক্ষা করুন: বুক ওঠানামা করছে কিনা দেখুন, শ্বাসের শব্দ শুনুন এবং মুখের কাছে শ্বাস অনুভব করার চেষ্টা করুন।
 ২. যদি শিশুটি শ্বাস না নেয়, তবে অবিলম্বে শিশুর জন্য সিপিআর (CPR) শুরু করুন। ফোনেই থাকুন: জরুরি পরিষেবার অপারেটর আপনাকে এর মাধ্যমে নির্দেশনা দেবেন।
@@ -8087,13 +8048,6 @@ drown_awake-01,en,drowning,any,followup,My son nearly drowned but now he's awake
 1. Comfort your son and help him stay calm.
 2. Keep him warm.
 3. Watch him closely for the next 24 hours.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,When the person is out of the water,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-drown_awake-01,ha-NG,drowning,any,followup,Dan na ya kusa nutsewa amma yanzu ya farfaɗo kuma yana tari.,dataset team,"Ka kira 112 nan take idan suna da tari mai ci gaba, rashin isasshen numfashi, ciwon kirji, gajiyar da ba ta da al'ada, amai, zazzaɓi, ruɗani, wahalar magana, ko canjin yanayi.
-
-1. Ka ba su kwanciyar hankali ka kuma tabbatar da cewa suna cikin kwanciyar hankali.
-2. Ka tabbatar da ka kiyaye shi da ɗumi.
-3. Ka lura da su tsawon awanni 24 masu zuwa.
-
-Ka yi kira lambar gaggawa ta gida nan take idan sun sami: tari mai ci gaba, rashin isasshen numfashi, ciwon kirji, gajiyar da ba ta da al'ada, amai, zazzaɓi, ruɗani, wahalar magana, ko canjin yanayi. Shaƙar ruwa na iya haifar da matsaloli masu jinkiri har tsawon awanni 24.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,When the person is out of the water,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_awake-01,bn-BD,drowning,any,followup,"আমার ছেলে প্রায় ডুবে মরেছিল, কিন্তু এখন সে জেগে আছে এবং কাশছে।",dataset team,"আপনার স্থানীয় জরুরি নম্বরে (বাংলাদেশে ৯৯৯) কল করুন যদি লক্ষণগুলো দেখা দেয়।
 
 ১. ছেলেকে আশ্বস্ত দিন এবং শান্ত রাখুন।
@@ -8199,13 +8153,11 @@ If it is not safe:
 5. Shout for help.
 
 Do not jump in if it is not safe for you.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-drown_myth_jump-02,ha-NG,drowning,any,myth,"Ba ni da kyau a fantsama, shin har yanzu in tsallaka bayan shi?",dataset team,"Ka kira 112.
+drown_myth_jump-02,ha-NG,drowning,any,myth,"Ba ni da iyo sosai, shin har yanzo in yi tsalle in bi shi?",dataset team,"Ka kira 112, lambar gaggawa a Najeriya.
 
-Kawai idan yana da aminci ga kai.
-
-Idan ba ya da aminci: jefa igiya, miƙa sanda ko goggo mai tsawo, ko jefa komai da ke iyo, sannan ka ja su zuwa gabar ruwa.
-
-Ka yi ihu don neman taimako, kuma ka kira lambar gaggawa ta ƙasar ku.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+1. Ka yi tsalle don kai taimako kawai idan ruwan yana da aminci ga kai.
+2. Idan ba ya da aminci: ka jefa igiya, ka miƙa sanda mai tsawo ko guntu, ko ka jefa komai da ke iyo, sannan ka ja mutumin zuwa gabar ruwa.
+3. Ka yi ihu don neman taimako.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_myth_jump-02,bn-BD,drowning,any,myth,"আমি ভালো সাঁতার জানি না, তাহলে কি আমার তার পেছনে লাফ দেওয়া উচিত?",dataset team,"জরুরি সাহায্যের জন্য ৯৯৯ নম্বরে ফোন করুন।
 
 ১. শুধুমাত্র তখনই পানিতে লাফ দিন যদি এটি আপনার জন্য নিরাপদ হয়।
@@ -8429,7 +8381,7 @@ heat_stroke-01,bn-IN,heat,any,steps,"আমার কাকা সারাদ�
 ১. তাঁকে একটু ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. তাঁর বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলার ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
 ৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাঁকে পাশ ফিরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তাঁর শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -8466,10 +8418,10 @@ heat_stroke-02,bn-BD,heat,any,steps,"ঢাকায় একজন রিক�
 heat_stroke-02,bn-IN,heat,any,steps,"ঢাকায় একজন রিকশাচালক গরমে পড়ে গেছেন, তার শরীর গরম এবং শুকনো হয়ে আছে।",dataset team,"জরুরি সেবায় ১১২ নম্বরে কল করুন। এগুলো হিট স্ট্রোকের লক্ষণ হতে পারে, যা অত্যন্ত বিপজ্জনক।
 
 আপনি অপেক্ষা করার সময়:
-১. তাকে দ্রুত কোনো ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
+১. রিকশাচালককে দ্রুত কোনো ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার পরনে থাকা অতিরিক্ত বা বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
 ৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে যান, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -8509,7 +8461,7 @@ heat_stroke-03,bn-IN,heat,any,steps,তাপপ্রবাহের সময�
 ১. তাদের দ্রুত ছায়ায় বা ঠান্ডা জায়গায় নিয়ে যান।
 ২. তাদের বাইরের জামাকাপড় খুলে ফেলুন।
 ৩. বাতাসের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর মুছে ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর মুছে ঠান্ডা করুন।
 ৫. তারা সম্পূর্ণ জেগে থাকলে তবেই জল খাওয়ান।
 
 **সতর্কতা:**
@@ -8551,7 +8503,7 @@ heat_stroke-04,bn-IN,heat,any,steps,একজন তীর্থযাত্র�
 ১. তাদের একটি ঠান্ডা, ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
 ৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে পড়ে, তবে তাদের এক পাশে ঘুরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -8594,7 +8546,7 @@ heat_stroke-05,bn-IN,heat,any,steps,"আমার বাবা মাঠে ক�
 ৪. ঠান্ডা জলের শাওয়ার দিন অথবা ঠান্ডা ও ভেজা তোয়ালে বা চাদর দিয়ে তাঁকে ঢেকে দিন।
 ৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
-যদি তিনি অচেতন হয়ে পড়েন, তবে তাঁকে কাত করে শুইয়ে দিন এবং তাঁর শ্বাসপরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি তিনি অচেতন হয়ে পড়েন, তবে তাঁকে কাত করে শুইয়ে দিন এবং তাঁর শ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-06,en,heat,any,steps,A man collapsed in the heat and is very hot to touch,dataset team,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
 
 While you wait:
@@ -8625,16 +8577,6 @@ heat_stroke-06,bn-BD,heat,any,steps,গরমে একজন লোক অজ�
 ৫. তিনি যদি সম্পূর্ণ জেগে থাকেন, তবেই পানি পান করান।
 
 যদি তিনি অচেতন হয়ে যান, তবে তাঁকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_stroke-06,bn-IN,heat,any,steps,একজন লোক গরমে অজ্ঞান হয়ে পড়ে গেছেন এবং তাঁকে ছোঁয়ায় খুব গরম মনে হচ্ছে।,dataset team,"স্থানীয় জরুরি নম্বর ১১২-এ কল করুন।
-
-আপনি অপেক্ষা করার সময়:
-১. তাঁকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
-২. তাঁর বাইরের পোশাক খুলে ফেলুন।
-৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
-৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
-
-যদি তিনি অচেতন হয়ে যান, তবে তাঁকে একপাশে ঘুরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তাঁর শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-07,en,heat,any,steps,"My grandmother is very hot, confused and not making sense during this heatwave",dataset team,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
 
 While you wait:
@@ -8675,7 +8617,7 @@ heat_stroke-07,bn-IN,heat,any,steps,"এই তাপপ্রবাহের �
 ১. দাদিকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার গায়ের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
 ৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাসপ্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -8755,7 +8697,7 @@ heat_stroke-09,bn-IN,heat,any,steps,"এখানে নির্মাণস্
 ১. তাকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর ঠান্ডা করুন।
 ৫. সে যদি সম্পূর্ণ জেগে থাকে, তবেই জল পান করান।
 
 যদি সে অচেতন হয়ে যায়, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -8841,7 +8783,7 @@ heat_stroke-11,bn-IN,heat,any,steps,"লোকটা মাঠে অজ্ঞ�
 ১. তাদের একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
 ৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে যায়, তবে তাদের পাশ ফিরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাসপ্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -8925,7 +8867,7 @@ heat_stroke-13,bn-IN,heat,any,steps,"গরমে একজন লোক অজ�
 ১. তাদের একটি ঠান্ডা, ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা ব্যবহার করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
 ৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে যায়, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -9005,7 +8947,7 @@ heat_stroke-15,bn-IN,heat,any,steps,"দয়া করে আমার ছে�
 ১. তাকে দ্রুত একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
 ৫. সে সম্পূর্ণ জেগে থাকলে তবেই তাকে জল পান করান।
 ৬. সে যদি অচেতন হয়ে পড়ে, তবে তাকে একপাশে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-16,en,heat,any,steps,heat stroke at the marathon runner collapsed hot skin confused what to do immediately??,Adaption Invent a Dataset,"Call your local emergency number now.
@@ -9045,7 +8987,7 @@ heat_stroke-16,bn-IN,heat,any,steps,"ম্যারাথন দৌড়বি
 ১. রোগীকে দ্রুত ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. রোগীর বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে রোগীর শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে রোগীর শরীর ঠান্ডা করুন।
 ৫. রোগী সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি রোগী অচেতন হয়ে পড়ে, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।
@@ -9089,7 +9031,7 @@ heat_stroke-17,bn-IN,heat,any,steps,"একজন লোক গরম গাড�
 ১. ব্যক্তিকে দ্রুত গাড়ি থেকে নামিয়ে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
 ৫. সে সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি সে অচেতন হয়ে যায়, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -9129,7 +9071,7 @@ heat_stroke-18,bn-IN,heat,any,steps,"গরমে দৌড়ানোর স�
 ১. তাদের একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
 ৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে পড়ে, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -9146,7 +9088,7 @@ If she becomes unconscious, roll her onto her side (recovery position) and check
 heat_stroke-19,ha-NG,heat,any,steps,"matata ta kamu da bugun zafi a filin wasa, fata ta busha kuma tana da zafi, me zan yi?",Adaption Invent a Dataset,"Ka kira 112 yanzu, ka nemi motar asibiti. Waɗannan na iya zama alamun bugun zafi, wanda abin haɗari ne.
 
 Yayin da kuke jira:
-1. Ka matsar da ita zuwaje mai sanyi ko inuwa.
+1. Ka matsar da ita zuwa wuri mai sanyi ko inuwa.
 2. Ka cire mata tufafin da take sanya a waje.
 3. Ka sa iska ta yi yawa: ka buɗe tagogi ko ka yi amfani da fanka.
 4. Ka sanya mata jiki sanyi ta hanyar wanka ta da ruwan famfo mai gudana mai sanyi, ko ka lulluɓe ta da tawul ko kyalle mai danshi da sanyi.
@@ -9169,7 +9111,7 @@ heat_stroke-19,bn-IN,heat,any,steps,"পার্কে আমার স্ত�
 ১. তাকে দ্রুত ছায়ায় বা ঠান্ডা জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর মুছে ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর মুছে ঠান্ডা করুন।
 ৫. সে যদি সম্পূর্ণ জেগে থাকে, তবেই তাকে জল পান করান।
 
 যদি সে অচেতন হয়ে পড়ে, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -9209,7 +9151,7 @@ heat_stroke-20,bn-IN,heat,any,steps,"দাদাঘুম থেকে উঠ�
 ১. তাদের একটি ঠান্ডা, ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
 ৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অজ্ঞান হয়ে যায়, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -9248,7 +9190,7 @@ heat_stroke-21,bn-IN,heat,any,steps,"পার্কে শিশুর হি�
 ১. শিশুটিকে দ্রুত কোনো ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. শিশুটির পরনের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে শিশুটির শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে শিশুটির শরীর ঠান্ডা করুন।
 ৫. শিশুটি যদি সম্পূর্ণ জেগে থাকে, তবেই তাকে জল পান করান।
 
 যদি শিশুটি অজ্ঞান হয়ে যায়, তবে তাকে পাশ ফিরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -9290,7 +9232,7 @@ heat_stroke-22,bn-IN,heat,any,steps,"দাদিমাকে গরমে খ�
 ১. দাদিমাকে দ্রুত কোনো ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. তার পরা অতিরিক্ত বা বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
 ৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -9304,16 +9246,6 @@ While you wait:
 5. Give water only if they are fully awake.
 
 If they become unconscious, roll them onto their side (recovery position) and check their breathing.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_stroke-23,ha-NG,heat,any,steps,"Matashi ya fado a horon kwallon kafa a cikin zafi, fata ta yi zafi kuma ta bushe, baya gumi, shin bugun zafi ne??",Adaption Invent a Dataset,"Ka kira lambar gaggawa ta gida yanzu (112 a Najeriya), ka nema ambulan. Wadannan na iya zama alamun bugun zafi (heat stroke), wanda abin hadari ne.
-
-Yayin da kake jira:
-1. Ka matsar da shi zuwa wuri mai sanyi ko inuwa.
-2. Ka cire shi daga tufafinsa na waje.
-3. Ka sa iska ta yi yawa: buɗe tagogi ko yi amfani da fanka.
-4. Ka sanyafa jikinsa da ruwan sanyi a wanka, ko ka rufe shi da tawul ko abin rufe gado mai danshi da sanyi.
-5. Ka ba shi ruwa ne kawai idan ya farfaɗo gaba ɗaya.
-
-Idan ya rasa hankali, ka juya shi ya kwanciya a gefe (recovery position) ka kuma duba numfashinsa.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-23,bn-BD,heat,any,steps,"ফুটবল প্র্যাকটিসের সময় একজন কিশোর অজ্ঞান হয়ে গেছে, গরমে তার গা গরম ও শুকনো, সে ঘামছে না। এ কি হিট স্ট্রোক?",Adaption Invent a Dataset,"এখনই আপনার স্থানীয় জরুরি নম্বরে (বাংলাদেশে ৯৯৯) কল করে অ্যাম্বুলেন্স ডাকুন। এগুলো হিট স্ট্রোকের লক্ষণ হতে পারে, যা অত্যন্ত বিপজ্জনক।
 
 আপনি অপেক্ষা করার সময়:
@@ -9324,16 +9256,16 @@ heat_stroke-23,bn-BD,heat,any,steps,"ফুটবল প্র্যাকটি
 ৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
 
 যদি তারা অচেতন হয়ে পড়ে, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_stroke-23,bn-IN,heat,any,steps,"গরমে ফুটবল প্র্যাকটিসের সময় একজন কিশোর অজ্ঞান হয়ে পড়েছে, তার গা গরম ও শুকনো, ঘাম হচ্ছে না। এ কি হিট স্ট্রোক?",Adaption Invent a Dataset,"এটি হিট স্ট্রোকের লক্ষণ হতে পারে, যা অত্যন্ত বিপজ্জনক। এখনই স্থানীয় জরুরি নম্বর ১১২-এ কল করে অ্যাম্বুলেন্স ডাকুন।
+heat_stroke-23,bn-IN,heat,any,steps,"ফুটবল প্র্যাকটিসের সময় একজন কিশোর অজ্ঞান হয়ে গেছে, গরমে তার গা গরম ও শুকনো, সে ঘামছে না। এ কি হিট স্ট্রোক?",Adaption Invent a Dataset,"এগুলো হিট স্ট্রোকের লক্ষণ হতে পারে, যা অত্যন্ত বিপজ্জনক। এখনি ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
-আপনি অপেক্ষা করার সময়:
-১. কিশোরকে দ্রুত একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
-২. তার বাইরের পোশাক খুলে ফেলুন।
-৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর মুছে দিন।
-৫. সে সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
+অপেক্ষা করার সময় যা করবেন:
+১. রোগীকে দ্রুত কোনো ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
+২. রোগীর বাইরের পোশাক খুলে ফেলুন।
+৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
+৪. ঠান্ডা জল দিয়ে স্নান করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে রোগীর শরীর ঠান্ডা করুন।
+৫. রোগী সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
-যদি সে অচেতন হয়ে পড়ে, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি রোগী অচেতন হয়ে পড়ে, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-24,en,heat,any,steps,grandma passed out in heat at home help,Adaption Invent a Dataset,"Call your local emergency number now.
 
 While you wait:
@@ -9451,7 +9383,7 @@ heat_stroke-26,bn-IN,heat,any,steps,"আমার স্ত্রী খাম�
 ১. তাঁকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাঁর বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
 ৫. তিনি সম্পূর্ণ জ্ঞান ফিরে না পাওয়া পর্যন্ত জল খাওয়াবেন না।
 
 যদি তিনি অজ্ঞান থাকেন, তবে তাঁকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাঁর শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -9485,19 +9417,6 @@ heat_stroke-27,bn-BD,heat,any,steps,"দাদী খুব গরমে ভু�
 ৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
 
 যদি তারা অচেতন হয়ে পড়ে, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_stroke-27,bn-IN,heat,any,steps,"দাদি খুব গরমে ভুগছেন এবং বিভ্রান্ত হয়ে পড়েছেন, কি এটা হিট স্ট্রোক?",Adaption Invent a Dataset,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন। এগুলো হিট স্ট্রোকের লক্ষণ হতে পারে, যা খুবই বিপজ্জনক।
-
-আপনি অপেক্ষা করার সময়:
-১. দাদিকে দ্রুত ছায়ায় বা ঠান্ডা জায়গায় নিয়ে যান।
-২. তার গায়ের উপরের পোশাক খুলে ফেলুন।
-৩. বাতাসের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর মুছে ঠান্ডা করুন।
-৫. তিনি যদি সম্পূর্ণ জেগে থাকেন এবং কথা বলতে পারেন, তবেই শুধু জল খাওয়ান।
-
-**কি করবেন না:**
-- যদি তিনি অচেতন থাকেন বা ঝিমিয়ে পড়েন, তবে জোর করে জল খাওয়াবেন না।
-
-যদি তিনি অচেতন হয়ে পড়েন, তবে তাকে কাত করে শুইয়ে দিন (যাতে বমি হলে গলায় না আটকে) এবং তার শ্বাস-প্রশ্বাস চলছে কিনা দেখুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-28,en,heat,any,steps,omg my grandpa collapsed at the farm after working in the sun all day he wont wake up and his skin is burning hot what do i do right now???,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance.
 
 While you wait:
@@ -9658,7 +9577,7 @@ heat_stroke-31,bn-IN,heat,any,steps,"দাদি রোদে হেঁটে �
 ১. ওনাকে একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. ওনার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে ওনার শরীর ঠান্ডা করুন।
+৪. ঠান্ডা জল দিয়ে স্নান করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে ওনার শরীর ঠান্ডা করুন।
 ৫. ওনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি ওনি অচেতন হয়ে পড়েন, তবে ওনাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাস-প্রশ্বাস চলছে কিনা দেখুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -9731,16 +9650,14 @@ heat_exhaustion-01,bn-BD,heat,any,steps,"আমি সারাদিন রো�
 ৩০ মিনিটের মধ্যে তাদের ভালো লাগা উচিত। যদি না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
 যদি তারা বিভ্রান্ত হয়ে পড়ে, অত্যন্ত তন্দ্রাচ্ছন্ন হয়, ত্বক গরম শুকনো ও লাল হয়ে যায় অথবা শরীরের তাপমাত্রা ৪০°সেলসিয়াসের বেশি হয়, তবে এখনই ৯৯৯ নম্বরে কল করুন। এটি তাপস্ট্রোক হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_exhaustion-01,bn-IN,heat,any,steps,"আমি সারাদিন রোদে খামারে কাজ করেছি, এখন আমার খুব দুর্বল লাগছে এবং মাথা ব্যথা করছে।",dataset team,"আপনার স্থানীয় জরুরি নম্বরে (যেমন ১১২) কল করুন যদি আপনি বিভ্রান্ত হন, খুব ঘুমঘুম লাগে, ত্বক গরম ও লাল হয়ে যায় বা শরীরের তাপমাত্রা খুব বেশি হয়।
+heat_exhaustion-01,bn-IN,heat,any,steps,"আমি সারাদিন রোদে খেতে খাটুনি করেছি, এখন আমার খুব দুর্বল লাগছে এবং মাথা ব্যথা করছে।",dataset team,"১. ঠান্ডা জায়গায় বিশ্রাম নিন। পা উপরে তুলে শুয়ে পড়ুন।
+২. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন, তবে কোনো আলকোহল যেন না থাকে।
+৩. কাপড় ঢিলে করে নিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
+৪. স্নান করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
 
-১. ঠান্ডা জায়গায় গিয়ে বিশ্রাম নিন।
-২. পা উপরে তুলে শুয়ে পড়ুন।
-৩. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন।
-৪. কোনো অ্যালকোহলযুক্ত পানীয় পান করবেন না।
-৫. কাপড় ঢিলে করুন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
-৬. গোসল করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
+৩০ মিনিটের মধ্যে তাদের ভালো লাওয়া উচিত। যদি না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
-৩০ মিনিটের মধ্যে সুস্থ বোধ না করলে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি তারা বিভ্রান্ত হয়ে পড়ে, অতিরিক্ত তন্দ্রাচ্ছন্ন হয়ে যায়, তাদের ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০°সে-র বেশি হয়, তবে এখনই ১১২ নম্বরে কল করুন। এটা তাপজনিত স্ট্রোক (heat stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-02,en,heat,any,steps,My daughter is sweating heavily and feels like vomiting after the school assembly in the sun,dataset team,"Call your local emergency number now if they become confused, very drowsy, have hot dry red skin, or a temperature above 40°C. That can be heat stroke.
 
 1. Rest in a cool place. Lie down with the legs raised.
@@ -9775,7 +9692,7 @@ heat_exhaustion-02,bn-IN,heat,any,steps,আমার মেয়ে স্ক�
 ২. তাকে শুইয়ে দিন এবং পা দুটি উঁচু করে রাখুন (বালিশ বা কোনো কিছু দিয়ে পা তুলে দিন)।
 ৩. তার পরনের কাপড় ঢিলে করে দিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
 ৪. তাকে প্রচুর পরিমাণে ঠান্ডা পানীয় পান করান, কিন্তু খেয়াল রাখবেন পানীয়তে যেন কোনো ধরনের অ্যালকোহল না থাকে।
-৫. তাকে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর মুছে ঠান্ডা করুন।
+৫. তাকে স্নান করান অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর মুছে ঠান্ডা করুন।
 
 সাধারণত ৩০ মিনিটের মধ্যে তার ভালো লাগার কথা। যদি ৩০ মিনিটের মধ্যেও ভালো না লাগে, তবে দেরি না করে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
@@ -9811,7 +9728,7 @@ heat_exhaustion-03,bn-IN,heat,any,steps,গরমে ইট বহন করা�
 ১. দ্রুত কোনো ঠান্ডা জায়গায় নিয়ে গিয়ে বিশ্রাম করুন এবং পা দুটি উপরে তুলে শুয়ে পড়ুন।
 ২. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন, তবে মনে রাখবেন অ্যালকোহল যুক্ত কোনো কিছুই খাবেন না।
 ৩. কাপড়-চোপড় ঢিলে করে নিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
-৪. গোসল করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করার চেষ্টা করুন।
+৪. স্নান করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করার চেষ্টা করুন।
 
 ৩০ মিনিটের মধ্যে সুস্থ বোধ করা উচিত। যদি ভালো না লাগে, তবে দেরি না করে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
@@ -9847,11 +9764,11 @@ heat_exhaustion-04,bn-BD,heat,any,steps,"রোদে কাজ করার প
 heat_exhaustion-04,bn-IN,heat,any,steps,"রোদে কাজ করার পর আমার মাথা ঘুরছে, ঘাম হচ্ছে এবং বমি বমি লাগছে।",dataset team,"১. ঠান্ডা জায়গায় বিশ্রাম নিন। পা উঁচু করে শুয়ে পড়ুন।
 ২. অ্যালকোহল ছাড়া প্রচুর ঠান্ডা পানীয় পান করুন।
 ৩. কাপড় ঢিলে করে নিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
-৪. গোসল করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
+৪. স্নান করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
 
 ৩০ মিনিটের মধ্যে তাদের ভালো লাগার কথা। যদি না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
-যদি তারা বিভ্রান্ত হয়ে পড়ে, অতিরিক্ত তন্দ্রাতুর হয়, তাদের ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০°সে-র বেশি হয়, তবে এখনই ১১২ নম্বরে ফোন করুন। এটা হিট স্ট্রোক হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি তারা বিভ্রান্ত হয়ে পড়ে, অতিরিক্ত তন্দ্রাতুর হয়, তাদের ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০°সে-র বেশি হয়, তবে এখনই ১১২ নম্বরে ফোন করুন। এটা তাপস্ট্রোক (heat stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-05,en,heat,any,steps,My son has a headache and cramps after playing football in the heat,dataset team,"Call your local emergency number now if they become confused, very drowsy, have hot dry red skin, or a temperature above 40°C. That can be heat stroke.
 
 If not, do these steps:
@@ -9882,7 +9799,7 @@ heat_exhaustion-05,bn-BD,heat,any,steps,গরমে ফুটবল খেল�
 heat_exhaustion-05,bn-IN,heat,any,steps,গরমে ফুটবল খেলার পর আমার ছেলের মাথাব্যথা এবং পেটে মোচড় হচ্ছে।,dataset team,"১. ঠান্ডা জায়গায় বিশ্রাম নিন। পা উপরে তুলে শুয়ে পড়ুন।
 ২. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন, তবে মদজাতীয় পানীয় এড়িয়ে চলুন।
 ৩. কাপড় ঢিলে করে নিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
-৪. গোসল করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
+৪. স্নান করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
 
 ৩০ মিনিটের মধ্যে তাদের ভালো লাওয়া উচিত। যদি না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
@@ -9921,7 +9838,7 @@ heat_exhaustion-06,bn-IN,heat,any,steps,হিট এক্সহশনের �
 ১. ঠান্ডা জায়গায় বিশ্রাম নিন। পা উপরে তুলে শুয়ে পড়ুন।
 ২. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন, তবে কোনো অ্যালকোহল যুক্ত পানীয় নয়।
 ৩. কাপড় ঢিলে করুন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
-৪. গোসল করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
+৪. স্নান করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
 
 ৩০ মিনিটের মধ্যে ভালো লাগার কথা। যদি তা না হয়, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-07,en,heat,any,steps,child hot and dizzy at sports game heat exhaustion,Adaption Invent a Dataset,"Call your local emergency number now if they become confused, very drowsy, have hot dry red skin, or a temperature above 40°C. That can be heat stroke.
@@ -9956,7 +9873,7 @@ heat_exhaustion-07,bn-IN,heat,any,steps,"খেলাধুলার মাঠ�
 ১. বাচ্চাটিকে সাথে সাথে ঠান্ডা জায়গায় নিয়ে বিশ্রাম করান এবং পা উঁচু করে শুইয়ে দিন।
 ২. বাচ্চাটিকে প্রচুর পরিমাণে ঠান্ডা পানীয় খাওয়ান, তবে অ্যালকোহলযুক্ত কোনো পানীয় খাওয়াবেন না।
 ৩. বাচ্চার কাপড় ঢিলে করে দিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
-৪. বাচ্চাটিকে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
+৪. বাচ্চাটিকে স্নান করান অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
 
 ৩০ মিনিটের মধ্যে বাচ্চাটির সুস্থ বোধ করা উচিত। যদি সুস্থ না হয়, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
@@ -10053,7 +9970,7 @@ heat_signs-02,en,heat,any,signs,What are the signs of heat stroke?,dataset team,
 Heat stroke is an emergency: call your local emergency number now, move the person somewhere cool and start cooling their skin.
 
 Heat exhaustion is milder: dizziness, feeling sick, heavy sweating, headache, muscle cramps. Rest in a cool place and drink cool drinks.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Signs of heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_signs-02,ha-NG,heat,any,signs,Menene alamun bugun zuciya saboda zafi (heat stroke)?,dataset team,"Alamun bugun rana su ne:
+heat_signs-02,ha-NG,heat,any,signs,Menene alamun bugun zafi (heat stroke)?,dataset team,"Alamun bugun rana su ne:
 - Fatar jiki mai zafi, ja, kuma ta bushe
 - Rikici ko rashin fahimta
 - Wahalar kasancewa ya farka ko mai da hankali
@@ -10302,7 +10219,7 @@ heat_myth_alcohol-01,bn-IN,heat,any,myth,আমি কি তাকে ঠান
 
 ১. তাকে ঠান্ডা জল বা মদ্যপান ছাড়া অন্য কোনো ঠান্ডা পানীয় দিন।
 ২. তাকে ঠান্ডা জায়গায় বিশ্রাম নিতে বলুন।
-৩. ভেজা তোয়ালে বা গোসলের মাধ্যমে তার ত্বক ঠান্ডা করুন।
+৩. ভেজা তোয়ালে বা স্নানের মাধ্যমে তার ত্বক ঠান্ডা করুন।
 
 যদি ব্যক্তিটি বিভ্রান্ত বা অত্যন্ত তন্দ্রালু হয়ে পড়ে, অথবা তার ত্বক গরম, শুকনো ও লাল হয়ে যায়, তবে দেরি না করে ১১২ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_myth_alcohol-02,en,heat,any,myth,Is alcohol okay to drink when you feel too hot?,dataset team,"No. Do not drink alcohol when you feel too hot. It dries your body out.
