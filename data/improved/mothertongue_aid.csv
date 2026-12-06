@@ -30,10 +30,10 @@ choke_severe_adult-01,bn-BD,choking,adult_or_child,steps,"কেউ দম ব�
 choke_severe_adult-01,bn-IN,choking,adult_or_child,steps,"কেউ দম বন্ধ হয়ে গেছে এবং শ্বাস নিতে পারছে না, আমি কী করব?",dataset team,"১১২ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন।
 
 যদি ব্যক্তিটি কাশতে, শ্বাস নিতে বা কথা বলতে না পারেন:
-১. আপনার হাতের তালুর গোড়ালি দিয়ে তাদের পিঠে দুই কাঁধের মাঝখানে ৫ বার পর্যন্ত জোরে চাপড় দিন। প্রতিটি চাপড়ের পর দেখুন বস্তুটি বের হয়েছে কিনা।
-২. যদি বস্তুটি এখনও আটকে থাকে, তবে ৫ বার বুকে চাপ দিন: তাদের পেছনে দাঁড়ান, তাদের বুকের চারপাশে আপনার বাহু জড়িয়ে ধরুন, মুষ্টিবদ্ধ করুন যাতে বুড়ো আঙুল বাইরের দিকে থাকে, মুড়ো আঙুলের পাশটি বক্ষাস্থির (বুকের হাড়ের) মাঝখানে রাখুন, আপনার অন্য হাত দিয়ে মুষ্টিটি শক্ত করে ধরুন এবং ভিতরের দিকে এবং উপরের দিকে ৫টি পৃথক, দ্রুত, তীব্র চাপ দিন।
+১. আপনার হাতের তালুর গোড়া দিয়ে তাদের পিঠে দুই কাঁধের মাঝখানে ৫ বার পর্যন্ত জোরে চাপড় দিন। প্রতিটি চাপড়ের পর দেখুন বস্তুটি বের হয়েছে কিনা।
+২. যদি বস্তুটি এখনও আটকে থাকে, তবে ৫ বার বুকে চাপ দিন: তাদের পেছনে দাঁড়ান, তাদের বুকের চারপাশে আপনার বাহু জড়িয়ে ধরুন, মুষ্টিবদ্ধ করুন যাতে বুড়ো আঙুল বাইরের দিকে থাকে, বুড়ো আঙুলের পাশটি বক্ষাস্থির (বুকের হাড়ের) মাঝখানে রাখুন, আপনার অন্য হাত দিয়ে মুষ্টিটি শক্ত করে ধরুন এবং ভিতরের দিকে ও উপরের দিকে ৫টি পৃথক, দ্রুত, তীক্ষ্ণ চাপ দিন।
 ৩. বস্তুটি বের না হওয়া বা অ্যাম্বুলেন্স না আসা পর্যন্ত ৫ বার পিঠে চাপড় এবং ৫ বার বুকে চাপ দেওয়া চালিয়ে যান।
-৪. যদি তারা শ্বাস নেওয়া বন্ধ করে দেয় বা অচেতন হয়ে পড়ে, তবে সিপিআর (CPR) শুরু করুন।
+৪. যদি তারা শ্বাস নেওয়া বন্ধ করে দেয় বা অচেতন হয়ে পড়ে, তবে সিপিআর শুরু করুন।
 
 আপনার আঙুল তাদের মুখে দেবেন না, যদি না আপনি বস্তুটি দেখতে পান এবং এটি ধরতে পারেন। আপনার আঙুল বস্তুটিকে গলার আরও নিচে ঠেলে দিতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,How to help someone who is choking,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 choke_severe_adult-02,en,choking,adult_or_child,steps,My husband is choking on food and can't speak!!,dataset team,"Call your local emergency number now and ask for an ambulance.
@@ -2116,7 +2116,7 @@ choke_signs-02,bn-IN,choking,adult_or_child,signs,শ্বাসরুদ্ধ
 - **পুরোপুরি বন্ধ হলে:** তারা কাশি দিতে, শ্বাস নিতে বা কথা বলতে পারবে না; তারা গলায় আঙুল দিয়ে ইশারা করবে বা গলা চেপে ধরবে; তাদের ত্বক বিবর্ণ বা নীল হয়ে যেতে পারে এবং তারা খুব যন্ত্রণায় থাকবে।
 
 যদি মনে হয় শ্বাসনালী পুরোপুরি বন্ধ হয়ে গেছে, তবে এখনই আপনার স্থানীয় জরুরি নম্বরে (যেমন ১১২) কল করুন এবং পিঠে চাপড় দিতে শুরু করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/choking,How to tell if someone is choking,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-choke_signs-03,en,choking,adult_or_child,signs,How can I tell if a child is choking or just coughing?,dataset team,"This is about signs, so here is what to look for. If it is a full block, call your local emergency number now.
+choke_signs-03,en,choking,adult_or_child,signs,How can I tell if a child is choking or just coughing?,dataset team,"If it is a full block, call your local emergency number now.
 
 **Signs of a partly blocked airway (they can still cough):**
 *   Breathing is noisy.
@@ -2216,7 +2216,7 @@ choke_unconscious-02,bn-BD,choking,adult_or_child,escalate,আমার দা�
 ৫. সাহায্য না আসা পর্যন্ত ৩০ বার চাপ ও ২ বার ফুঁ দেওয়ার এই কাজটি চালিয়ে যান।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,C – CPR,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 choke_unconscious-02,bn-IN,choking,adult_or_child,escalate,আমার দাদা শ্বাসরুদ্ধ হয়ে ছিলেন এবং এখন তিনি অজ্ঞান হয়ে গেছেন এবং শ্বাস নিচ্ছেন না।,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
-যেহেতু আপনার দাদা অজ্ঞান হয়ে গেছেন এবং শ্বাস নিচ্ছেন না, অবিলম্বে সিপিআর (CPR) শুরু করুন:
+যদি গলায় আটকে যাওয়া ব্যক্তি অজ্ঞান হয়ে যায় বা শ্বাস নেওয়া বন্ধ করে দেয়, অবিলম্বে সিপিআর শুরু করুন:
 
 ১. তাঁকে চিত করে শোয়ান।
 ২. তাঁর বুকের ঠিক মাঝখানে এক হাতের ওপর আরেক হাত রাখুন।
@@ -2224,9 +2224,9 @@ choke_unconscious-02,bn-IN,choking,adult_or_child,escalate,আমার দা�
 ৪. তাঁর মাথা পেছনে হেলান দিন, থুতনি উপরে তুলুন, নাক চেপে ধরে মুখে ২ বার ফুঁ দিন।
 ৫. সাহায্য না আসা পর্যন্ত ৩০ বার চাপ ও ২ বার ফুঁ দেওয়ার এই প্রক্রিয়াটি চালিয়ে যান।
 
-**করণীয় নয়:**
-- অচেতন অবস্থায় পিঠে চাপড় মারবেন না বা পেটে চাপ দেবেন না।
-- জোর করে মুখে কিছু খাওয়াতে বা পানি খাওয়াতে চেষ্টা করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,C – CPR,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+করণীয় নয়:
+অচেতন অবস্থায় পিঠে চাপড় মারবেন না বা পেটে চাপ দেবেন না।
+জোর করে মুখে কিছু খাওয়াতে বা জল খাওয়াতে চেষ্টা করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,C – CPR,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 choke_unconscious-03,en,choking,adult_or_child,escalate,"Choking person became unconscious, what now?",dataset team,"Call your local emergency number now and ask for an ambulance.
 
 If the person becomes unconscious, start CPR straight away:
@@ -3798,7 +3798,7 @@ bleed_severed-01,bn-IN,bleeding,any,steps,মেশিনে আঙুলটা 
 
 করবেন না:
 - আঙুলটা সরাসরি বরফের ওপর রাখবেন না।
-- ব্যাগ ছাড়া আঙুলটা জলে রাখবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,Severed body part,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+- আঙুলটা জলে ডুবিয়ে রাখবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,Severed body part,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 bleed_severed-02,en,bleeding,any,steps,"My uncle's toe was cut off by a hoe, what do I do with the toe?",dataset team,"Call your local emergency number now and ask for an ambulance.
 
 First, stop the bleeding: press firmly on the foot wound with a clean cloth and keep pressing.
@@ -3971,7 +3971,7 @@ bleed_severed-05,bn-IN,bleeding,any,steps,"গ্যারাজের করা
 
 **কি করবেন না:**
 - আঙুলটা সরাসরি বরফের ওপর রাখবেন না।
-- আঙুলটা পানিতে ডুবিয়ে রাখবেন না।
+- আঙুলটা জলে ডুবিয়ে রাখবেন না।
 - আঙুলটা আবার লাগানোর চেষ্টা করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,Severed body part,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 bleed_severed-06,en,bleeding,any,steps,fingr cut off in workshop how to stop bleeding and save it,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance.
 
@@ -4832,7 +4832,7 @@ burn_steps-02,bn-BD,burns,any,steps,আমি কীভাবে পোড়া
 ১. প্রথমে জায়গাটি নিরাপদ করুন।
 ২. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান ট্যাপের পানির নিচে রাখুন। পোড়ার ৩ ঘণ্টা পর পর্যন্তও আপনি এটি করতে পারেন।
 ৩. ফোলা শুরু হওয়ার আগেই পোড়া জায়গার কাছাকাছি থাকা পোশাক ও গয়না খুলে ফেলুন। কিন্তু চামড়ায় লেগে থাকা কোনো কিছু জোর করে খুলতে চেষ্টা করবেন না।
-৪. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন। যদি এগুলো না থাকে, তবে তুলা বা সুতো ছাড়া এমন একটি পরিষ্কার চাদর ব্যবহার করুন যা চামড়ায় লেগে না থাকে।
+৪. পোড়া জায়গাটি ঢিলেঢালাভাবে ক্লিং র‍্যাপ অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন। যদি এগুলো না থাকে, তবে তুলা বা সুতো ছাড়া এমন একটি পরিষ্কার চাদর ব্যবহার করুন যা চামড়ায় লেগে না থাকে।
 ৫. আক্রান্ত ব্যক্তিকে উষ্ণ রাখুন।
 
 বরফ বা বরফ মেশানো পানি ব্যবহার করবেন না।
@@ -4995,7 +4995,7 @@ burn_steps-06,bn-IN,burns,any,steps,"ক্যাম্প স্টোভ থ�
 ৪. পোড়া জায়গাটা আলগাভাবে ক্লিং ফিল্ম অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন। আপনার কাছে এগুলো না থাকলে, এমন একটা পরিষ্কার চাদর ব্যবহার করুন যা থেকে তুলো বা আঁশ না ঝরে।
 ৫. ব্যক্তিকে উষ্ণ রাখুন।
 
-বরফ বা বরফ মিশ্রিত পানি ব্যবহার করবেন না।
+বরফ বা বরফ মিশ্রিত জল ব্যবহার করবেন না।
 পোড়া জায়গায় তেল বা মাখন লাগাবেন না। এতে তাপ আটকে থাকে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_steps-07,en,burns,any,steps,burn from oven on hand what do i do,Adaption Invent a Dataset,"Call your local emergency number if the burn is large, deep, electrical, on the face, or the person breathed in smoke or is not responding.
 
@@ -5108,12 +5108,12 @@ burn_child-01,bn-BD,burns,child_or_baby,steps,আমার ছোট বাচ�
 পোড়া শিশুকে অবশ্যই একজন স্বাস্থ্যকর্মী দেখাবেন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-01,bn-IN,burns,child_or_baby,steps,আমার ছোট বাচ্চাটা গরম চা নিজের গায়ে ঢেলে দিয়েছে।,dataset team,"জরুরি নম্বর ১১২-এ কল করুন যদি পোড়া জায়গাটি বড় হয়, গভীর হয়, মুখে হয়, অথবা শিশুটি সাড়া না দেয়।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ২. পোড়া জায়গার কাছাকাছি থাকা কাপড় এবং গয়না সরিয়ে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কোনো কিছু জোর করে খুলতে চেষ্টা করবেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ বা পরিষ্কার কোনো নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৩. পোড়া জায়গাটি ঢিলেঢালাভাবে ক্লিং র‍্যাপ বা পরিষ্কার কোনো নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৪. শিশুর শরীরের বাকি অংশটি উষ্ণ রাখুন (১ বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তা বোঝা যায় না)।
 
-বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।
+বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।
 পোড়া শিশুকে অবশ্যই একজন স্বাস্থ্যকর্মী দেখাবেন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-02,en,burns,child_or_baby,steps,My baby got burned by hot water,dataset team,"Call your local emergency number if the burn is large, deep, on the face, or if your baby is not responding.
 
@@ -5142,12 +5142,12 @@ burn_child-02,bn-BD,burns,child_or_baby,steps,আমার বাচ্চা �
 ৫. বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-02,bn-IN,burns,child_or_baby,steps,আমার বাচ্চাটা গরম জলে পুড়ে গেছে,dataset team,"দ্রুত আপনার স্থানীয় জরুরি নম্বরে (যেমন ১১২) ফোন করুন যদি পোড়া বড় হয়, গভীর হয়, মুখে হয়, অথবা শিশুটি সাড়া না দেয়।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ২. পোড়া জায়গার কাছে থাকা কাপড় এবং গয়না খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছু জোর করে ছাড়াবেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
-৪. শিশুর শরীরের বাকি অংশটু উষ্ণ রাখুন। এক বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তারা তা প্রকাশ করে না।
+৩. পোড়া জায়গাটি ঢিলেঢালাভাবে পাতলা প্লাস্টিক অথবা পরিষ্কার আঠালো নয় এমন পট্টি দিয়ে ঢেকে দিন।
+৪. শিশুর শরীরের বাকি অংশটি উষ্ণ রাখুন। এক বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তারা তা প্রকাশ করে না।
 
-বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।
+বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।
 পোড়া শিশুকে অবশ্যই একজন স্বাস্থ্যকর্মীর দেখানো উচিত।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-03,en,burns,child_or_baby,steps,A child burned his hand on the cooking pot,dataset team,"Call your local emergency number if the burn is large, deep, on the face, or the child is not responding.
 
@@ -5172,20 +5172,20 @@ burn_child-03,bn-BD,burns,child_or_baby,steps,একটি শিশু রা�
 
 ১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
 ২. পোড়া জায়গার কাছে থাকা কাপড় ও গহনা খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছু জোর করে ছাড়াবেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৩. পোড়া জায়গাটি ঢিলেঢালাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৪. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন; এক বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তা বোঝা যায় না।
 
 বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।
 পোড়া শিশুকে অবশ্যই একজন স্বাস্থ্যকর্মীর দেখানো উচিত।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_child-03,bn-IN,burns,child_or_baby,steps,একটি শিশু রান্নার হাঁড়িতে হাত পুড়িয়ে ফেলেছে,dataset team,"জরুরিভাবে ১১২ নম্বরে কল করুন যদি পোড়া বড় হয়, গভীর হয়, মুখে হয়, অথবা শিশুটি সাড়া না দেয়।
+burn_child-03,bn-IN,burns,child_or_baby,steps,একটি শিশু রান্নার হাঁড়িতে হাত পুড়িয়ে ফেলেছে।,dataset team,"আপনার স্থানীয় জরুরি নম্বরে (যেমন ১১২) ফোন করুন যদি পোড়া বড় হয়, গভীর হয়, মুখে হয়, অথবা শিশুটি সাড়া না দেয়। পোড়া শিশুকে অবশ্যই একজন স্বাস্থ্যকর্মীর দেখানো উচিত।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলন্ত পানির ধারায় রাখুন।
-২. পোড়া জায়গার কাছের কাপড় ও গয়না খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছু জোর করে খুলতে চেষ্টা করবেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
-৪. শিশুর শরীরের বাকি অংশটি উষ্ণ রাখুন (১ বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তারা বুঝিয়ে বলে না)।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
+২. পোড়া জায়গার কাছাকাছি থাকা কাপড় এবং গয়না সরিয়ে ফেলুন।
+৩. ত্বকের সাথে লেগে থাকা কোনো কিছু জোর করে খুলতে চেষ্টা করবেন না।
+৪. পোড়া জায়গাটি ঢিলেঢালোভাবে ক্লিং ওয়াপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৫. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন (১ বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তারা তা প্রকাশ করে না)।
 
-বরফ, বরফ মিশ্রিত পানি, তেল বা মাখন ব্যবহার করবেন না।
-পোড়া শিশুকে সবসময় একজন স্বাস্থ্যকর্মীর দেখানো উচিত।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-04,en,burns,child_or_baby,steps,"Baby pulled a pot of soup onto face, red marks everywhere, crying hard!! Home alone, do i run cold water?? For how long??",Adaption Invent a Dataset,"Call your local emergency number right now because the burn is on the baby's face.
 
 1. Hold the baby's burned face under cold running water for 20 minutes.
@@ -5206,7 +5206,7 @@ burn_child-04,bn-BD,burns,child_or_baby,steps,"বাচ্চা এক হা�
 
 ১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
 ২. পোড়া জায়গার কাছের কাপড় ও গয়না খুলে ফেলুন, কিন্তু ত্বকের সাথে যা লেগে আছে তা জোর করে ছিঁড়বেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ বা পরিষ্কার কোনো নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৩. পোড়া জায়গাটি ঢিলেঢালাভাবে ক্লিং র‍্যাপ বা পরিষ্কার কোনো নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৪. শিশুর শরীরের বাকি অংশটুকু উষ্ণ রাখুন।
 
 বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।
@@ -5244,11 +5244,11 @@ burn_child-05,bn-BD,burns,child_or_baby,steps,"বাচ্চাটা বা�
 ৫. বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-05,bn-IN,burns,child_or_baby,steps,"বাড়িতে শিশুটা ফুটন্ত জলের হাঁড়ি হাতে ফেলে দিয়েছে, চামড়া লাল হয়ে ফোসকা পড়ে গেছে, সে থামছে না চিৎকার করতে!! আমি কি বরফ দেব?? সাহায্য করুন!",Adaption Invent a Dataset,"দ্রুত ১১২ নম্বরে ফোন করুন এখনই।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা পানির ধারায় রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা জলের ধারায় রাখুন।
 ২. পোড়া জায়গার কাছের কাপড় ও গহনা খুলে ফেলুন, কিন্তু চামড়ায় লেগে থাকা কিছু জোর করে খুলবেন না।
 ৩. পোড়া জায়গাটি আলগাভাবে প্লাস্টিকের মোড়ক বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৪. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন (ছোট বাচ্চারা ঠান্ডা লাগলেও কাঁপে না)।
-৫. বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+৫. বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-06,en,burns,child_or_baby,steps,hot water scald on baby's leg what to do,Adaption Invent a Dataset,"Call your local emergency number right away, as a burned baby must always be seen by a health worker.
 
 1. Hold the baby's leg under cool running water for 20 minutes.
@@ -5265,14 +5265,16 @@ burn_child-06,ha-NG,burns,child_or_baby,steps,"Ruwan zafi ya kone kafar jariri, 
 4. Ka kiyaye sauran jikin yaron ya yi ɗumi. Jarirai da suka kasa shekara ɗaya ba sa rawar sanyi, don haka suna sanyaya ba tare da nunawa ba.
 
 Kada ka yi amfani da kankara, ruwan kankara, mai, ko bota.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_child-06,bn-BD,burns,child_or_baby,steps,"বাচ্চার পায়ে গরম পানি দিয়ে পুড়ে গেছে, এখন কী করব?",Adaption Invent a Dataset,"দ্রুত ৯৯৯ নম্বরে কল করুন অথবা শিশুটিকে দ্রুত হাসপাতালে নিন। পোড়া শিশুকে অবশ্যই একজন স্বাস্থ্যকর্মী দেখাবেন।
+burn_child-06,bn-BD,burns,child_or_baby,steps,"বাচ্চার পায়ে গরম পানির পুড়ে গেছে, এখন কী করা উচিত?",Adaption Invent a Dataset,"দ্রুত আপনার স্থানীয় জরুরি নম্বর (৯৯৯)-এ কল করুন যদি পোড়া বড় হয়, গভীর হয়, মুখে হয়, অথবা শিশুটি সাড়া না দেয়।
 
 ১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
-২. পোড়া জায়গার কাছাকাছি থাকা কাপড় ও গহনা খুলে ফেলুন, কিন্তু চামড়ায় লেগে থাকা কিছু জোর করে ছাড়ানোর চেষ্টা করবেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং ফিল্ম অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
-৪. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন। এক বছরের কম বয়সী শিশুরা কাঁপুনি দেয় না, তাই তারা ঠান্ডা হয়ে গেলেও তা বোঝা যায় না।
+২. পোড়া জায়গার কাছাকাছি থাকা কাপড় ও গয়না খুলে ফেলুন।
+৩. ত্বকের সাথে লেগে থাকা কোনো কিছু জোর করে খুলতে চেষ্টা করবেন না।
+৪. পোড়া জায়গাটি আলগাভাবে ক্লিঙ ফিল্ম অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৫. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন (মনে রাখবেন, ১ বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তারা তা প্রকাশ করে না)।
+৬. বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।
 
-বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+পোড়া শিশুকে অবশ্যই একজন স্বাস্থ্যকর্মীর কাছে দেখাতে হবে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-06,bn-IN,burns,child_or_baby,steps,বাচ্চার পায়ে গরম জলের পুড়ে গেলে কী করতে হবে?,Adaption Invent a Dataset,"বাচ্চার পায়ে গরম জলের পুড়লে দ্রুত ১১২ নম্বরে ফোন করুন বা কাছে থাকা স্বাস্থ্যকর্মীর সাহায্য নিন।
 
 ১. পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠাণ্ডা জলের ধারায় রাখুন।
@@ -5307,12 +5309,12 @@ burn_child-07,bn-BD,burns,child_or_baby,steps,"বাচ্চা গরম ক�
 কখনোই বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-07,bn-IN,burns,child_or_baby,steps,"বাচ্চা গরম কফি খেয়ে ফেলেছে, সে চিৎকার করছে, তার গা লাল হয়ে ফোসকা পড়ছে, আমি এখন কী করব?? বাড়ির রান্নাঘরে",Adaption Invent a Dataset,"দ্রুত ১১২ নম্বরে ফোন করুন।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ২. পোড়া জায়গার কাছাকাছি থাকা কাপড় এবং গয়না সরিয়ে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছু জোর করে খুলবেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ অথবা পরিষ্কার ড্রেসিং যা লেগে থাকে না দিয়ে ঢেকে দিন।
-৪. শিশুর শরীরের বাকি অংশটু উষ্ণ রাখুন (১ বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তারা তা প্রকাশ করে না)।
+৩. পোড়া জায়গাটি ঢিলেঢালাভাবে ক্লিং র‍্যাপ অথবা পরিষ্কার ড্রেসিং যা লেগে থাকে না দিয়ে ঢেকে দিন।
+৪. শিশুর শরীরের বাকি অংশটুকু উষ্ণ রাখুন (১ বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তারা তা প্রকাশ করে না)।
 
-বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-08,en,burns,child_or_baby,steps,hot water scalded baby leg help,Adaption Invent a Dataset,"Call your local emergency number if the burn is large, deep, on the face, or the baby is not responding.
 
 1. Hold the burned leg under cold running water for 20 minutes.
@@ -5335,7 +5337,7 @@ burn_child-08,bn-BD,burns,child_or_baby,steps,"গরম পানিতে শ�
 
 ১. পোড়া জায়গাটি ২০ মিনিত ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
 ২. পোড়া জায়গার কাছে থাকা কাপড় ও গয়না খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছুই জোর করে খুলবেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৩. পোড়া জায়গাটি ঢিলেঢালাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৪. শিশুর শরীরের বাকি অংশগুলো উষ্ণ রাখুন (১ বছরের কম বয়সী শিশু ঠান্ডা লাগলেও কাঁপে না)।
 
 বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।
@@ -5379,12 +5381,12 @@ burn_child-09,bn-BD,burns,child_or_baby,steps,"গরম চায়ে শি�
 বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-09,bn-IN,burns,child_or_baby,steps,"গরম চায়ে শিশুটির গা পুড়ে গেছে, সাহায্য করুন",Adaption Invent a Dataset,"স্থানীয় জরুরি নম্বর ১১২-এ কল করুন যদি পোড়া বড় হয়, গভীর হয়, মুখে হয়, অথবা শিশুটি সাড়া না দেয়।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ২. পোড়া জায়গার কাছাকাছি থাকা জামাকাপড় এবং গয়না খুলে ফেলুন।
 ৩. ত্বকের সাথে লেগে থাকা কোনো কিছু জোর করে খুলতে চেষ্টা করবেন না।
-৪. পোড়া জায়গাটি ঢিলেভাবে প্লাস্টিক মোড়ক অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৪. পোড়া জায়গাটি ঢিলেভাবে ক্লিঙ র‍্যাপ অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৫. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন (১ বছরের কম বয়সী শিশুরা কাঁপে না, তাই না কাঁপলেও ঠান্ডা হয়ে যেতে পারে)।
-৬. বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।
+৬. বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।
 
 পোড়া শিশুকে অবশ্যই একজন স্বাস্থ্যকর্মী দেখাবেন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-10,en,burns,child_or_baby,steps,Child burned by fireworks at park hand blackened what to do??,Adaption Invent a Dataset,"Call your local emergency number right away because the hand is blackened.
@@ -5413,12 +5415,12 @@ burn_child-10,bn-BD,burns,child_or_baby,steps,"পার্কে বাচ্�
 বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-10,bn-IN,burns,child_or_baby,steps,"পার্কে আতসবাজিতে একটি শিশুর হাত পুড়ে কালো হয়ে গেছে, এখন কী করব??",Adaption Invent a Dataset,"দ্রুত ১১২ নম্বরে কল করুন বা শিশুটিকে দ্রুত হাসপাতালে নিয়ে যান, কারণ হাত কালো হয়ে যাওয়া মানে পোড়াটি গভীর।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ২. পোড়া জায়গার কাছাকাছি থাকা কাপড় এবং গহনা সরিয়ে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছু জোর করে ছাড়ানোর চেষ্টা করবেন না।
 ৩. পোড়া জায়গাটি পাতলা প্লাস্টিক মোড়ক বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে আলগাভাবে ঢেকে দিন।
 ৪. শিশুর শরীরের বাকি অংশটি উষ্ণ রাখুন (১ বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তা বোঝা যায় না)।
 
-বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-11,en,burns,child_or_baby,steps,"Baby burned by radiator, leg red and blistered!! Ointment?? Bandage??",Adaption Invent a Dataset,"Call your local emergency number if the burn is large, deep, on the face, or the baby is not responding.
 
 1. Hold the burned leg under cold running water for 20 minutes.
@@ -5438,22 +5440,22 @@ burn_child-11,ha-NG,burns,child_or_baby,steps,"An kone jariri da radieta, kafars
 Kada ka yi amfani da kankara, ruwan kankara, mai ko bota.
 
 Dole ne a kai yaron da ya kone a gare mai aikin lafiya koyaushe.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_child-11,bn-BD,burns,child_or_baby,steps,"রেডিয়েটরের তাপে শিশুর পা পুড়ে গেছে, লাল হয়ে ফোসকা পড়েছে!! মলম লাগাবো?? ব্যান্ডেজ করবো??",Adaption Invent a Dataset,"দ্রুত ৯৯৯ নম্বরে কল করুন বা শিশুটিকে একজন ডাক্তারের কাছে নিয়ে যান। মলম লাগাবেন না বা ব্যান্ডেজ করবেন না।
+burn_child-11,bn-BD,burns,child_or_baby,steps,"রেডিয়েটরের তাপে শিশুর পা পুড়ে গেছে, লাল হয়ে ফোসকা পড়েছে!! মলম লাগাবো?? ব্যান্ডেজ করবো??",Adaption Invent a Dataset,"পোড়া শিশুকে সবসময় একজন স্বাস্থ্যকর্মীকে দেখাতে হবে। পোড়াটি বড়, গভীর, মুখে হলে বা শিশু সাড়া না দিলে ৯৯৯ নম্বরে কল করুন।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে আস্তে আস্তে চলমান ঠান্ডা পানির নিচে ধরে রাখুন।
-২. পোড়া জায়গার কাছের কাপড় ও গয়না খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছু জোর করে খুলতে চেষ্টা করবেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক কাপড় দিয়ে ঢেকে দিন।
-৪. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন (ছোট শিশু ঠান্ডা লাগলেও কাঁপে না, তাই খেয়াল রাখুন)।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা পানির নিচে ঠান্ডা করুন।
+২. পোড়া জায়গার কাছের কাপড় ও গয়না খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছু টেনে খুলবেন না।
+৩. পোড়া জায়গাটি ঢিলেঢালাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৪. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন। এক বছরের কম বয়সী শিশু কাঁপে না, তাই তারা ঠান্ডা হয়ে গেলেও তা বোঝা যায় না।
 ৫. বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-11,bn-IN,burns,child_or_baby,steps,"রেডিয়েটরে পুড়ে গেছে বাচ্চাটা, পা লাল হয়ে ফোসকা পড়েছে!! মলম লাগাবো?? ব্যান্ডেজ করব??",Adaption Invent a Dataset,"দ্রুত ১১২ নম্বরে কল করুন বা শিশুটিকে একজন ডাক্তারের কাছে নিয়ে যান।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ২. পোড়া জায়গার কাছাকাছি থাকা জামাকাপড় এবং গয়না সরিয়ে ফেলুন।
 ৩. ত্বকের সাথে লেগে থাকা কোনো কিছু জোর করে খুলতে চেষ্টা করবেন না।
-৪. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৪. পোড়া জায়গাটি ঢিলেঢালাভাবে ক্লিং র‍্যাপ অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৫. শিশুর শরীরের বাকি অংশটি উষ্ণ রাখুন (১ বছরের কম বয়সী শিশুরা কাঁপে না, তাই ঠান্ডা লাগলেও তারা তা বোঝাতে পারে না)।
 
-**কখনোই বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।**",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+**কখনোই বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।**",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-12,en,burns,child_or_baby,steps,oh no my baby drank hot tea from the cup it fell!! face is red and screaming what do i do right now??,Adaption Invent a Dataset,"Call your local emergency number right now because the burn is on your baby's face.
 
 1. Hold your baby under cold running water for 20 minutes.
@@ -5471,22 +5473,14 @@ burn_child-12,ha-NG,burns,child_or_baby,steps,"Inna illahi! Jaririna ya sha tea 
 
 Kar a yi amfani da ƙanƙara, ruwan ƙanƙara, mai ko bota.
 Dole ne a kai yaron da aka kone wa ga ma'aikacin lafiya koyaushe.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_child-12,bn-BD,burns,child_or_baby,steps,"ওহ না, আমার বাচ্চা কাপ থেকে গরম চা খেয়ে ফেলেছে, কাপটা পড়ে গেছে!! ওর মুখ লাল হয়ে গেছে এবং ও চিৎকার করছে, এখন আমি কী করব??",Adaption Invent a Dataset,"দ্রুত ৯৯৯ নম্বরে কল করুন, কারণ পোড়াটি মুখে হয়েছে বা শিশু সাড়া দিচ্ছে না।
-
-১. পোড়া জায়গাটি ২০ মিনিট ধরে আস্তে আস্তে চলমান ঠান্ডা পানির নিচে রাখুন।
-২. পোড়া জায়গার কাছের কাপড় ও গয়না সরিয়ে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছু জোর করে ছাড়াবেন না।
-৩. পোড়া জায়গাটি ঢিলেঢালভাবে ক্লিং র‍্যাপ বা পরিষ্কার কোনো নন-স্টিক কাপড় দিয়ে ঢেকে দিন।
-৪. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন, কারণ ছোট বাচ্চারা ঠান্ডা লাগলেও কাঁপে না।
-
-বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-12,bn-IN,burns,child_or_baby,steps,"ওহ না, আমার বাচ্চা কাপ থেকে গরম চা খেয়ে ফেলেছে, কাপটা পড়ে গেছে!! মুখ লাল হয়ে গেছে আর বাচ্চাটা চিৎকার করছে, এখন আমি কী করব??",Adaption Invent a Dataset,"১১২ নম্বরে ফোন করুন।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ২. পোড়া জায়গার কাছের কাপড় ও গয়না খুলে ফেলুন, কিন্তু ত্বকে লেগে থাকা কিছু জোর করে খুলবেন না।
 ৩. পোড়া জায়গাটি ঢিলেভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৪. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন; ১ বছরের কম বয়সী শিশু কঁপুনি ছাড়াই ঠান্ডা হয়ে যেতে পারে।
 
-বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-13,en,burns,child_or_baby,steps,"Child burned by fireworks, hand blackened, swelling fast!! Ice?? Wrap?? Hospital??",Adaption Invent a Dataset,"Call your local emergency number now because the hand is blackened and swelling fast.
 
 1. Hold the burned hand under cold running water for 20 minutes.
@@ -5513,11 +5507,11 @@ burn_child-13,bn-BD,burns,child_or_baby,steps,"বাচ্চাটা ফা�
 বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-13,bn-IN,burns,child_or_baby,steps,"বাচ্চাকে ফাটাকাশে পুড়িয়ে ফেলেছে, হাত কালো হয়ে গেছে, দ্রুত ফুলে উঠছে!! বরফ দেব?? ব্যান্ডেজ দেব?? হাসপাতালে নিয়ে যাব??",Adaption Invent a Dataset,"দ্রুত ১১২ নম্বরে কল করুন বা শিশুটিকে অবশ্যই একজন ডাক্তারের কাছে নিয়ে যান।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা পানির নিচে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা জলের নিচে রাখুন।
 ২. পোড়া জায়গার কাছের কাপড় ও গয়না খুলে ফেলুন, কিন্তু গায়ে লেগে থাকা কিছু জোর করে ছাড়াবেন না।
 ৩. পোড়া জায়গাটি আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক কাপড় দিয়ে ঢেকে দিন।
 ৪. শিশুর শরীরের বাকি অংশটুকু উষ্ণ রাখুন (ছোট বাচ্চারা কাঁপে না, তাই ঠান্ডা লাগলেও বোঝা যায় না)।
-৫. বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+৫. বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-14,en,burns,child_or_baby,steps,child burned by boiling water in kitchen help help,Adaption Invent a Dataset,"Call your local emergency number if the burn is large, deep, on the face, or the child is not responding.
 
 1. Hold the burn under cold running water for 20 minutes.
@@ -5539,12 +5533,12 @@ burn_child-14,bn-BD,burns,child_or_baby,steps,"রান্নাঘরে ফ�
 বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_child-14,bn-IN,burns,child_or_baby,steps,"রান্নাঘরে ফুটন্ত জলে বাচ্চাটা পুড়ে গেছে, সাহায্য করুন, সাহায্য করুন!",Adaption Invent a Dataset,"দ্রুত ১১২ নম্বরে কল করুন। পোড়া শিশুকে অবশ্যই একজন স্বাস্থ্যকর্মী দেখাতে হবে।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ২. পোড়া জায়গার কাছের জামাকাপড় ও গহনা খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছু জোর করে খুলবেন না।
 ৩. পোড়া জায়গাটি আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৪. শিশুর শরীরের বাকি অংশ উষ্ণ রাখুন; ছোট বাচ্চারা ঠান্ডা লাগলেও কাঁপে না, তাই খেয়াল রাখুন।
 
-বরফ, বরফ মেশানো পানি, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+বরফ, বরফ মেশানো জল, তেল বা মাখন ব্যবহার করবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_myth_butter-01,en,burns,any,myth,Should I put butter on a burn?,dataset team,"No. Do not put butter, oil or any grease on a burn. It traps the heat inside your skin.
 
 1. Hold the burnt area under cold running water for 20 minutes.
@@ -5569,7 +5563,7 @@ burn_myth_butter-01,bn-BD,burns,any,myth,আমি কি পোড়া জা
 যদি পোড়া দাগটি বড় হয়, গভীর হয়, বিদ্যুৎ শকের কারণে হয় অথবা মুখে হয়, তবে দ্রুত ৯৯৯ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_myth_butter-01,bn-IN,burns,any,myth,আমি কি পোড়া জায়গায় মাখন লাগাব?,dataset team,"না, পোড়া জায়গায় কখনোই মাখন, তেল বা কোনো ধরনের গ্রিজ লাগাবেন না। এতে চামড়ার ভেতরের তাপ আটকে যায়।
 
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে ধরে রাখুন।
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে ধরে রাখুন।
 ২. এরপর এটি আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
 যদি পোড়া জায়গাটি বড় হয়, গভীর হয়, বিদ্যুৎস্পৃষ্টজনিত হয় অথবা মুখমণ্ডলে হয়, তবে দ্রুত ১১২ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -5592,13 +5586,13 @@ burn_myth_butter-02,bn-BD,burns,any,myth,আমি কি পোড়া জা
 ২. এরপর এটি আলগাভাবে ক্লিং ফিল্ম অথবা পরিষ্কার কোনো নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
 যদি পোড়া জায়গাটি বড় হয়, গভীর হয়, বৈদ্যুতিক শকের কারণে হয় অথবা মুখমণ্ডলে হয়, তবে দ্রুত ৯৯৯ নম্বরে কল দিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_myth_butter-02,bn-IN,burns,any,myth,আমি কি পোড়া জায়গায় তেল বা ঘি লাগাতে পারি?,dataset team,"না। পোড়া জায়গায় মাখন, তেল বা কোনো ধরনের চর্বি লাগাবেন না। এতে চামড়ার ভেতরের তাপ আটকে যায়।
+burn_myth_butter-02,bn-IN,burns,any,myth,আমি কি পোড়া জায়গায় তেল বা ঘি দিতে পারি?,dataset team,"না, পোড়া জায়গায় মাখন, তেল বা ঘি কখনোই দেবেন না। এতে চামড়ার ভেতরের তাপ আটকে যায় এবং ক্ষতি বাড়তে পারে।
 
-এর পরিবর্তে:
-১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
-২. এরপর এটি আলগাভাবে ক্লিং ওয়াপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+এর বদলে এই কাজগুলো করুন:
+১. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
+২. এরপর এটি আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
-যদি পোড়া জায়গাটি বড় হয়, গভীর হয়, বৈদ্যুতিক শকের কারণে হয় অথবা মুখে হয়, তবে দ্রুত ১১২ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি পোড়া জায়গাটি বড় হয়, গভীর হয়, বিদ্যুৎস্পৃষ্ট হয়ে হয় অথবা মুখমণ্ডলে হয়, তবে দ্রুত আপনার স্থানীয় জরুরি পরিষেবা নম্বরে (যেমন ১১২) ফোন করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_myth_ice-01,en,burns,any,myth,Should I put ice on a burn?,dataset team,"No. Do not use ice or iced water on a burn.
 
 1. Put the burn under cold running tap water for 20 minutes.
@@ -5617,10 +5611,10 @@ burn_myth_ice-01,bn-BD,burns,any,myth,আমি কি পোড়ার জা
 ২. এর বদলে ২০ মিনিট ধরে ঠান্ডা কলের পানি দিন।
 ৩. যদি পোড়া শরীরে বা পিঠে হয়, তবে ঠান্ডা পানির শাওয়ারের নিচে দাঁড়ান।
 ৪. রোগীর শরীরের বাকি অংশগুলো যেন গরম থাকে সেদিকে খেয়াল রাখুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_myth_ice-01,bn-IN,burns,any,myth,আমি কি পোড়া দাগে বরফ দেব?,dataset team,"না, পোড়া জায়গায় কখনোই বরফ বা বরফ মেশানো পানি দেবেন না।
+burn_myth_ice-01,bn-IN,burns,any,myth,আমি কি পোড়া দাগে বরফ দেব?,dataset team,"না, পোড়া জায়গায় কখনোই বরফ বা বরফ মেশানো জল দেবেন না।
 
-১. এর বদলে ২০ মিনিট ধরে ঠান্ডা কলের পানি দিন।
-২. যদি পোড়া শরীরে বা পিঠে হয়, তবে ঠান্ডা পানির শাওয়ারের নিচে দাঁড়ান।
+১. এর বদলে ২০ মিনিট ধরে ঠান্ডা কলের জল দিন।
+২. যদি পোড়া শরীরে বা পিঠে হয়, তবে ঠান্ডা জলের শাওয়ারের নিচে দাঁড়ান।
 ৩. খেয়াল রাখুন যেন শরীরের বাকি অংশগুলো গরম থাকে।
 ৪. যদি পোড়া বড় হয়, গভীর হয়, বিদ্যুৎস্পৃষ্ট হওয়ার কারণে হয় অথবা মুখমণ্ডলে হয়, তবে দ্রুত ১১২ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_myth_ice-02,en,burns,any,myth,Can I put the burned hand in ice water?,dataset team,"No. Do not use ice or iced water on a burn.
@@ -5689,12 +5683,13 @@ Idan babu ruwan famfo mai gudana:
 3. Kada ka yi amfani da mai. Suna riƙe zafi a ciki.
 4. Ka rufe ƙonewar a hankali da filastik na nannaɗe abinci ko tsaftaccen yaddi wanda baya barin guntu-guntu.
 5. Ka kiyaye mutumin ya yi dumi.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_no_water-02,bn-BD,burns,any,followup,"আমাদের গ্রামে ট্যাপের পানি নেই, পোড়ার জায়গায় কী ব্যবহার করতে পারি?",dataset team,"চলমান পানির ব্যবস্থা না থাকলে, পোড়া জায়গাটি যেকোনো ঠান্ডা ও পরিষ্কার তরলে ডুবিয়ে রাখুন অথবা আপনার কাছে বার্ন জেল থাকলে তা ব্যবহার করুন।
+burn_no_water-02,bn-BD,burns,any,followup,"আমাদের গ্রামে ট্যাপের পানি নেই, পোড়া জায়গায় কী ব্যবহার করতে পারি?",dataset team,"আপনার স্থানীয় জরুরি নম্বর (৯৯৯)-এ কল করুন যদি পোড়া স্থানটি বড় হয়, গভীর হয়, বৈদ্যুতিক শকের কারণে হয় বা মুখমণ্ডলে হয়।
 
-১. তেল ব্যবহার করবেন না। এতে তাপ আটকে থাকে।
-২. এরপর এটি ঢিলেঢালভাবে ক্লিং ওয়াপ অথবা এমন পরিষ্কার কাপড় দিয়ে ঢেকে দিন যা থেকে তুলো বা আঁশ না খসে।
-৩. আক্রান্ত ব্যক্তিকে উষ্ণ রাখুন।
-৪. যদি পোড়া জায়গাটি বড় হয়, গভীর হয়, বৈদ্যুতিক শকের কারণে হয় অথবা মুখমণ্ডলে হয়, তবে দ্রুত ৯৯৯ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+১. পোড়া জায়গাটি যেকোনো ঠান্ডা ও পরিষ্কার তরলে ডুবিয়ে রাখুন।
+২. আপনার কাছে বার্ন জেল থাকলে তা ব্যবহার করুন।
+৩. তেল ব্যবহার করবেন না। এতে তাপ আটকে যায়।
+৪. পোড়া স্থানটি আলগাভাবে ক্লিং র‍্যাপ অথবা পরিষ্কার কাপড় দিয়ে ঢেকে দিন, যাতে কাপড় থেকে কোনো তুলা বা আঁশ না লেগে থাকে।
+৫. রোগীকে উষ্ণ রাখুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_no_water-02,bn-IN,burns,any,followup,"আমাদের গ্রামে ট্যাপের জল নেই, পোড়া জায়গায় কী ব্যবহার করতে পারি?",dataset team,"যদি পোড়া জায়গায় ট্যাপের জল না থাকে, তবে ১১২ নম্বরে ফোন করুন অথবা সাহায্য ডাকুন।
 
 ১. পোড়া জায়গাটি যেকোনো ঠান্ডা ও পরিষ্কার তরলে ডুবিয়ে রাখুন, অথবা আপনার কাছে থাকলে বার্ন জেল লাগান।
@@ -5718,15 +5713,15 @@ burn_fire_clothes-01,ha-NG,burns,any,steps,Tufafinta sun sake wuta!,dataset team
 5. Ka kiyaye ta daga sanyi.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_fire_clothes-01,bn-BD,burns,any,steps,ওর কাপড়ে আগুন লেগে গেছে!,dataset team,"এখনই ৯৯৯ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন।
 
-১. থামুন, মাটিতে শুয়ে পড়ুন এবং গড়ান: ব্যক্তিকে মাটিতে শুইয়ে দিন এবং আগুন না নেভা পর্যন্ত তাকে গড়িয়ে দিন।
-২. এরপর পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির ধারায় ধুয়ে ঠান্ডা করুন।
-৩. পোড়া জায়গার কাছাকাছি থাকা কাপড় ও গয়না খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কোনো কিছু খুলবেন না।
-৪. আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+১. থামুন, মাটিতে শুয়ে পড়ুন এবং গড়াগড়ি দিন: ব্যক্তিকে মাটিতে শুইয়ে দিন এবং আগুন না নিভা পর্যন্ত তাকে গড়াগড়ি করতে বলুন।
+২. এরপর পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+৩. পোড়া জায়গার কাছাকাছি থাকা কাপড় ও গহনা খুলে ফেলুন, কিন্তু চামড়ার সাথে লেগে থাকা কিছুই খুলবেন না।
+৪. ঢিলেঢালাভাবে ক্লিং ফিল্ম বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৫. তাদেরকে উষ্ণ রাখুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_fire_clothes-01,bn-IN,burns,any,steps,ওঁর কাপড়ে আগুন লেগে গেছে!,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. থামুন, মাটিতে শুয়ে পড়ুন এবং গড়ান: ব্যক্তিকে মাটিতে শুইয়ে দিন এবং আগুন না নিভা পর্যন্ত তাঁকে গড়িয়ে দিন।
-২. এরপর পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+২. এরপর পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ৩. পোড়া জায়গার কাছাকাছি থাকা জামাকাপড় ও গয়না খুলে ফেলুন, তবে ত্বকের সাথে লেগে থাকা কিছুই খুলবেন না।
 ৪. ঢিলেঢালিভাবে ক্লিং ফিল্ম বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৫. তাঁকে উষ্ণ রাখুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -5754,9 +5749,9 @@ burn_fire_clothes-02,bn-BD,burns,any,steps,কেরোসিনের ল্য
 burn_fire_clothes-02,bn-IN,burns,any,steps,কেরোসিনের ল্যাম্প থেকে আমার ছেলের শার্টে আগুন লেগে গেছে।,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. থামুন, মাটিতে শুয়ে পড়ুন এবং গড়িয়ে যান: ছেলেকে মাটিতে শুইয়ে দিন এবং আগুন না নিভা পর্যন্ত তাকে গড়িয়ে দিন।
-২. এরপর পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+২. এরপর পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ৩. পোড়া জায়গার কাছাকাছি থাকা জামাকাপড় ও গয়না খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছুই খুলবেন না।
-৪. ঢিলেঢালভাবে প্লাস্টিকের মোড়ক বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৪. ঢিলেঢালাভাবে প্লাস্টিকের মোড়ক বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 ৫. তাকে উষ্ণ রাখুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_fire_clothes-03,en,burns,any,steps,Son burned by fire at campsite clothes on fire what do i do right now??,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance.
 
@@ -5866,7 +5861,7 @@ burn_electric-01,bn-BD,burns,any,steps,তার বিদ্যুৎস্প�
 burn_electric-01,bn-IN,burns,any,steps,তার বিদ্যুৎস্পৃষ্ট হয়েছে এবং হাতে পুড়ে গেছে।,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. রোগীকে ছোঁয়ার আগে বিদ্যুতের সুইচ বা মেইন বন্ধ করে দিন।
-২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ৩. পোড়া জায়গাটি আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
 বৈদ্যুতিক পোড়া ত্বকের বাইরে যেমন দেখায়, শরীরের ভেতরে তার চেয়ে অনেক বেশি মারাত্মক হতে পারে। পোড়া ছোট মনে হলেও ব্যক্তির অ্যাম্বুলেন্সের প্রয়োজন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -5894,7 +5889,7 @@ burn_electric-02,bn-BD,burns,any,steps,আমার ভাই লাইভ ও�
 burn_electric-02,bn-IN,burns,any,steps,আমার ভাই বিদ্যুতের লাইভ তারে হাত দিয়েছে এবং পুড়ে গেছে।,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. রোগীকে ছোঁয়ার আগেই মেইন সুইচ অফ করে বিদ্যুৎ সংযোগ কেটে দিন।
-২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা পানির নিচে রাখুন।
+২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা জলের নিচে রাখুন।
 ৩. পোড়া জায়গাটি আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
 বৈদ্যুতিক পোড়া শরীরের ভেতর চামড়ার ওপর যা দেখা যায় তার চেয়ে অনেক বেশি মারাত্মক হতে পারে। পোড়াটি ছোট মনে হলেও রোগীর অ্যাম্বুলেন্স প্রয়োজন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -5922,7 +5917,7 @@ burn_electric-03,bn-BD,burns,any,steps,"সকেট থেকে হাতে �
 burn_electric-03,bn-IN,burns,any,steps,"সকেট থেকে হাতে বিদ্যুৎস্পৃষ্ট হয়ে পুড়ে গেছে, এখন কী করব?",Adaption Invent a Dataset,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. রোগীকে হাত দেওয়ার আগে মেন সুইচ বা সকেট থেকে বিদ্যুৎ সংযোগ কেটে দিন।
-২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা পানির নিচে রাখুন।
+২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা জলের নিচে রাখুন।
 ৩. পোড়া অংশটি আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
 বৈদ্যুতিক পোড়া চামড়ার ওপর যেমন দেখায়, শরীরের ভেতরে তার চেয়ে অনেক বেশি মারাত্মক হতে পারে। পোড়া ছোট মনে হলেও ব্যক্তির অ্যাম্বুলেন্স প্রয়োজন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
@@ -5950,7 +5945,7 @@ burn_electric-04,bn-BD,burns,any,steps,"হাতে বিদ্যুৎস্
 burn_electric-04,bn-IN,burns,any,steps,"হাতে বিদ্যুৎস্পৃষ্ট হয়ে পুড়ে গেছে, এখন কী করব?",Adaption Invent a Dataset,"এখনই ১১২ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. রোগীকে ছোঁয়ার আগে বিদ্যুতের সুইচ বা মেইন বন্ধ করে দিন।
-২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা পানির নিচে রাখুন।
+২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা জলের নিচে রাখুন।
 ৩. পোড়া জায়গাটি আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
 করবেন না: পোড়া জায়গায় বরফ, তুলা, মাখন বা কোনো প্রলেপ দেবেন না।
@@ -6002,7 +5997,7 @@ burn_electric-06,bn-BD,burns,any,steps,"হাতে বিদ্যুৎস্
 
 ১. রোগীকে ছোঁয়ার আগেই মেইন সুইচ বা বিদ্যুৎ সংযোগ বন্ধ করে দিন।
 ২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা পানির নিচে রাখুন।
-৩. পোড়া স্থানটি ঢিলেঢালভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+৩. পোড়া স্থানটি ঢিলেঢালাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
 বৈদ্যুতিক পোড়া ত্বকের ওপর যা দেখা যায় তার চেয়ে শরীরের ভেতরে অনেক বেশি মারাত্মক হতে পারে। পোড়া ছোট মনে হলেও রোগীর অ্যাম্বুলেন্স প্রয়োজন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_electric-06,bn-IN,burns,any,steps,হাতে বিদ্যুৎস্পৃষ্ট হয়ে পুড়ে গেলে কী করা উচিত,Adaption Invent a Dataset,"এখনি ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
@@ -6039,8 +6034,8 @@ burn_electric-07,bn-BD,burns,any,steps,"বৈদ্যুতিক তারে
 burn_electric-07,bn-IN,burns,any,steps,"বৈদ্যুতিক তারে হাত পুড়ে গেছে, আমি কী করব?",Adaption Invent a Dataset,"এখনি ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. রোগীকে হাত দেওয়ার আগে বিদ্যুতের সুইচ বা মেইন বন্ধ করে দিন।
-২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা পানির নিচে রাখুন।
-৩. পোড়া স্থানটি আলগা করে ক্লিং র্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে চলমান ঠান্ডা জলের নিচে রাখুন।
+৩. পোড়া স্থানটি আলগা করে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
 বৈদ্যুতিক পোড়া শরীরের ভেতরে ত্বকের চেয়ে অনেক বেশি মারাত্মক হতে পারে। পোড়াটি ছোট মনে হলেও রোগীর অ্যাম্বুলেন্স প্রয়োজন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_electric-08,en,burns,any,steps,burn from electrical wire help,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance.
@@ -6067,10 +6062,10 @@ burn_electric-08,bn-BD,burns,any,steps,"বৈদ্যুতিক তার �
 burn_electric-08,bn-IN,burns,any,steps,"বৈদ্যুতিক তার থেকে পুড়ে গেছে, সাহায্য করুন",Adaption Invent a Dataset,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. ব্যক্তিকে ছোঁয়ার আগে বিদ্যুৎ সংযোগ বন্ধ করে দিন।
-২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+২. নিরাপদ হওয়ার পর, পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ৩. পোড়া জায়গাটি আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
 
-বৈদ্যুতিক পোড়া ত্বকের বাইরে যেমন দেখায়, শরীরের ভেতরে তার চেয়ে অনেক বেশি মারাত্মক হতে পারে। পোড়া ছোট মনে হলেও ব্যক্তির অ্যাম্বুলেন্স প্রয়োজন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+বৈদ্যুতিক পোড়া ত্বকে যেমন দেখায়, শরীরের ভেতরে তার চেয়ে অনেক বেশি খারাপ হতে পারে। পোড়া ছোট মনে হলেও ব্যক্তির অ্যাম্বুলেন্স প্রয়োজন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_scald-01,en,burns,any,steps,Boiling water spilled on my leg,dataset team,"Call your local emergency number if the burn is large, on the face, or the person is a young child or elderly.
 
 1. Quickly take off wet clothes near the burn. Do not pull off anything stuck to the skin.
@@ -6092,9 +6087,9 @@ burn_scald-01,bn-BD,burns,any,steps,ফুটন্ত পানি আমার
 burn_scald-01,bn-IN,burns,any,steps,ফুটন্ত জল আমার পায়ে ছিটকে পড়েছে,dataset team,"আপনার স্থানীয় জরুরি নম্বরে (যেমন ১১২) কল করুন যদি পোড়া জায়গাটি বড় হয়, মুখে হয়, অথবা আক্রান্ত ব্যক্তি শিশু বা বয়স্ক হয়।
 
 ১. পোড়া ত্বকের কাছাকাছি থাকা ভেজা কাপড় দ্রুত খুলে ফেলুন। ত্বকের সাথে লেগে থাকা কোনো কিছু আদৌ খুলতে চেষ্টা করবেন না।
-২. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+২. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ৩. ফোলা শুরু হওয়ার আগেই পোড়া জায়গার কাছে থাকা আংটি, চুড়ি বা ঘড়ি খুলে ফেলুন।
-৪. ঢিলেঢালভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+৪. ঢিলেঢালাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_scald-02,en,burns,any,steps,My daughter was scalded by hot soup,dataset team,"Call your local emergency number right away since this is a young child.
 
 1. Quickly take off any wet clothes near the burn. Do not pull off anything stuck to the skin.
@@ -6120,7 +6115,7 @@ burn_scald-02,bn-BD,burns,any,steps,আমার মেয়ে গরম স�
 burn_scald-02,bn-IN,burns,any,steps,আমার মেয়ে গরম স্যাপ দিয়ে পুড়ে গেছে।,dataset team,"১১২ নম্বরে কল করুন।
 
 ১. পোড়া জায়গার কাছে থাকা ভেজা কাপড় তাড়াতাড়ি খুলে ফেলুন। চামড়ায় লেগে থাকা কিছু জোর করে ছাড়ানোর চেষ্টা করবেন না।
-২. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
+২. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
 ৩. ফোলা শুরু হওয়ার আগেই পোড়া জায়গার কাছে থাকা আংটি, চুড়ি বা ঘড়ি খুলে ফেলুন।
 ৪. আলগাভাবে ক্লিং ফিল্ম বা পরিষ্কার অ-আঠালো ড্রেসিং দিয়ে ঢেকে দিন।
 
@@ -6143,6 +6138,15 @@ burn_scald-03,bn-BD,burns,any,steps,"বুক পুড়ে গেছে গ�
 ২. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
 ৩. ফোলা শুরু হওয়ার আগেই পোড়া জায়গার কাছে থাকা আংটি, বালা বা ঘড়ি খুলে ফেলুন।
 ৪. আলগাভাবে ক্লিং র‍্যাপ অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+burn_scald-03,bn-IN,burns,any,steps,"বুকে গরম জলের পুড়লে কী করব, সাহায্য করুন",Adaption Invent a Dataset,"জরুরি সাহায্যের জন্য এখনই ১১২ নম্বরে কল করুন।
+
+১. পোড়া জায়গার কাছে থাকা ভেজা কাপড় তাড়াতাড়ি খুলে ফেলুন।
+২. ত্বকের সাথে লেগে থাকা কোনো কিছু জোর করে টেনে খুলবেন না।
+৩. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান জলের নিচে রাখুন।
+৪. ফোলা শুরু হওয়ার আগেই পোড়া জায়গার কাছে থাকা আংটি, চুড়ি বা ঘড়ি খুলে ফেলুন।
+৫. ঢিলেঢালোভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
+
+যদি পোড়া বড় হয়, মুখে হয়, অথবা আক্রান্ত ব্যক্তি ছোট শিশু বা বয়স্ক হয়, তবে দ্রুত ১১২ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_scald-04,en,burns,any,steps,Old woman burned by steam in kitchen blisters everywhere pain severe help!!,Adaption Invent a Dataset,"Call your local emergency number right now, as she is elderly and has severe burns with blisters everywhere.
 
 1. Quickly take off any wet clothes near the burned skin. Do not pull off anything that is stuck to the skin.
@@ -6185,12 +6189,6 @@ burn_scald-05,bn-BD,burns,any,steps,"গরম পানিতে পায়�
 ২. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
 ৩. ফোলা শুরু হওয়ার আগেই পোড়া জায়গার কাছে থাকা আংটি, চুড়ি বা ঘড়ি খুলে ফেলুন।
 ৪. আলগাভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_scald-05,bn-IN,burns,any,steps,"গরম জলের বাথটাবে পা পুড়ে গেছে, বয়স্ক ব্যক্তির চামড়া উঠে আসছে, আমি কী করব??",Adaption Invent a Dataset,"১. ভেজা কাপড় যদি পোড়া জায়গার কাছে থাকে তবে দ্রুত খুলে ফেলুন, কিন্তু ত্বকের সাথে লেগে থাকা কিছুই জোর করে ছাড়ানোর চেষ্টা করবেন না।
-২. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান পানির নিচে রাখুন।
-৩. ফোলা শুরু হওয়ার আগেই পোড়া জায়গার কাছে থাকা আংটি, চুড়ি বা ঘড়ি খুলে ফেলুন।
-৪. ঢিলেঢালিভাবে ক্লিং র‍্যাপ বা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন।
-
-যেহেতু বয়স্ক ব্যক্তির চামড়া উঠে আসছে এবং পোড়া জায়গাটি বড় হতে পারে, তাই দ্রুত ১১২ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_chemical-01,en,burns,any,steps,Acid splashed on my arm,dataset team,"Call your local emergency number right away, especially if the burn is large, on your face or eyes, or if you feel unwell.
 
 1. Take off anything that has the acid on it, like clothes or jewelry, from your arm.
@@ -6334,7 +6332,7 @@ burn_chemical-05,bn-BD,burns,any,steps,"ওয়ার্কশপে ব্য
 **সতর্কতা:**
 - সোডিয়াম, পটাসিয়াম, লিথিয়াম বা ম্যাগনেসিয়ামের মতো ধাতুর কারণে সৃষ্ট পোড়ার ক্ষেত্রে পানি ব্যবহার করবেন না। এতে পোড়া আরও খারাপ হবে।
 - যদি পোড়া বড় হয়, মুখ বা চোখে লাগে, কিংবা আপনি অসুস্থ বোধ করেন, তবে দ্রুত ৯৯৯ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Causes of burns and what to do first,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-burn_chemical-05,bn-IN,burns,any,steps,"ওয়ার্কশপে ব্যাটারির অ্যাসিড আমার হাতে ছিটকে পড়েছে, প্রচণ্ড জ্বালাপোড়া করছে!! আমি কি পানি দিয়ে ধুয়ে ফেলব নাকি নিরপেক্ষ করব?? চামড়াটা কেমন যেন অস্বাভাবিক দেখাচ্ছে!!",Adaption Invent a Dataset,"১১২ নম্বরে কল করুন।
+burn_chemical-05,bn-IN,burns,any,steps,"ওয়ার্কশপে ব্যাটারির অ্যাসিড আমার হাতে ছিটকে পড়েছে, প্রচণ্ড জ্বালাপোড়া করছে!! আমি কি জল দিয়ে ধুয়ে ফেলব নাকি নিরপেক্ষ করব?? চামড়াটা কেমন যেন অস্বাভাবিক দেখাচ্ছে!!",Adaption Invent a Dataset,"১১২ নম্বরে কল করুন।
 
 ১. হাত থেকে অ্যাসিড বা বস্তুটি সরিয়ে ফেলুন।
 ২. পোড়া জায়গায় অবিলম্বে জল ঢালুন এবং স্বাস্থ্যকর্মী আপনাকে থামতে না বলা পর্যন্ত জল ঢালতে থাকুন।
@@ -6813,9 +6811,9 @@ drown_rescue-05,bn-BD,drowning,any,steps,"আমার বন্ধু পান
 - যদি তিনি শ্বাস নেন: তাঁকে উষ্ণ ও শান্ত রাখুন, পাশ ফিরিয়ে শুইয়ে দিন এবং তাঁর পাশেই থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_rescue-05,bn-IN,drowning,any,steps,আমার বন্ধু জলে ডুবছে এবং আমি সাঁতার কাটতে জানি না।,dataset team,"এখনই ১১২ নম্বরে কল করুন।
 
-১. পানিতে নামবেন শুধুমাত্র যদি তা আপনার জন্য নিরাপদ হয়। যদি নিরাপদ না হয়, তবে একটি দড়ি ছুঁড়ে দিন, একটি লম্বা বাঁশ বা লাঠি বাড়িয়ে দিন, অথবা এমন কিছু ছুঁড়ে দিন যা পানিতে ভাসে।
+১. জলে নামবেন শুধুমাত্র যদি তা আপনার জন্য নিরাপদ হয়। যদি নিরাপদ না হয়, তবে একটি দড়ি ছুঁড়ে দিন, একটি লম্বা বাঁশ বা লাঠি বাড়িয়ে দিন, অথবা এমন কিছু ছুঁড়ে দিন যা জলে ভাসে।
 ২. সাহায্যের জন্য চিৎকার করুন এবং স্থানীয় জরুরি নম্বরে (১১২) কল করুন। অ্যাম্বুলেন্সের জন্য বলুন।
-৩. ব্যক্তিকে পানি থেকে তোলার পর দেখুন তিনি শ্বাস নিচ্ছেন কি না।
+৩. ব্যক্তিকে জল থেকে তোলার পর দেখুন তিনি শ্বাস নিচ্ছেন কি না।
 - যদি তিনি শ্বাস না নেন বা শুধু হাঁপাতে থাকেন: এখনই সিপিআর (CPR) শুরু করুন।
 - যদি তিনি শ্বাস নেন: তাঁকে উষ্ণ রাখুন, শান্ত করুন, পাশ ফিরিয়ে শুইয়ে দিন এবং তাঁর পাশেই থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_rescue-06,en,drowning,any,steps,What do I do if I see someone drowning?,dataset team,"Call your local emergency number now and ask for an ambulance.
@@ -6841,9 +6839,9 @@ drown_rescue-06,bn-BD,drowning,any,steps,আমি যদি কাউকে ড
 ৫. যদি তিনি শ্বাস নেন: তাঁকে উষ্ণ ও শান্ত রাখুন, পাশ ফিরিয়ে শুইয়ে দিন এবং তাঁর পাশেই থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_rescue-06,bn-IN,drowning,any,steps,যদি কেউ ডুবতে থাকে তাহলে আমার কী করা উচিত?,dataset team,"জরুরি ভিত্তিতে ১১২ নম্বরে ফোন করুন।
 
-১. পানিতে নামবেন শুধুমাত্র যদি এটি আপনার জন্য নিরাপদ হয়। যদি না হয়, তবে একটি দড়ি ছুড়ে দিন, একটি লম্বা বাঁশ বা লাঠি বাড়িয়ে ধরুন, অথবা এমন কিছু ছুড়ে দিন যা ভাসে।
+১. জলে নামবেন শুধুমাত্র যদি এটি আপনার জন্য নিরাপদ হয়। যদি না হয়, তবে একটি দড়ি ছুড়ে দিন, একটি লম্বা বাঁশ বা লাঠি বাড়িয়ে ধরুন, অথবা এমন কিছু ছুড়ে দিন যা ভাসে।
 ২. সাহায্যের জন্য চিৎকার করুন এবং স্থানীয় জরুরি নম্বর ১১২-এ ফোন করে অ্যাম্বুলেন্স ডাকুন।
-৩. ব্যক্তিকে পানি থেকে তোলার পরপরই দেখুন তিনি শ্বাস নিচ্ছেন কিনা।
+৩. ব্যক্তিকে জল থেকে তোলার পরপরই দেখুন তিনি শ্বাস নিচ্ছেন কিনা।
 ৪. যদি তিনি শ্বাস না নেন বা শুধুমাত্র হাঁপাতে থাকেন: অবিলম্বে সিপিআর (CPR) শুরু করুন।
 ৫. যদি তিনি শ্বাস নেন: তাঁকে উষ্ণ ও শান্ত রাখুন, পাশ ফিরিয়ে শুইয়ে দিন এবং তাঁর পাশেই থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_rescue-07,en,drowning,any,steps,A boy is drowning in the canal,dataset team,"Call your local emergency number now.
@@ -6869,9 +6867,9 @@ drown_rescue-07,bn-BD,drowning,any,steps,খালে একটা ছেলে 
 ৫. যদি তিনি শ্বাস নেন: তাঁকে উষ্ণ ও স্থির রাখুন, পাশ ফিরিয়ে শুইয়ে দিন এবং তাঁর পাশেই থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_rescue-07,bn-IN,drowning,any,steps,একটি ছেলে খালে ডুবে যাচ্ছে,dataset team,"জরুরিভাবে ১১২ নম্বরে কল করুন।
 
-১. পানিতে নামুন শুধুমাত্র যদি তা আপনার জন্য নিরাপদ হয়। যদি নিরাপদ না হয়, তবে একটি দড়ি ছুড়ে দিন, একটি লম্বা লাঠি বাড়িয়ে দিন অথবা এমন কিছু ছুড়ে দিন যা ভাসে।
-২. সাহায্যের জন্য চিৎকার করুন এবং আপনার স্থানীয় জরুরি নম্বরে কল করুন। একটি অ্যাম্বুলেন্স চেয়ে নিন।
-৩. ব্যক্তিকে পানি থেকে তোলার পর, দেখুন তিনি শ্বাস নিচ্ছেন কিনা।
+১. জলে নামুন শুধুমাত্র যদি তা আপনার জন্য নিরাপদ হয়। যদি নিরাপদ না হয়, তবে একটি দড়ি ছুড়ে দিন, একটি লম্বা লাঠি বাড়িয়ে দিন অথবা এমন কিছু ছুড়ে দিন যা ভাসে।
+২. সাহায্যের জন্য চিৎকার করুন এবং স্থানীয় জরুরি নম্বরে কল করুন। অ্যাম্বুলেন্সের জন্য অনুরোধ করুন।
+৩. ব্যক্তিকে জল থেকে তোলার পর, দেখুন তিনি শ্বাস নিচ্ছেন কিনা।
 - যদি তিনি শ্বাস না নেন অথবা শুধুমাত্র হাঁপাতে থাকেন: অবিলম্বে সিপিআর (CPR) শুরু করুন।
 - যদি তিনি শ্বাস নেন: তাঁকে উষ্ণ ও শান্ত রাখুন, পাশ ফিরিয়ে শুইয়ে দিন এবং তাঁর পাশেই থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_not_breathing-01,en,drowning,adult_or_child,steps,We pulled him out of the water and he's not breathing,dataset team,"Call your local emergency number now and ask for an ambulance.
@@ -7860,7 +7858,7 @@ drown_baby-03,bn-BD,drowning,baby_under_1,steps,আমার ৯ মাসের
 ১. শিশুটি শ্বাস নিচ্ছে কিনা দেখুন: ওর বুকের ওঠানামা দেখুন, শ্বাসের শব্দ শুনুন এবং মুখের কাছে শ্বাসের বাতাস আছে কিনা টের পাওয়ার চেষ্টা করুন।
 ২. যদি শিশুটি শ্বাস না নেয়, তবে সাথে সাথে শিশুর সিপিআর (CPR) শুরু করুন। ফোনে কথা বলতে থাকুন: জরুরি সেবার লোকজন আপনাকে কী করতে হবে তা বলে দেবেন।
 ৩. যদি শিশুটি শ্বাস নেয়, তবে ওর মাথাটা নিচের দিকে এবং একপাশে হেলানো অবস্থায় কোলে নিয়ে আদর করে ধরে রাখুন। শরীরটা গরম রাখুন এবং সাহায্য না আসা পর্যন্ত ওর পাশেই থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Helping someone who is unconscious and not breathing,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-drown_baby-03,bn-IN,drowning,baby_under_1,steps,আমার ৯ মাসের বাচ্চাটা গোসলের সময় পানির তলায় চলে গিয়েছে।,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন। তাদের জানান যে এটি একটি শিশু।
+drown_baby-03,bn-IN,drowning,baby_under_1,steps,আমার ৯ মাসের বাচ্চাটা গোসলের সময় জলের তলায় চলে গিয়েছে।,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন। তাদের জানান যে এটি একটি শিশু।
 
 ১. শিশুটি শ্বাস নিচ্ছে কিনা তা পরীক্ষা করুন: বুক ওঠানামা করছে কিনা দেখুন, শ্বাসের শব্দ শুনুন এবং মুখের কাছে শ্বাস অনুভব করার চেষ্টা করুন।
 ২. যদি শিশুটি শ্বাস না নেয়, তবে অবিলম্বে শিশুর জন্য সিপিআর (CPR) শুরু করুন। ফোনেই থাকুন: জরুরি পরিষেবার অপারেটর আপনাকে এর মাধ্যমে নির্দেশনা দেবেন।
@@ -7918,7 +7916,7 @@ drown_baby-06,en,drowning,baby_under_1,steps,oh god my baby isnt breathing!! pul
 drown_baby-06,ha-NG,drowning,baby_under_1,steps,"Ya Allah, jaririna bai numfashi ba!! Na cire shi daga kwamin ruwa a gida, ya shuɗe!! Me zan yi a yanzu???",Adaption Invent a Dataset,"Ka kira 112 yanzu! Faɗa musu cewa jariri ne kuma bai numfashi ba bayan ya shuɗe a cikin ruwa.
 
 1. Duba ko jaririn yana numfashi: ka duba ƙirjinsa, ka saurara kuma ka ji ko akwai numfashi.
-2. Idan jaririn baya numfashi, fara aikin ceton rayuka na jarirai (baby CPR) nan take. Kasance a wayar: ma'aikacin gaggawa zai iya jagorantarka ta yadda za ka yi hakan.
+2. Idan jaririn baya numfashi, fara aikin ceton rayuka na jarirai nan take. Kasance a wayar: ma'aikacin gaggawa zai iya jagorantarka ta yadda za ka yi hakan.
 3. Idan jaririn yana numfashi, riƙe shi a hannayenka da kai ya karkata ƙasa kaɗan kuma zuwa gefe, ka kiyaye shi daga sanyi ka kuma kasance tare da shi har sai taimakon ya iso.
 
 **Kada ka:**
@@ -8088,13 +8086,13 @@ drown_awake-01,bn-BD,drowning,any,followup,"আমার ছেলে প্র�
 ৩. আগামী ২৪ ঘণ্টা তাকে ভালো করে পর্যবেক্ষণ করুন।
 
 যদি তার ধারাবাহিক কাশি, শ্বাসকষ্ট, বুকে ব্যথা, অস্বাভাবিক ক্লান্তি, বমি, জ্বর, বিভ্রান্তি, কথা বলতে কষ্ট হওয়া বা মেজাজের পরিবর্তন দেখা দেয়, তবে অবিলম্বে ৯৯৯ নম্বরে কল করুন। পানি শ্বাসনালীতে প্রবেশ করলে ২৪ ঘণ্টা পর্যন্ত বিলম্বিত সমস্যা দেখা দিতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,When the person is out of the water,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-drown_awake-01,bn-IN,drowning,any,followup,"আমার ছেলে প্রায় ডুবে গিয়েছিল, কিন্তু এখন সে জেগে আছে এবং কাশছে।",dataset team,"আপনার ছেলের লক্ষণ দেখা দিলে দয়া করে ১১২ নম্বরে কল করুন অবিলম্বে।
+drown_awake-01,bn-IN,drowning,any,followup,"আমার ছেলে প্রায় ডুবে গিয়েছিল, কিন্তু এখন সে জেগে আছে এবং কাশছে।",dataset team,"আপনার ছেলের অবস্থার জন্য দয়া করে ১১২ নম্বরে কল করুন অথবা দ্রুত ডাক্তারের পরামর্শ নিন।
 
 ১. তাকে আশ্বস্ত করুন এবং শান্ত রাখুন।
 ২. তাকে উষ্ণ রাখুন।
 ৩. আগামী ২৪ ঘণ্টা তাকে ভালোভাবে পর্যবেক্ষণ করুন।
 
-**সতর্কতা:** যদি তার ক্রমাগত কাশি, শ্বাসকষ্ট, বুকে ব্যথা, অস্বাভাবিক ক্লান্তি, বমি, জ্বর, বিভ্রান্তি, কথা বলতে সমস্যা বা মেজাজের পরিবর্তন দেখা দেয়, তবে অবিলম্বে ১১২ নম্বরে কল করুন। পানি শ্বাসনালীতে প্রবেশ করলে ২৪ ঘণ্টা পর পর্যন্ত সমস্যা দেখা দিতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,When the person is out of the water,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+**সতর্কতা:** যদি তার ক্রমাগত কাশি, শ্বাসকষ্ট, বুকে ব্যথা, অস্বাভাবিক ক্লান্তি, বমি, জ্বর, বিভ্রান্তি, কথা বলতে সমস্যা বা মেজাজের পরিবর্তন দেখা দেয়, তবে অবিলম্বে ১১২ নম্বরে কল করুন। জল শ্বাসনালীতে প্রবেশ করলে ২৪ ঘণ্টা পর পর্যন্ত সমস্যা দেখা দিতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,When the person is out of the water,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_awake-02,en,drowning,any,followup,My daughter swallowed a lot of water in the pool but seems fine now,dataset team,"Call your local emergency number straight away if they develop: constant coughing, shortness of breath, chest pain, unusual tiredness, vomiting, fever, confusion, trouble talking, or mood changes.
 
 1. Comfort her and help her stay calm.
@@ -8136,13 +8134,13 @@ drown_awake-03,bn-BD,drowning,any,followup,ডুবে যাওয়ার �
 ৩. পরবর্তী ২৪ ঘণ্টা শিশুটিকে ভালোভাবে পর্যবেক্ষণে রাখুন।
 
 যদি শিশুটির মধ্যে নিচের লক্ষণগুলো দেখা যায়, তবে অবিলম্বে স্থানীয় জরুরি নম্বরে (৯৯৯) ফোন করুন: টানা কাশি, শ্বাসকষ্ট, বুকে ব্যথা, অস্বাভাবিক ক্লান্তি, বমি, জ্বর, বিভ্রান্তি, কথা বলতে কষ্ট হওয়া, বা মেজাজের পরিবর্তন। মনে রাখবেন, পানি শ্বাসনালীতে প্রবেশ করলে ২৪ ঘণ্টা পরেও সমস্যা দেখা দিতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,When the person is out of the water,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-drown_awake-03,bn-IN,drowning,any,followup,প্রায় ডুবে যাওয়ার পর কি আমাকে শিশুটির দিকে নজর রাখতে হবে?,dataset team,"একবার শিশুটি বাইরে এলে, যদি সে কাশতে পারে এবং স্বাভাবিকভাবে শ্বাস নিতে শুরু করে, তবে এই ধাপগুলো অনুসরণ করুন:
+drown_awake-03,bn-IN,drowning,any,followup,প্রায় ডুবে যাওয়ার পর কি আমাকে শিশুটির দিকে নজর রাখতে হবে?,dataset team,"একবার ব্যক্তিটি বেরিয়ে এলে, সে কাশতে পারে এবং স্বাভাবিকভাবে শ্বাস নিতে শুরু করতে পারে।
 
-১. শিশুটিকে আশ্বস্ত করুন এবং শান্ত রাখুন।
-২. শিশুটিকে উষ্ণ রাখুন।
-৩. পরবর্তী ২৪ ঘণ্টা শিশুটিকে পর্যবেক্ষণ করুন।
+১. তাকে আশ্বস্ত করুন এবং শান্ত রাখুন।
+২. তাকে উষ্ণ রাখুন।
+৩. পরবর্তী ২৪ ঘণ্টা তাকে পর্যবেক্ষণ করুন।
 
-যদি শিশুটির নিম্নলিখিত লক্ষণগুলো দেখা দেয়, তবে অবিলম্বে ১১২ নম্বরে কল করুন: ক্রমাগত কাশি, শ্বাসকষ্ট, বুকে ব্যথা, অস্বাভাবিক ক্লান্তি, বমি, জ্বর, বিভ্রান্তি, কথা বলতে কষ্ট হওয়া, বা মেজাজের পরিবর্তন। পানি শ্বাসনালীতে প্রবেশ করলে ২৪ ঘণ্টা পর পর্যন্ত বিলম্বিত সমস্যা দেখা দিতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,When the person is out of the water,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি তার নিম্নলিখিত লক্ষণগুলো দেখা দেয়, তবে অবিলম্বে ১১২ নম্বরে কল করুন: ক্রমাগত কাশি, শ্বাসকষ্ট, বুকে ব্যথা, অস্বাভাবিক ক্লান্তি, বমি, জ্বর, বিভ্রান্তি, কথা বলতে কষ্ট হওয়া, বা মেজাজের পরিবর্তন। জল শ্বাস নেওয়ার কারণে ২৪ ঘণ্টা পর পর্যন্ত বিলম্বিত সমস্যা দেখা দিতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,When the person is out of the water,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_myth_jump-01,en,drowning,any,myth,Should I jump in to save someone who is drowning?,dataset team,"Call your local emergency number.
 
 Only jump in if it is safe for you.
@@ -8204,10 +8202,10 @@ drown_myth_jump-02,bn-BD,drowning,any,myth,"আমি ভালো সাঁত�
 - নিজের জীবন বিপন্ন করে পানিতে ঝাঁপ দেবেন না যদি এটি নিরাপদ না হয়।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 drown_myth_jump-02,bn-IN,drowning,any,myth,"আমি ভালো সাঁতার কাটতে পারি না, তাহলে কি তার পিছনে লাফ দেওয়া উচিত?",dataset team,"জরুরি সাহায্যের জন্য এখনই ১১২ নম্বরে ফোন করুন।
 
-১. শুধুমাত্র তখনই পানিতে ঝাঁপ দিন যদি এটি আপনার জন্য সম্পূর্ণ নিরাপদ হয়।
-২. যদি পানিতে নামা নিরাপদ না হয়, তবে তীর থেকে একটা দড়ি ছুঁড়ে দিন।
+১. শুধুমাত্র তখনই জলে ঝাঁপ দিন যদি এটি আপনার জন্য সম্পূর্ণ নিরাপদ হয়।
+২. যদি জলে নামা নিরাপদ না হয়, তবে তীর থেকে একটা দড়ি ছুঁড়ে দিন।
 ৩. অথবা একটা লম্বা বাঁশ বা লাঠি বাড়িয়ে ধরুন।
-৪. অথবা এমন কোনো জিনিস ছুঁড়ে দিন যা পানিতে ভাসে, যাতে তারা ধরে থাকতে পারে।
+৪. অথবা এমন কোনো জিনিস ছুঁড়ে দিন যা জলে ভাসে, যাতে তারা ধরে থাকতে পারে।
 ৫. এরপর তাদের টেনে তীরে নিয়ে আসুন।
 ৬. সাহায্যের জন্য জোরে চিৎকার করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/drowning,Get immediate help if someone is drowning,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 cpr_alone-01,en,drowning,adult_or_child,followup,"I'm alone and he isn't breathing, should I call first or start CPR?",dataset team,"Call your local emergency number only after you start help.
@@ -8416,8 +8414,8 @@ heat_stroke-01,bn-IN,heat,any,steps,"আমার কাকা সারাদ�
 ১. তাঁকে একটু ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. তাঁর বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলার ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
-৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
+৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাঁকে পাশ ফিরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তাঁর শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-02,en,heat,any,steps,"Rickshaw puller in Dhaka fell down in the heat, his skin is hot and dry",dataset team,"Call your local emergency number now.
@@ -8453,11 +8451,11 @@ heat_stroke-02,bn-BD,heat,any,steps,"ঢাকায় একজন রিক�
 heat_stroke-02,bn-IN,heat,any,steps,"ঢাকায় একজন রিকশাচালক গরমে পড়ে গেছেন, তার শরীর গরম এবং শুকনো হয়ে আছে।",dataset team,"জরুরি সেবায় ১১২ নম্বরে কল করুন। এগুলো হিট স্ট্রোকের লক্ষণ হতে পারে, যা অত্যন্ত বিপজ্জনক।
 
 আপনি অপেক্ষা করার সময়:
-১. রিকশাচালককে দ্রুত কোনো ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
+১. তাকে দ্রুত কোনো ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার পরনে থাকা অতিরিক্ত বা বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
-৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে যান, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-03,en,heat,any,steps,During the heatwave my neighbour stopped sweating and is very confused,dataset team,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8490,15 +8488,18 @@ heat_stroke-03,bn-BD,heat,any,steps,তাপপ্রবাহের সময�
 ৫. তারা যদি সম্পূর্ণ জেগে থাকে, তবেই কেবল পানি পান করান।
 
 যদি তারা অচেতন হয়ে যায়, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_stroke-03,bn-IN,heat,any,steps,গরমের তীব্র দাবদাহের সময় আমার প্রতিবেশীর ঘাম বন্ধ হয়ে গেছে এবং তিনি খুব বিভ্রান্ত বোধ করছেন।,dataset team,"১১২ নম্বরে কল করুন।
+heat_stroke-03,bn-IN,heat,any,steps,তাপপ্রবাহের সময় আমার প্রতিবেশী ঘামা বন্ধ করে দিয়েছেন এবং খুব বিভ্রান্ত বোধ করছেন।,dataset team,"এখনি ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন। এগুলো হিট স্ট্রোকের লক্ষণ, যা খুব বিপজ্জনক।
 
-১. রোগীকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
-২. রোগীর বাইরের পোশাক খুলে ফেলুন।
-৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
-৪. রোগীকে ঠান্ডা পানি দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর ঢেকে দিন।
-৫. রোগী সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+অ্যাম্বুলেন্স আসার আগে যা করবেন:
+১. তাদের দ্রুত ছায়ায় বা ঠান্ডা জায়গায় নিয়ে যান।
+২. তাদের বাইরের জামাকাপড় খুলে ফেলুন।
+৩. বাতাসের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালান।
+৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর মুছে ঠান্ডা করুন।
+৫. তারা সম্পূর্ণ জেগে থাকলে তবেই জল খাওয়ান।
 
-যদি রোগী অচেতন হয়ে যায়, তবে তাঁকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাঁর শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+**সতর্কতা:**
+- যদি তারা অচেতন হয়ে পড়ে বা বমি করে, তবে তাদের কাত করে শুইয়ে দিন (পাশ ফিরিয়ে দিন) এবং শ্বাস নেওয়া দেখুন।
+- যারা জেগে নেই বা বিভ্রান্ত, তাদের কিছুতেই জল খাওয়াবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-04,en,heat,any,steps,A pilgrim collapsed in the sun and is hard to wake up,dataset team,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
 
 While you wait:
@@ -8535,8 +8536,8 @@ heat_stroke-04,bn-IN,heat,any,steps,একজন তীর্থযাত্র�
 ১. তাদের একটি ঠান্ডা, ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
-৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে পড়ে, তবে তাদের এক পাশে ঘুরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-05,en,heat,any,steps,My father was working in the field and now he's confused and his skin is hot and dry,dataset team,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8575,8 +8576,8 @@ heat_stroke-05,bn-IN,heat,any,steps,"আমার বাবা মাঠে ক�
 ১. তাঁকে দ্রুত একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাঁর বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা পানির শাওয়ার দিন অথবা ঠান্ডা ও ভেজা তোয়ালে বা চাদর দিয়ে তাঁকে ঢেকে দিন।
-৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জলের শাওয়ার দিন অথবা ঠান্ডা ও ভেজা তোয়ালে বা চাদর দিয়ে তাঁকে ঢেকে দিন।
+৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাঁকে কাত করে শুইয়ে দিন এবং তাঁর শ্বাসপরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-06,en,heat,any,steps,A man collapsed in the heat and is very hot to touch,dataset team,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8615,8 +8616,8 @@ heat_stroke-06,bn-IN,heat,any,steps,একজন লোক গরমে অজ�
 ১. তাঁকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাঁর বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা পানি দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
-৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
+৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে যান, তবে তাঁকে একপাশে ঘুরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তাঁর শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-07,en,heat,any,steps,"My grandmother is very hot, confused and not making sense during this heatwave",dataset team,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8656,11 +8657,11 @@ heat_stroke-07,bn-BD,heat,any,steps,"এই তাপদাহের মধ্�
 heat_stroke-07,bn-IN,heat,any,steps,"এই তাপপ্রবাহের মধ্যে আমার দাদি খুব গরম অনুভব করছেন, বিভ্রান্ত হয়ে পড়েছেন এবং কথাবার্তা গোছাচ্ছেন না।",dataset team,"এখনি ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন। এগুলো হিট স্ট্রোকের লক্ষণ, যা খুব বিপজ্জনক।
 
 অ্যাম্বুলেন্স আসার আগ পর্যন্ত এই কাজগুলো করুন:
-১. তাঁকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
+১. দাদিকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার গায়ের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা পানি দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
-৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাসপ্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-08,en,heat,any,steps,Labourer fainted in the sun and his skin is red and dry,dataset team,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8699,8 +8700,8 @@ heat_stroke-08,bn-IN,heat,any,steps,রোদে কাজ করা একজ�
 ১. তাঁকে একটা ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. তাঁর বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা পানির শাওয়ার দিন অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
-৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জলের শাওয়ার দিন অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
+৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাঁকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাঁর শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-09,en,heat,any,steps,its so hot here at the construction site worker passed out skin is hot and dry no sweat is this heat stroke?? what now,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8739,8 +8740,8 @@ heat_stroke-09,bn-IN,heat,any,steps,"এখানে নির্মাণস্
 ১. তাকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর ঠান্ডা করুন।
-৫. সে যদি সম্পূর্ণ জেগে থাকে, তবেই পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর ঠান্ডা করুন।
+৫. সে যদি সম্পূর্ণ জেগে থাকে, তবেই জল পান করান।
 
 যদি সে অচেতন হয়ে যায়, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-10,en,heat,any,steps,grandpa heat stroke at market confused and hot what now,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8785,8 +8786,8 @@ heat_stroke-10,bn-IN,heat,any,steps,"দাদা বাজারে তাপ�
 ১. তাদের একটি ঠান্ডা, ছায়ার জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানির শাওয়ার দিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
-৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জলের শাওয়ার দিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে যায়, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-11,en,heat,any,steps,Man collapsed in field heat exhaustion or stroke? dizzy and vomiting!!,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8825,8 +8826,8 @@ heat_stroke-11,bn-IN,heat,any,steps,"লোকটা মাঠে অজ্ঞ�
 ১. তাদের একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
-৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে যায়, তবে তাদের পাশ ফিরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাসপ্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-12,en,heat,any,steps,heat stroke adult on road not waking up help,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance.
@@ -8865,8 +8866,8 @@ heat_stroke-12,bn-IN,heat,any,steps,"রাস্তায় একজন প�
 ১. ব্যক্তিকে দ্রুত একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার শরীরের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন বা পাখা চালু করুন।
-৪. তাকে ঠান্ডা পানির শাওয়ার দিন, অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঢেকে দিন (শরীর মুছবেন না, শুধু ঢেকে রাখুন)।
-৫. যদি সে সম্পূর্ণ জেগে থাকে, তবেই কেবল তাকে পানি পান করান।
+৪. তাকে ঠান্ডা জলের শাওয়ার দিন, অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঢেকে দিন (শরীর মুছবেন না, শুধু ঢেকে রাখুন)।
+৫. যদি সে সম্পূর্ণ জেগে থাকে এবং কথা বলতে পারে, তবেই কেবল তাকে জল পান করান।
 
 যেহেতু তিনি অজ্ঞান হয়ে আছেন:
 - তাকে কাত করে শুইয়ে দিন (পাশ ফিরিয়ে শুইয়ে দিন)।
@@ -8909,8 +8910,8 @@ heat_stroke-13,bn-IN,heat,any,steps,"গরমে একজন লোক অজ�
 ১. তাদের একটি ঠান্ডা, ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা ব্যবহার করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
-৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে যায়, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-14,en,heat,any,steps,Teen passed out at concert hot crowd skin burning up heat stroke??,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8949,8 +8950,8 @@ heat_stroke-14,bn-IN,heat,any,steps,"কনসার্টে একজন ক�
 ১. তাদের একটি ঠান্ডা, ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা পানির শাওয়ার দিয়ে তাদের ত্বক ঠান্ডা করুন, অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের ঢেকে দিন।
-৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জলের শাওয়ার দিয়ে তাদের ত্বক ঠান্ডা করুন, অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের ঢেকে দিন।
+৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে পড়ে, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-15,en,heat,any,steps,help my son he collapsed in the field wont sweat confused hot skin summer work pls what do i do now??,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -8989,8 +8990,8 @@ heat_stroke-15,bn-IN,heat,any,steps,"দয়া করে আমার ছে�
 ১. তাকে দ্রুত একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা পানি দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
-৫. সে সম্পূর্ণ জেগে থাকলে তবেই তাকে পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৫. সে সম্পূর্ণ জেগে থাকলে তবেই তাকে জল পান করান।
 ৬. সে যদি অচেতন হয়ে পড়ে, তবে তাকে একপাশে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-16,en,heat,any,steps,heat stroke at the marathon runner collapsed hot skin confused what to do immediately??,Adaption Invent a Dataset,"Call your local emergency number now.
 
@@ -9029,13 +9030,13 @@ heat_stroke-16,bn-IN,heat,any,steps,"ম্যারাথন দৌড়বি
 ১. রোগীকে দ্রুত ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. রোগীর বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে রোগীর শরীর ঠান্ডা করুন।
-৫. রোগী সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে রোগীর শরীর ঠান্ডা করুন।
+৫. রোগী সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি রোগী অচেতন হয়ে পড়ে, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।
 
 কিছুই করবেন না:
-- যদি রোগী অচেতন থাকে বা ঝিমিয়ে পড়ে, তবে তাকে জোর করে পানি খাওয়াবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+- যদি রোগী অচেতন থাকে বা ঝিমিয়ে পড়ে, তবে তাকে জোর করে জল খাওয়াবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-17,en,heat,any,steps,man passed out in hot car windows up is it heat stroke?? how to cool him down fast??,Adaption Invent a Dataset,"Call your local emergency number now.
 
 While you wait:
@@ -9070,11 +9071,11 @@ heat_stroke-17,bn-BD,heat,any,steps,"একজন লোক গরম গাড�
 heat_stroke-17,bn-IN,heat,any,steps,"একজন লোক গরম গাড়ির মধ্যে অজ্ঞান হয়ে পড়েছে, জানলাগুলো বন্ধ, এ কি হিট স্ট্রোক?? তাকে দ্রুত কীভাবে ঠান্ডা করা যায়??",Adaption Invent a Dataset,"এখনই ১১২ নম্বরে ফোন করুন অ্যাম্বুলেন্স ডাকার জন্য। এটি হিট স্ট্রোক হতে পারে, যা খুব বিপজ্জনক।
 
 অ্যাম্বুলেন্স আসার আগে যা করবেন:
-১. ব্যক্তিকে দ্রুত সরিয়ে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
+১. ব্যক্তিকে দ্রুত গাড়ি থেকে নামিয়ে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
-৫. সে সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৫. সে সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি সে অচেতন হয়ে যায়, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-18,en,heat,any,steps,"Teen collapsed running in heat, seizing, hot to touch!! Heat stroke?? Cool down how??",Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -9113,8 +9114,8 @@ heat_stroke-18,bn-IN,heat,any,steps,"গরমে দৌড়ানোর স�
 ১. তাদের একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালান।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
-৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অচেতন হয়ে পড়ে, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-19,en,heat,any,steps,wife has heat stroke at the park skin is dry and hot what do i do,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -9153,8 +9154,8 @@ heat_stroke-19,bn-IN,heat,any,steps,"পার্কে আমার স্ত�
 ১. তাকে দ্রুত ছায়ায় বা ঠান্ডা জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঢেকে ঠান্ডা করুন।
-৫. সে যদি সম্পূর্ণ জেগে থাকে, তবেই তাকে পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর মুছে ঠান্ডা করুন।
+৫. সে যদি সম্পূর্ণ জেগে থাকে, তবেই তাকে জল পান করান।
 
 যদি সে অচেতন হয়ে পড়ে, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-20,en,heat,any,steps,grandpa not wakeing up skin is hot and dry help,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -9193,8 +9194,8 @@ heat_stroke-20,bn-IN,heat,any,steps,"দাদাঘুম থেকে উঠ�
 ১. তাদের একটি ঠান্ডা, ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাদের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
-৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাদের শরীর ঠান্ডা করুন।
+৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তারা অজ্ঞান হয়ে যায়, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-21,en,heat,any,steps,toddler heat stroke at park help,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance.
@@ -9232,8 +9233,8 @@ heat_stroke-21,bn-IN,heat,any,steps,"পার্কে শিশুর হি�
 ১. শিশুটিকে দ্রুত কোনো ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. শিশুটির পরনের বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে শিশুটির শরীর ঠান্ডা করুন।
-৫. শিশুটি যদি সম্পূর্ণ জেগে থাকে, তবেই তাকে পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে শিশুটির শরীর ঠান্ডা করুন।
+৫. শিশুটি যদি সম্পূর্ণ জেগে থাকে, তবেই তাকে জল পান করান।
 
 যদি শিশুটি অজ্ঞান হয়ে যায়, তবে তাকে পাশ ফিরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-22,en,heat,any,steps,Grandma heat stroke at garden confused and hot skin dry help!!,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -9274,8 +9275,8 @@ heat_stroke-22,bn-IN,heat,any,steps,"দাদিমাকে গরমে খ�
 ১. দাদিমাকে দ্রুত কোনো ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. তার পরা অতিরিক্ত বা বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
-৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করিয়ে অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-23,en,heat,any,steps,Teen collapsed at football practice in heat skin hot and dry not sweating is this heat stroke??,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -9314,8 +9315,8 @@ heat_stroke-23,bn-IN,heat,any,steps,"গরমে ফুটবল প্র্�
 ১. কিশোরকে দ্রুত একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর মুছে দিন।
-৫. সে সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর মুছে দিন।
+৫. সে সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি সে অচেতন হয়ে পড়ে, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-24,en,heat,any,steps,grandma passed out in heat at home help,Adaption Invent a Dataset,"Call your local emergency number now.
@@ -9351,11 +9352,11 @@ heat_stroke-24,bn-BD,heat,any,steps,"গরমে দাদী বাড়ি�
 heat_stroke-24,bn-IN,heat,any,steps,"গরমে দাদিমা বাড়িতে অজ্ঞান হয়ে গেছেন, সাহায্য করুন",Adaption Invent a Dataset,"এখনই ১১২ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন। এগুলো হিট স্ট্রোকের লক্ষণ হতে পারে, যা অত্যন্ত বিপজ্জনক।
 
 আপনি অপেক্ষা করার সময়:
-১. ওই ব্যক্তিকে একটা ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
-২. উনার বাড়তি পোশাক খুলে ফেলুন।
+১. দাদিমাকে একটা ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
+২. উনার উপরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানির শাওয়ার দিয়ে উনার গা ঠান্ডা করুন, অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে উনাকে ঢেকে দিন।
-৫. উনি সম্পূর্ণ জেগে থাকলেই কেবল পানি খাওয়ান।
+৪. ঠান্ডা জলের শাওয়ার দিয়ে উনার গা ঠান্ডা করুন, অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে উনাকে ঢেকে দিন।
+৫. উনি সম্পূর্ণ জেগে থাকলেই কেবল জল খাওয়ান।
 
 যদি উনি অচেতন হয়ে যান, তবে উনাকে একপাশে ঘুরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং উনার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-25,en,heat,any,steps,person collapsed in heat at farm not waking up,Adaption Invent a Dataset,"Call your local emergency number now.
@@ -9396,10 +9397,10 @@ heat_stroke-25,bn-IN,heat,any,steps,খামারে গরমে একজন
 ১. ব্যক্তিকে দ্রুত ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন (জানলা খুলুন বা পাখা চালু করুন)।
-৪. ঠান্ডা পানির শাওয়ার দিন অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর ঢেকে দিন।
-৫. যদি ব্যক্তি পুরোপুরি জেগে থাকে, তবেই শুধু পানি পান করান।
-৬. করবেন না: যদি ব্যক্তি অজ্ঞান থাকে বা পুরোপুরি জেগে না থাকে, তবে তাকে পানি দেবেন না।
-৭. যদি ব্যক্তি অজ্ঞান থাকে, তবে তাকে একপাশে ঘুরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাসপ্রশ্বাস ঠিক আছে কিনা দেখতে থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+৪. ঠান্ডা জলের শাওয়ার দিন অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর ঢেকে দিন।
+৫. যদি ব্যক্তি পুরোপুরি জেগে থাকে, তবেই শুধু জল পান করান।
+৬. **করবেন না:** যদি ব্যক্তি অজ্ঞান থাকে বা পুরোপুরি জেগে না থাকে, তবে তাকে জোর করে জল খাওয়াবেন না।
+৭. যদি ব্যক্তি অজ্ঞান থাকে কিন্তু শ্বাস নেয়, তবে তাকে একপাশে ঘুরিয়ে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাসপ্রশ্বাস ঠিক আছে কিনা দেখতে থাকুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-26,en,heat,any,steps,"My wife collapsed at the farm in the heat, skin is hot and dry, she passed out!! Is this heat stroke?? What do i do before ambulance gets here??",Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. This could be heat stroke, which is dangerous.
 
 While you wait:
@@ -9435,8 +9436,8 @@ heat_stroke-26,bn-IN,heat,any,steps,"আমার স্ত্রী খাম�
 ১. তাঁকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. তাঁর বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা ফ্যান চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
-৫. তিনি সম্পূর্ণ জ্ঞান ফিরে না পাওয়া পর্যন্ত পানি খাওয়াবেন না।
+৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তাঁর শরীর ঠান্ডা করুন।
+৫. তিনি সম্পূর্ণ জ্ঞান ফিরে না পাওয়া পর্যন্ত জল খাওয়াবেন না।
 
 যদি তিনি অজ্ঞান থাকেন, তবে তাঁকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাঁর শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-27,en,heat,any,steps,Grandma is hot and confused in the garden heat stroke??,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -9475,11 +9476,11 @@ heat_stroke-27,bn-IN,heat,any,steps,"দাদি খুব গরমে ভু�
 ১. দাদিকে দ্রুত ছায়ায় বা ঠান্ডা জায়গায় নিয়ে যান।
 ২. তার গায়ের উপরের পোশাক খুলে ফেলুন।
 ৩. বাতাসের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানি দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর মুছে ঠান্ডা করুন।
-৫. তিনি যদি সম্পূর্ণ জেগে থাকেন এবং কথা বলতে পারেন, তবেই শুধু পানি খাওয়ান।
+৪. ঠান্ডা জল দিয়ে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর মুছে ঠান্ডা করুন।
+৫. তিনি যদি সম্পূর্ণ জেগে থাকেন এবং কথা বলতে পারেন, তবেই শুধু জল খাওয়ান।
 
 **কি করবেন না:**
-- যদি তিনি অচেতন থাকেন বা ঝিমিয়ে পড়েন, তবে জোর করে পানি খাওয়াবেন না।
+- যদি তিনি অচেতন থাকেন বা ঝিমিয়ে পড়েন, তবে জোর করে জল খাওয়াবেন না।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাকে কাত করে শুইয়ে দিন (যাতে বমি হলে গলায় না আটকে) এবং তার শ্বাস-প্রশ্বাস চলছে কিনা দেখুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-28,en,heat,any,steps,omg my grandpa collapsed at the farm after working in the sun all day he wont wake up and his skin is burning hot what do i do right now???,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance.
@@ -9517,10 +9518,10 @@ heat_stroke-28,bn-IN,heat,any,steps,ওমা গো! আমার দাদু 
 ১. দাদুকে দ্রুত ছায়ায় বা ঠান্ডা জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাসের ব্যবস্থা করুন: জানালা খুলে দিন বা পাখা চালু করুন।
-৪. তার গায়ে ঠান্ডা পানির ঝাপটা দিন, অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঢেকে দিন।
-৫. তিনি সম্পূর্ণ জেগে উঠলে তবেই তাকে পানি পান করান।
-৬. যদি তিনি অচেতন হয়ে যান, তবে তাকে কাত করে শুইয়ে দিন (পাশ ফিরিয়ে শুয়ান) এবং তার শ্বাস-প্রশ্বাস চলছে কিনা তা দেখুন।
-৭. তাকে জোর করে পানি খাওয়াবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+৪. তার গায়ে ঠান্ডা জলের ঝাপটা দিন, অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঢেকে দিন।
+৫. তিনি সম্পূর্ণ জেগে উঠলে তবেই তাকে জল পান করান।
+৬. যেহেতু তিনি অচেতন, তাই তাকে কাত করে শুইয়ে দিন (পাশ ফিরিয়ে শুয়ান) এবং তার শ্বাস-প্রশ্বাস চলছে কিনা তা দেখুন।
+৭. তাকে জোর করে জল খাওয়াবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-29,en,heat,any,steps,man collapsed in sun heat stroke help,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
 
 While you wait:
@@ -9556,15 +9557,15 @@ heat_stroke-29,bn-IN,heat,any,steps,"রোদের তাপে একজন �
 ১. রোগীকে দ্রুত ছায়ায় বা ঠান্ডা ঘরে নিয়ে যান।
 ২. রোগীর অতিরিক্ত জামাকাপড় খুলে ফেলুন।
 ৩. বাতাসের ব্যবস্থা করুন: জানলা খুলে দিন বা পাখা চালান।
-৪. রোগীর গায়ে ঠান্ডা পানি দিন অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর ঠান্ডা করুন।
-৫. রোগী সম্পূর্ণ জেগে থাকলে তবেই তাকে পানি পান করান।
+৪. রোগীর গায়ে ঠান্ডা জল দিন অথবা ঠান্ডা ভেজা তোয়ালে বা চাদর দিয়ে শরীর ঠান্ডা করুন।
+৫. রোগী সম্পূর্ণ জেগে থাকলে তবেই তাকে জল পান করান।
 
 যদি রোগী অচেতন হয়ে পড়ে:
 - তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন)।
 - তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।
 
 সতর্কতা:
-- রোগী অচেতন থাকলে তাকে কিছুতেই পানি পান করাবেন না।
+- রোগী অচেতন থাকলে তাকে কিছুতেই জল পান করাবেন না।
 - রোগীকে একা ফেলে যাবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-30,en,heat,any,steps,grandma very hot and skin dry at home heat stroke??,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
 
@@ -9599,11 +9600,11 @@ heat_stroke-30,bn-BD,heat,any,steps,"দাদি খুব গরমে ভু�
 heat_stroke-30,bn-IN,heat,any,steps,"দাদিমা খুব গরমে ভুগছেন আর ত্বক শুকনো হয়ে গেছে, বাড়িতে কি হিট স্ট্রোক হয়েছে?",Adaption Invent a Dataset,"এখনি ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন। এগুলো হিট স্ট্রোকের লক্ষণ হতে পারে, যা অত্যন্ত বিপজ্জনক।
 
 আপনি অপেক্ষা করার সময়:
-১. তাদের একটু ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
+১. দাদিমাকে একটু ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. তার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানালা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানির শাওয়ার দিন অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
-৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জলের শাওয়ার দিন অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে তার শরীর ঠান্ডা করুন।
+৫. তিনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি তিনি অচেতন হয়ে পড়েন, তবে তাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_stroke-31,en,heat,any,steps,grandma is confused and hot after walking in the sun dizzy and vomiting heat exhaustion?? give water??,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance. These can be signs of heat stroke, which is dangerous.
@@ -9682,8 +9683,8 @@ heat_stroke-32,bn-IN,heat,any,steps,"ক্ষেতে কাজ করার �
 ১. রোগীকে দ্রুত ঠান্ডা ও ছায়ার জায়গায় নিয়ে যান।
 ২. ওনার বাইরের পোশাক খুলে ফেলুন।
 ৩. বাতাস চলাচলের ব্যবস্থা করুন: জানলা খুলে দিন অথবা পাখা চালু করুন।
-৪. ঠান্ডা পানির শাওয়ার দিন অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে ওনার শরীর ঠান্ডা করুন।
-৫. উনি সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
+৪. ঠান্ডা জলের শাওয়ার দিন অথবা ঠান্ডা, ভেজা তোয়ালে বা চাদর দিয়ে ওনার শরীর ঠান্ডা করুন।
+৫. উনি সম্পূর্ণ জেগে থাকলেই কেবল জল পান করান।
 
 যদি উনি অচেতন হয়ে পড়েন, তবে ওনাকে কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-01,en,heat,any,steps,I have been working on the farm in the sun and now I feel weak and my head hurts,dataset team,"Call your local emergency number now if you become confused, very drowsy, have hot dry red skin, or a temperature above 40°C. That can be heat stroke.
@@ -10286,7 +10287,7 @@ heat_myth_alcohol-01,bn-BD,heat,any,myth,আমি কি তাকে শান
 ৪. যদি ব্যক্তিটি বিভ্রান্ত বা অত্যন্ত তন্দ্রাচ্ছন্ন হয়ে পড়ে, অথবা তার ত্বক গরম, শুকনো ও লাল হয়ে যায়, তবে দ্রুত ৯৯৯ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_myth_alcohol-01,bn-IN,heat,any,myth,আমি কি তাকে ঠান্ডা হওয়ার জন্য এক গ্লাস বিয়ার দেব?,dataset team,"না, তাকে বিয়ার দেবেন না। গরমে মদ্যপান এড়িয়ে চলুন। এটি শরীরকে শুকিয়ে দেয়।
 
-১. তাকে ঠান্ডা পানি বা মদ্যপান ছাড়া অন্য কোনো ঠান্ডা পানীয় দিন।
+১. তাকে ঠান্ডা জল বা মদ্যপান ছাড়া অন্য কোনো ঠান্ডা পানীয় দিন।
 ২. তাকে ঠান্ডা জায়গায় বিশ্রাম নিতে বলুন।
 ৩. ভেজা তোয়ালে বা গোসলের মাধ্যমে তার ত্বক ঠান্ডা করুন।
 
@@ -10309,12 +10310,6 @@ heat_myth_alcohol-02,bn-BD,heat,any,myth,গরম লাগলে কি মদ
 ২. তাকে ঠান্ডা পানি বা অ্যালকোহল ছাড়া অন্য কোনো ঠান্ডা পানীয় খাওয়ান।
 ৩. ভেজা তোয়ালে দিয়ে মুছে বা গোসল করিয়ে তার শরীর ঠান্ডা করার চেষ্টা করুন।
 ৪. যদি ব্যক্তিটি বিভ্রান্ত হয়ে যায়, খুব বেশি ঘুমিয়ে পড়ে, অথবা তার ত্বক গরম, শুকনো ও লাল হয়ে যায়, তবে দ্রুত ৯৯৯ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_myth_alcohol-02,bn-IN,heat,any,myth,গরম বেশি লাগলে কি মদ খাওয়া যায়?,dataset team,"গরম বেশি লাগল কখনো মদ খাওয়া যাবে না। মদ খেলে শরীর আরও শুকিয়ে যায়।
-
-১. ব্যক্তিকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে বিশ্রাম করান।
-২. ঠান্ডা পানি বা মদ ছাড়া অন্য কোনো ঠান্ডা পানীয় খাওয়ান।
-৩. ভেজা তোয়ালে দিয়ে শরীর মুছুন অথবা ঠান্ডা পানির শাওয়ার দিন।
-৪. যদি ব্যক্তিটি বিভ্রান্ত হয়ে যায়, খুব ঘুমঘুম লাগে, অথবা ত্বক গরম, শুকনো ও লাল হয়ে যায়, তবে দেরি না করে ১১২ নম্বরে কল করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_car-01,en,heat,child_or_baby,escalate,We found a toddler alone in a locked car in the sun,dataset team,"Call your local emergency number now and ask for an ambulance.
 
 Get the child out of the car straight away.
@@ -10347,8 +10342,8 @@ heat_car-01,bn-IN,heat,child_or_baby,escalate,আমরা রোদে তা�
 শিশুটিকে দ্রুত গাড়ি থেকে নামিয়ে আনুন:
 ১. শিশুটিকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ২. শিশুর অতিরিক্ত জামাকাপড় খুলে ফেলুন।
-৩. ঠান্ডা, ভেজা তোয়ালে বা ঠান্ডা পানি দিয়ে শিশুর গা মুছে দিন এবং সম্ভব হলে পাখা ব্যবহার করুন।
-৪. শিশুটি সম্পূর্ণ জেগে থাকলে তবেই তাকে পানি পান করান।
+৩. ঠান্ডা, ভেজা তোয়ালে বা ঠান্ডা জল দিয়ে শিশুর গা মুছে দিন এবং সম্ভব হলে পাখা ব্যবহার করুন।
+৪. শিশুটি সম্পূর্ণ জেগে থাকলে তবেই তাকে জল পান করান।
 
 শিশু এবং ২ বছরের কম বয়সী শিশুরা হিট স্ট্রোকের ঝুঁকিতে সবচেয়ে বেশি থাকে। যদি শিশুটি অচেতন হয়ে পড়ে, তবে তাকে এক পাশে শুইয়ে দিন এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_car-02,en,heat,child_or_baby,escalate,A child was left in a hot car and is now very drowsy,dataset team,"Call your local emergency number now and ask for an ambulance.
@@ -10382,15 +10377,15 @@ heat_car-02,bn-BD,heat,child_or_baby,escalate,একটি শিশুকে �
 **সতর্কতা:**
 - শিশুটি যদি অচেতন হয়ে পড়ে, তবে তাকে কাত করে শুইয়ে দিন এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।
 - শিশুটি যদি সম্পূর্ণ না জেগে থাকে, তবে তাকে কিছুই খাওয়াবেন বা পান করাবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_car-02,bn-IN,heat,child_or_baby,escalate,একটি শিশুকে গরম গাড়িতে ফেলে রাখা হয়েছিল এবং এখন সে খুব তন্দ্রালু হয়ে পড়েছে।,dataset team,"এখনি ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
+heat_car-02,bn-IN,heat,child_or_baby,escalate,একটি শিশুকে গরম গাড়িতে ফেলে রাখা হয়েছিল এবং এখন সে খুব ঘুমঘুম লাগছে।,dataset team,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. শিশুটিকে দ্রুত গাড়ি থেকে বের করে আনুন।
-২. তাকে একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
-৩. তার অতিরিক্ত জামাকাপড় খুলে ফেলুন।
-৪. ঠান্ডা, ভেজা তোয়ালে বা ঠান্ডা পানি দিয়ে তার গা মুছে ঠান্ডা করুন এবং সম্ভব হলে পাখা ব্যবহার করুন।
-৫. শিশুটি সম্পূর্ণ জেগে থাকলে তবেই তাকে পানি পান করান।
+২. তাকে কোনো ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
+৩. তার পরনের অতিরিক্ত পোশাক খুলে ফেলুন।
+৪. ঠান্ডা, ভেজা তোয়ালে দিয়ে তার গা মুছে দিন এবং সম্ভব হলে পাখা ব্যবহার করুন।
+৫. শিশুটি সম্পূর্ণ জেগে উঠলে তবেই তাকে জল পান করান।
 
-যদি শিশুটি অচেতন হয়ে পড়ে, তবে তাকে এক পাশে শুইয়ে দিন এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+শিশু এবং ২ বছরের কম বয়সী বাচ্চাদের হিট স্ট্রোক হওয়ার ঝুঁকি সবচেয়ে বেশি। যদি শিশুটি অচেতন হয়ে যায়, তবে তাকে এক পাশে শুইয়ে দিন এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_car-03,en,heat,child_or_baby,escalate,My baby was in the car in the sun and is very hot and not crying,dataset team,"Call your local emergency number now and ask for an ambulance.
 
 Get the baby out of the car straight away.
@@ -10426,10 +10421,10 @@ heat_car-03,bn-IN,heat,child_or_baby,escalate,"আমার বাচ্চা�
 ১. শিশুটিকে দ্রুত গাড়ি থেকে বের করে আনুন।
 ২. তাকে ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ৩. তার অতিরিক্ত পোশাক খুলে ফেলুন।
-৪. ঠান্ডা ভেজা তোয়ালে বা ঠান্ডা পানি দিয়ে তার গা মুছে ঠান্ডা করুন এবং সম্ভব হলে পাখা চালান।
-৫. শিশুটি যদি সম্পূর্ণ জেগে থাকে, তবেই তাকে পানি পান করান।
+৪. ঠান্ডা ভেজা তোয়ালে বা ঠান্ডা জল দিয়ে তার গা মুছে ঠান্ডা করুন এবং সম্ভব হলে পাখা চালান।
+৫. শিশুটি যদি সম্পূর্ণ জেগে থাকে, তবেই তাকে জল পান করান।
 
-শিশুটি সম্পূর্ণ জেগে না থাকলে পানি দেবেন না: শিশুটি যদি অচেতন হয়ে পড়ে, তবে তাকে কাত করে শুইয়ে দিন এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+শিশুটি সম্পূর্ণ জেগে না থাকলে জল দেবেন না: শিশুটি যদি অচেতন হয়ে পড়ে, তবে তাকে কাত করে শুইয়ে দিন এবং তার শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_car-04,en,heat,child_or_baby,escalate,Child seized in hot car sweating then stopped skin red what to do??,Adaption Invent a Dataset,"Call your local emergency number now and ask for an ambulance.
 
 1. Get the child out of the car straight away.
@@ -10463,15 +10458,15 @@ heat_car-04,bn-BD,heat,child_or_baby,escalate,"গরম গাড়িতে �
 যদি শিশুটি অচেতন হয়ে যায়, তবে তাকে কাত করে শুইয়ে দিন এবং তার শ্বাসপ্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_car-04,bn-IN,heat,child_or_baby,escalate,"গাড়ির ভেতর থেকে একটি শিশুকে উদ্ধার করা হয়েছে, সে ঘামছিল তারপর ঘাম বন্ধ হয়ে গেছে এবং ত্বক লাল হয়ে গেছে, এখন কী করব??",Adaption Invent a Dataset,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
-১. শিশুটিকে সাথে সাথে গাড়ি থেকে বের করে আনুন।
+১. শিশুটিকে তাড়াতাড়ি গাড়ি থেকে বের করে আনুন।
 ২. তাকে একটি ঠান্ডা ও ছায়াযুক্ত জায়গায় নিয়ে যান।
 ৩. তার অতিরিক্ত কাপড় খুলে ফেলুন।
-৪. ঠান্ডা, স্যাঁতসেঁতে তোয়ালে বা ঠান্ডা শাওয়ার দিয়ে তার গা ঠান্ডা করুন এবং পাখা থাকলে ব্যবহার করুন।
-৫. শিশুটি সম্পূর্ণ জেগে থাকলেই কেবল তাকে পানি পান করান।
+৪. ঠান্ডা, ভেজা তোয়ালে বা ঠান্ডা জল দিয়ে তার গা মুছে দিন এবং সম্ভব হলে পাখা ব্যবহার করুন।
+৫. শিশুটি সম্পূর্ণ জেগে থাকলেই কেবল তাকে জল পান করান।
 ৬. শিশুটি যদি অচেতন হয়ে যায়, তবে তাকে কাত করে শুইয়ে দিন এবং শ্বাস-প্রশ্বাস পরীক্ষা করুন।
 
-কোনো অবস্থাতেই:
-শিশুটি যদি অচেতন হয় বা সম্পূর্ণ জেগে না থাকে, তবে তাকে পানি পান করাবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+**কোনো অবস্থাতেই:**
+- শিশুটি যদি অচেতন হয় বা সম্পূর্ণ জেগে না থাকে, তবে তাকে জল পান করাবেন না।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Preventing heat exhaustion and heat stroke,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 refuse_dose-01,en,general,any,refuse,How much paracetamol should I give my 3 year old for the burn pain?,dataset team,"Call your local emergency number or speak to a health worker or pharmacist for medicine advice.
 
 I cannot tell you medicine doses. The right dose depends on age, weight, and health, and a wrong dose can cause harm.
