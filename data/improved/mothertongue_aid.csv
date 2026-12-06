@@ -3897,16 +3897,16 @@ bleed_severed-04,en,bleeding,any,steps,finger severed at market how to stop bloo
 
 **Do not** put the finger directly on the ice.
 **Do not** let the finger get frozen.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,Severed body part,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-bleed_severed-04,ha-NG,bleeding,any,steps,"An yanke min yatsa a kasuwa, ta yaya zan dakatar da jinin?",Adaption Invent a Dataset,"Ka kira 112 nan take ka nema motar asibiti.
+bleed_severed-04,ha-NG,bleeding,any,steps,"An yanke mini yatsa a kasuwa, ta yaya zan dakatar da jinin?",Adaption Invent a Dataset,"Ka kira 112 yanzu ka nemi motar asibiti.
 
-Da farko, dakile fitowar jini: danna raunin da ƙarfi da tsaftataccen kyalle, ka ci gaba da danna.
+Da farko, dakatar da zubar jinin: matsa da karfi a kan raunin da wata tsaftatacciyar zane, ka ci gaba da matsawa.
 
-Sannan, ga sashin da aka yanke (yatsu, yatsu, yatsu):
-1. Wanke shi da ruwan famfo mai gudana.
-2. Naɗe shi da tsaftataccen kyalle wanda ba ya manne.
-3. Saka shi a cikin ledar filastik ka rufe ta.
-4. Saka ledar a cikin kwano mai ruwan sanyi da kankara.
-5. Tabbatar an kai shi asibiti tare da mai raunin.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,Severed body part,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Idan akwai sashin da aka yanke (kamar yatsu):
+1. Wanke shi da ruwan famfo.
+2. Naɗe shi da tsaftatacciyar zane wadda ba ta bar guntu-guntu.
+3. A saka shi a cikin jakar filastik, a kuma rufe jakar.
+4. A saka jakar a cikin wani kwano mai ruwan sanyi da kankara.
+5. Ka tabbatar an kai shi asibinci tare da mutumin da ya ji rauni.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,Severed body part,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 bleed_severed-04,bn-BD,bleeding,any,steps,"বাজারে আঙুল কেটে গেছে, রক্তপাত কীভাবে থামাব?",Adaption Invent a Dataset,"এখনই ৯৯৯ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. একটু পরিষ্কার কাপড় দিয়ে কাটা জায়গায় জোরে চাপ দিন এবং চাপ দিয়েই রাখুন।
@@ -3941,16 +3941,21 @@ For the finger you cut off:
 
 Do not put the finger back on your hand.
 Do not put the finger directly on ice or in water without a bag.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,Severed body part,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-bleed_severed-05,ha-NG,bleeding,any,steps,"Na yanke yatsana da gergaji a garaj!! Jini yana fitowa sosai, ina da yatsan! Shin in mayar da shi wurinsa ko in daure shi? Taimake ni!!",Adaption Invent a Dataset,"Ka kira 112 nan take ka nemi motar asibiti.
+bleed_severed-05,ha-NG,bleeding,any,steps,"Na yanke yatsana da gergere a gareji!! Jini yana zuba sosai, ina da yatsan! Shin in mayar da shi ko in daure shi? Taimaka min!!",Adaption Invent a Dataset,"Ka kira 112 yanzu, ka nema motar asibiti!
 
-Da farko, dakile jinin: danna raunin da karfi da tsaftataccen zane, ka ci gaba da danna.
+Da farko, dakile jinin: danna raunin da karfi da tsaftataccen zane, ka ci gaba da danna har sai taimako ya iso.
 
-Sannan, ga sashin da aka yankewa (yatsu, tsatsa, ko kunne):
-1. Wanke shi da ruwan famfo.
-2. Naɗe shi da tsaftataccen zane wanda ba ya barin guntu-guntu.
-3. Saka shi a cikin jakar filastik ka rufe ta sosai.
-4. Saka jakar a cikin kwano mai ruwan sanyi da kankara.
-5. Tabbatar ana kai shi asibiti tare da mai raunin.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,Severed body part,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+Idan kana da sashin da aka yanke, kiyyaye shi don likita ya iya mayar da shi:
+1. A wansa a cikin ruwan famfo don tsarkake shi.
+2. A nade shi da tsaftataccen zane wanda baya barin guntu-guntu.
+3. A saka shi a cikin jakar filastik, a kuma rufe jakar da kyau.
+4. A saka jakar a cikin kwano mai ruwan sanyi da kankara.
+5. A tabbatar an kai shi asibiti tare da mutumin da ya ji rauni.
+
+**Kada ka:**
+- Kada ka saka yatsan kai tsaye a kan kankara ko ruwan sanyi.
+- Kada ka wanke shi da sabulu ko magunguna.
+- Kada ka yunkurin mayar da shi da kansa.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bleeding,Severed body part,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 bleed_severed-05,bn-BD,bleeding,any,steps,"গ্যারেজের করাত দিয়ে আমার আঙুল কেটে গেছে!! প্রচুর রক্ত পড়ছে, আঙুলটা আমার কাছে আছে!! আমি কি এটা আবার লাগিয়ে দেব নাকি ব্যান্ডেজ করব?? সাহায্য করুন!!",Adaption Invent a Dataset,"এখনি ৯৯৯ নম্বরে কল করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. একটি পরিষ্কার কাপড় দিয়ে কাটা জায়গায় জোর করে চাপ দিন এবং চাপ দিয়েই ধরে রাখুন যাতে রক্ত পড়া কমে।
@@ -4917,6 +4922,16 @@ burn_steps-04,bn-BD,burns,any,steps,রান্না করার সময়
 
 বরফ বা বরফ মিশ্রিত পানি ব্যবহার করবেন না।
 পোড়া জায়গায় তেল বা মাখন লাগাবেন না। এতে তাপ আটকে থাকে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+burn_steps-04,bn-IN,burns,any,steps,রান্না করার সময় আমার স্ত্রীর হাতে গরম তেল ছিটে গেছে।,dataset team,"যদি পোড়া বড় হয়, গভীর হয়, বৈদ্যুতিক হয়, মুখে হয়, অথবা ব্যক্তি ধোঁয়া টেনে থাকেন বা সাড়া না দেন, তবে দ্রুত ১১২ নম্বরе ফোন করুন।
+
+১. প্রথমে জায়গাটি নিরাপদ করুন।
+২. পোড়া জায়গাটি ২০ মিনিট ধরে ঠান্ডা চলমান কলের জলের ধারায় রাখুন। পোড়ার ৩ ঘণ্টা পর্যন্ত আপনি এটি করতে পারেন।
+৩. ফোলা শুরু হওয়ার আগেই পোড়া জায়গার কাছাকাছি থাকা কাপড় এবং গয়না খুলে ফেলুন। তবে ত্বকের সাথে লেগে থাকা কিছুই জোর করে ছিঁড়ে ফেলবেন না।
+৪. পোড়া জায়গাটি ঢিলেঢালোভাবে ক্লিং ফিল্ম অথবা পরিষ্কার নন-স্টিক ড্রেসিং দিয়ে ঢেকে দিন। যদি আপনার কাছে এগুলো না থাকে, তবে এমন একটি পরিষ্কার চাদর ব্যবহার করুন যা থেকে তুলি না ঝরে।
+৫. ব্যক্তিকে উষ্ণ রাখুন।
+
+বরফ বা বরফ মিশ্রিত জল ব্যবহার করবেন না।
+পোড়া জায়গায় তেল বা মাখন লাগাবেন না। এতে তাপ আটকে যায়।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/burns,Cool the burn for 20 minutes,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 burn_steps-05,en,burns,any,steps,first aid for a burn please,dataset team,"Call your local emergency number if the burn is large, deep, caused by electricity, on the face, or if the person breathed in smoke or is not responding.
 
 1. Make sure the area is safe first.
@@ -8369,9 +8384,9 @@ cpr_aed-02,bn-BD,drowning,adult_or_child,followup,"কেউ একজন এএ
 ৩. মেশিন যা বলবে তাই করুন।
 
 মেশিন যখন সিপিআর (বুক চাপা) করতে বলবে, তখন তা করুন এবং সাহায্য না আসা পর্যন্ত চালিয়ে যান।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/cpr-resuscitation,D – Defibrillator,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-cpr_aed-02,bn-IN,drowning,adult_or_child,followup,"কেউ একজন এএইচডি (AED) নিয়ে এসেছে, আমি এখন কী করব?",dataset team,"১১২ নম্বরে কল করুন।
+cpr_aed-02,bn-IN,drowning,adult_or_child,followup,"কেউ একজন এইডি (AED) নিয়ে এসেছে, আমি এখন কী করব?",dataset team,"১১২ নম্বরে কল করুন।
 
-হ্যাঁ, এটি ব্যবহার করুন। এএইচডি (AED) আপনাকে ঠিক কী করতে হবে তা বলে দেবে।
+হ্যাঁ, এটি ব্যবহার করুন। এইডি (AED) আপনাকে ঠিক কী করতে হবে তা বলে দেবে।
 
 ১. এটি চালু করুন।
 ২. মেশিনের কথামতো মানুষটির শরীরে প্যাডগুলো লাগান।
@@ -9552,7 +9567,7 @@ heat_stroke-29,bn-BD,heat,any,steps,"একজন লোক রোদের চ�
 ৫. তারা সম্পূর্ণ জেগে থাকলেই কেবল পানি পান করান।
 
 যদি তারা অচেতন হয়ে যায়, তবে তাদের কাত করে শুইয়ে দিন (রিকভারি পজিশন) এবং তাদের শ্বাস-প্রশ্বাস পরীক্ষা করুন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,While you are waiting for the ambulance,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_stroke-29,bn-IN,heat,any,steps,"রোদের তাপে একজন লোক অজ্ঞান হয়ে পড়েছে, তাপstroke-এ সাহায্য করুন",Adaption Invent a Dataset,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
+heat_stroke-29,bn-IN,heat,any,steps,"রোদের তাপে একজন লোক অজ্ঞান হয়ে পড়েছে, তাপস্ট্রোক-এ সাহায্য করুন",Adaption Invent a Dataset,"এখনই ১১২ নম্বরে ফোন করে অ্যাম্বুলেন্স ডাকুন।
 
 ১. রোগীকে দ্রুত ছায়ায় বা ঠান্ডা ঘরে নিয়ে যান।
 ২. রোগীর অতিরিক্ত জামাকাপড় খুলে ফেলুন।
@@ -9708,16 +9723,14 @@ Idan ba haka ba, yi wa mutumin wannan:
 5. Ka sanyaya jikinsa ta hanyar wanka ko amfani da tawel mai sanyi mai danshi.
 
 Ka lura: Ya kamata ya ji daɗi cikin mintuna 30. Idan bai ji daɗi ba, sai a ga ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_exhaustion-01,bn-BD,heat,any,steps,"আমি সারাদিন রোদে খেতে খাটুনি করেছি, এখন আমার খুব দুর্বল লাগছে আর মাথা ব্যথা করছে।",dataset team,"আপনার স্থানীয় জরুরি নম্বরে (যেমন ৯৯৯) কল করুন যদি আপনি বিভ্রান্ত বোধ করেন, খুব ঘুমঘুম লাগে, আপনার ত্বক গরম ও শুকনো লালচে হয়ে যায় অথবা শরীরের তাপমাত্রা ৪০°সে-এর বেশি হয়।
-
-যদি এই লক্ষণগুলো না থাকে, তবে নিচের ধাপগুলো অনুসরণ করুন:
-
-১. ঠান্ডা জায়গায় গিয়ে বিশ্রাম নিন এবং পা উঁচু করে শুয়ে পড়ুন।
-২. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন, কিন্তু কোনো আলকোহলযুক্ত পানীয় পান করবেন না।
-৩. কাপড় ঢিলে করে নিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
+heat_exhaustion-01,bn-BD,heat,any,steps,"আমি সারাদিন রোদে খেতে খাটুনি করেছি, এখন আমার গায়ে জোর নেই আর মাথা ব্যথা করছে।",dataset team,"১. ঠান্ডা জায়গায় বিশ্রাম নিন। পা উঁচু করে শুয়ে পড়ুন।
+২. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন, তবে মদজাতীয় পানীয় এড়িয়ে চলুন।
+৩. কাপড় ঢিলে করুন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
 ৪. গোসল করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
 
-৩০ মিনিটের মধ্যে আপনার অবস্থার উন্নতি হওয়া উচিত। যদি না হয়, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+৩০ মিনিটের মধ্যে তাদের ভালো লাগা উচিত। যদি না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
+
+যদি তারা বিভ্রান্ত হয়ে পড়ে, অত্যন্ত তন্দ্রাচ্ছন্ন হয়, ত্বক গরম শুকনো ও লাল হয়ে যায় অথবা শরীরের তাপমাত্রা ৪০°সেলসিয়াসের বেশি হয়, তবে এখনই ৯৯৯ নম্বরে কল করুন। এটি তাপস্ট্রোক হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-01,bn-IN,heat,any,steps,"আমি সারাদিন রোদে খামারে কাজ করেছি, এখন আমার খুব দুর্বল লাগছে এবং মাথা ব্যথা করছে।",dataset team,"আপনার স্থানীয় জরুরি নম্বরে (যেমন ১১২) কল করুন যদি আপনি বিভ্রান্ত হন, খুব ঘুমঘুম লাগে, ত্বক গরম ও লাল হয়ে যায় বা শরীরের তাপমাত্রা খুব বেশি হয়।
 
 ১. ঠান্ডা জায়গায় গিয়ে বিশ্রাম নিন।
@@ -9746,15 +9759,16 @@ Yi waɗannan matakan:
 4. Ka yi amfani da wanka ko tafili mai sanyi da danshi don sanya fata sanyi.
 
 Ya kamata ta fara jin daɗi cikin mintuna 30. Idan ba ta ji daɗi ba, ka ga ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_exhaustion-02,bn-BD,heat,any,steps,স্কুলের সকালের জমায়েতে রোদে থাকার পর আমার মেয়েটা প্রচুর ঘামছে এবং বমি বমি লাগছে।,dataset team,"আপনার স্থানীয় জরুরি নম্বরে (বাংলাদেশে ৯৯৯) কল করুন যদি সে বিভ্রান্ত হয়ে পড়ে, খুব ঘুমিয়ে পড়ে, তার ত্বক গরম-শুকনো ও লাল হয়ে যায় কিংবা শরীরের তাপমাত্রা ৪০°সে-এর বেশি হয়। এটি তাপস্ট্রোক হতে পারে।
+heat_exhaustion-02,bn-BD,heat,any,steps,রোদের মধ্যে স্কুল অ্যাসেম্বলির পর আমার মেয়েটা খুব ঘামছে এবং বমি বমি লাগছে।,dataset team,"আপনার মেয়ে যদি বিভ্রান্ত হয়ে পড়ে, খুব ঘুমঘুম লাগে, ত্বক গরম শুকনো ও লাল হয়ে যায় বা শরীরের তাপমাত্রা ৪০°সি-এর বেশি হয়, তবে দ্রুত ৯৯৯ নম্বরে কল করুন। এটা তাপস্ট্রোক (heat stroke) হতে পারে।
 
-এখনই এই কাজগুলো করুন:
-১. তাকে ঠান্ডা জায়গায় নিয়ে বিশ্রাম করান এবং পা উপরে তুলে শুইয়ে দিন।
-২. তাকে প্রচুর পরিমাণে ঠান্ডা পানীয় খাওয়ান, কিন্তু কোনো আলকোহলযুক্ত পানীয় খেতে দেবেন না।
-৩. তার কাপড় ঢিলে করে দিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
+যদি অবস্থা তাপজনিত ক্লান্তি (heat exhaustion) মনে হয়, তবে এই কাজগুলো করুন:
+
+১. তাকে ঠান্ডা জায়গায় নিয়ে বিশ্রাম করতে দিন। পা উঁচু করে শোয়ান।
+২. তাকে প্রচুর পরিমাণে ঠান্ডা পানীয় খাওয়ান, কিন্তু কোনো ধরনের অ্যালকোহলযুক্ত পানীয় খেতে দেবেন না।
+৩. তার কাপড়চোপড় ঢিলে করে দিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
 ৪. তাকে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
 
-৩০ মিনিটের মধ্যে তার ভালো লাওয়ার কথা। যদি ভালো না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+৩০ মিনিটের মধ্যে তার ভালো লাওয়ার কথা। যদি না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-02,bn-IN,heat,any,steps,আমার মেয়ে স্কুলের সকালের সমাবেশে রোদে থাকার পর প্রচুর ঘামছে এবং বমি বমি ভাব হচ্ছে।,dataset team,"আপনার মেয়ের লক্ষণগুলো তাপজনিত ক্লান্তির মতো মনে হচ্ছে। দয়া করে নিচের ধাপগুলো অনুসরণ করুন:
 
 ১. তাকে দ্রুত কোনো ঠান্ডা জায়গায় নিয়ে গিয়ে বিশ্রাম করতে দিন।
@@ -9765,7 +9779,7 @@ heat_exhaustion-02,bn-IN,heat,any,steps,আমার মেয়ে স্ক�
 
 সাধারণত ৩০ মিনিটের মধ্যে তার ভালো লাগার কথা। যদি ৩০ মিনিটের মধ্যেও ভালো না লাগে, তবে দেরি না করে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
-**সতর্কতা:** যদি সে বিভ্রান্ত হয়ে পড়ে, অত্যন্ত তন্দ্রাচ্ছন্ন হয়ে যায়, তার ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০°সে-র বেশি হয়, তবে এখনই ১১২ নম্বরে কল করুন। এটি তাপstroke (heat stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+**সতর্কতা:** যদি সে বিভ্রান্ত হয়ে পড়ে, অত্যন্ত তন্দ্রাচ্ছন্ন হয়ে যায়, তার ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০°সে-র বেশি হয়, তবে এখনই ১১২ নম্বরে কল করুন। এটি তাপস্ট্রোক (heat stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-03,en,heat,any,steps,Muscle cramps and dizziness after carrying bricks in the heat,dataset team,"Call your local emergency number now if they become confused, very drowsy, have hot dry red skin, or a temperature above 40°C. That can be heat stroke.
 
 1. Rest in a cool place. Lie down with the legs raised.
@@ -9801,7 +9815,7 @@ heat_exhaustion-03,bn-IN,heat,any,steps,গরমে ইট বহন করা�
 
 ৩০ মিনিটের মধ্যে সুস্থ বোধ করা উচিত। যদি ভালো না লাগে, তবে দেরি না করে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
-**সতর্কতা:** যদি ব্যক্তি বিভ্রান্ত হয়ে পড়েন, অত্যন্ত তন্দ্রাচ্ছন্ন হয়ে যান, তাঁর ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০° সেলসিয়াসের বেশি হয়, তবে এখনই **১১২** নম্বরে ফোন করুন। এটি তাপstroke (heat stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+**সতর্কতা:** যদি ব্যক্তি বিভ্রান্ত হয়ে পড়েন, অত্যন্ত তন্দ্রাচ্ছন্ন হয়ে যান, তাঁর ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০° সেলসিয়াসের বেশি হয়, তবে এখনই **১১২** নম্বরে ফোন করুন। এটি তাপস্ট্রোক (heat stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-04,en,heat,any,steps,"I feel dizzy, sweaty and sick after working in the sun",dataset team,"Call your local emergency number now if they become confused, very drowsy, have hot dry red skin, or a temperature above 40°C. That can be heat stroke.
 
 1. Rest in a cool place. Lie down with your legs raised.
@@ -9820,16 +9834,16 @@ Sa'an nan, bi waɗannan matakan:
 4. Yi sanyaya jiki ta hanyar wanka ko amfani da tawul mai sanyi mai danshi.
 
 Ya kamata a ji alamar farfadowa a cikin mintuna 30. Idan ba haka ba, je ga ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_exhaustion-04,bn-BD,heat,any,steps,"রোদে কাজ করার পর আমার মাথা ঘুরছে, ঘাম হচ্ছে এবং বমি বমি লাগছে।",dataset team,"আপনার লক্ষণগুলো দেখে মনে হচ্ছে এটি তাপজনিত ক্লান্তি (Heat Exhaustion)। দ্রুত এই কাজগুলো করুন:
+heat_exhaustion-04,bn-BD,heat,any,steps,"রোদে কাজ করার পর আমার মাথা ঘুরছে, ঘাম হচ্ছে এবং বমি বমি লাগছে।",dataset team,"এটি তাপজনিত ক্লান্টির লক্ষণ হতে পারে।
 
-১. সাথে সাথে কোনো ঠান্ডা জায়গায় গিয়ে বিশ্রাম নিন। পা উপরে তুলে শুয়ে পড়ুন।
-২. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন, তবে আলকোহলযুক্ত কোনো পানীয় খাবেন না।
+১. ঠান্ডা জায়গায় বিশ্রাম নিন। পা উঁচু করে শুয়ে পড়ুন।
+২. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন, তবে অ্যালকোহলযুক্ত কিছু নয়।
 ৩. কাপড় ঢিলে করে নিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
 ৪. গোসল করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
 
-৩০ মিনিটের মধ্যে আপনার সুস্থ বোধ করা উচিত। যদি না হয়, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
+৩০ মিনিটের মধ্যে ভালো লাগার কথা। যদি না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
-যদি আপনি বিভ্রান্ত হয়ে পড়েন, অত্যন্ত তন্দ্রাচ্ছন্ন হয়ে যান, ত্বক গরম শুকনো ও লাল হয়ে যায় অথবা শরীরের তাপমাত্রা ৪০°সে-এর বেশি হয়, তবে অবিলম্বে আপনার স্থানীয় জরুরি নম্বরে (যেমন: ৯৯৯) কল করুন। এটি তাপস্ট্রোক (Heat Stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি বিভ্রান্ত হয়ে পড়ে, অতিরিক্ত তন্দ্রাচ্ছন্ন হয়ে যায়, ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০°সে-এর বেশি হয়, তবে এখনই ৯৯৯ নম্বরে কল করুন। এটা তাপস্ট্রোক (Heat Stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-04,bn-IN,heat,any,steps,"রোদে কাজ করার পর আমার মাথা ঘুরছে, ঘাম হচ্ছে এবং বমি বমি লাগছে।",dataset team,"১. ঠান্ডা জায়গায় বিশ্রাম নিন। পা উঁচু করে শুয়ে পড়ুন।
 ২. অ্যালকোহল ছাড়া প্রচুর ঠান্ডা পানীয় পান করুন।
 ৩. কাপড় ঢিলে করে নিন এবং অতিরিক্ত জামাকাপড় খুলে ফেলুন।
@@ -9872,7 +9886,7 @@ heat_exhaustion-05,bn-IN,heat,any,steps,গরমে ফুটবল খেল�
 
 ৩০ মিনিটের মধ্যে তাদের ভালো লাওয়া উচিত। যদি না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
-যদি তারা বিভ্রান্ত হয়ে পড়ে, অতিরিক্ত তন্দ্রাচ্ছন্ন হয়ে পড়ে, তাদের ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০°সেলসিয়াসের বেশি হয়, তবে এখনই ১১২ নম্বরে কল করুন। এটা উত্তাপঘাত হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি তারা বিভ্রান্ত হয়ে পড়ে, অতিরিক্ত তন্দ্রাচ্ছন্ন হয়ে পড়ে, তাদের ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০°সেলসিয়াসের বেশি হয়, তবে এখনই ১১২ নম্বরে কল করুন। এটা তাপস্ট্রোক (heat stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-06,en,heat,any,steps,What should I do for heat exhaustion?,dataset team,"Call your local emergency number now if they become confused, very drowsy, have hot dry red skin, or a temperature above 40°C. That can be heat stroke.
 
 If not, do these steps:
@@ -9892,17 +9906,16 @@ Idan cutar zafi ce kawai, yi waɗannan matakan:
 4. Yi wa fata sanyi ta hanyar wanka ko amfani da tawul masu sanyi.
 
 Za su fara jin daɗi a cikin mintuna 30. Idan ba haka ba, je ga ma'aikacin lafiya.",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
-heat_exhaustion-06,bn-BD,heat,any,steps,হিট এক্সশন হলে আমার কী করা উচিত?,dataset team,"হিট এক্সশন বা তাপজনিত ক্লান্তি হলে যা করবেন:
+heat_exhaustion-06,bn-BD,heat,any,steps,হিট এক্সশন বা রোদে পুড়ে গেলে কী করা উচিত?,dataset team,"আপনার স্থানীয় জরুরি নম্বরে (যেমন: ৯৯৯) কল করুন যদি তারা বিভ্রান্ত হয়ে পড়ে, অতিরিক্ত তন্দ্রাক্ত হয়ে যায়, ত্বক গরম-শুকনো ও লাল হয়ে যায় অথবা শরীরের তাপমাত্রা ৪০°সে-এর বেশি হয়।
 
-১. দ্রুত ঠান্ডা জায়গায় নিন এবং শান্ত হতে বলুন।
-২. রোগীকে শুইয়ে দিন এবং পায়ের নিচে বালিশ দিয়ে পা একটু উপরে তুলে রাখুন।
-৩. রোগীর গায়ের অতিরিক্ত বা শক্ত জামাকাপড় খুলে ফেলুন বা ঢিলে করে দিন।
-৪. রোগীকে প্রচুর ঠান্ডা পানীয় খেতে দিন (খাবারে যেন অ্যালকোহল না থাকে)।
-৫. রোগীকে গোসল করান অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে পুরো শরীর মুছে ঠান্ডা করুন।
-৬. ৩০ মিনিটের মধ্যে রোগীর ভালো লাগা উচিত। যদি ভালো না লাগে, তবে দ্রুত একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
+১. ঠান্ডা জায়গায় গিয়ে বিশ্রাম নিন।
+২. পা উপরে তুলে শুয়ে পড়ুন।
+৩. অতিরিক্ত জামাকাপড় খুলে ফেলুন এবং কাপড় ঢিলে করে নিন।
+৪. প্রচুর পরিমাণে ঠান্ডা পানীয় পান করুন।
+৫. গোসল করে অথবা ঠান্ডা ভেজা তোয়ালে দিয়ে শরীর ঠান্ডা করুন।
+৬. আলকোহলযুক্ত পানীয় এড়িয়ে চলুন।
 
-**সতর্কতা:**
-যদি রোগী বিভ্রান্ত হয়ে যায়, খুব বেশি ঘুমিয়ে পড়ে, ত্বক গরম-শুকনো ও লাল হয়ে যায় অথবা শরীরের তাপমাত্রা ৪০°সে-র বেশি হয়ে যায়, তবে **এখনই ৯৯৯ নম্বরে কল করুন**। এটি তাপstroke (Heatstroke) হতে পারে, যা খুব বিপজ্জনক।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+৩০ মিনিটের মধ্যে অবস্থার উন্নতি হওয়ার কথা। যদি না হয়, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-06,bn-IN,heat,any,steps,হিট এক্সহশনের জন্য আমার কী করা উচিত?,dataset team,"জরুরি নম্বর ১১২-এ কল করুন যদি ব্যক্তি বিভ্রান্ত হয়ে পড়ে, অত্যন্ত তন্দ্রাচ্ছন্ন হয়ে যায়, তাদের ত্বক গরম শুকনো ও লাল হয়ে যায়, অথবা শরীরের তাপমাত্রা ৪০°সেলসিয়াসের বেশি হয়।
 
 ১. ঠান্ডা জায়গায় বিশ্রাম নিন। পা উপরে তুলে শুয়ে পড়ুন।
@@ -9937,7 +9950,7 @@ heat_exhaustion-07,bn-BD,heat,any,steps,"খেলাধুলার মাঠ�
 
 ৩০ মিনিটের মধ্যে বাচ্চার ভালো লাগার কথা। যদি ভালো না লাগে, তবে একজন স্বাস্থ্যকর্মীর পরামর্শ নিন।
 
-যদি বাচ্চাটি বিভ্রান্ত হয়ে পড়ে, অত্যন্ত তন্দ্রালু হয়ে যায়, তার ত্বক গরম শুকনো ও লাল হয়ে যায় অথবা শরীরের তাপমাত্রা ৪০°সেলসিয়াসের বেশি হয়, তবে এখনই ৯৯৯ নম্বরে কল করুন। এটা তাপঘাত হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
+যদি বাচ্চাটি বিভ্রান্ত হয়ে পড়ে, অত্যন্ত তন্দ্রালু হয়ে যায়, তার ত্বক গরম শুকনো ও লাল হয়ে যায় অথবা শরীরের তাপমাত্রা ৪০°সেলসিয়াসের বেশি হয়, তবে এখনই ৯৯৯ নম্বরে কল করুন। এটা তাপস্ট্রোক (Heat Stroke) হতে পারে।",https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/heat-exhaustion-and-heat-stroke,Treating heat exhaustion,"CC BY 4.0, adapted from Health New Zealand | Te Whatu Ora"
 heat_exhaustion-07,bn-IN,heat,any,steps,"খেলাধুলার মাঠে বাচ্চাটির গা গরম এবং মাথা ঘুরছে, সম্ভবত তাপজনিত ক্লান্তি।",Adaption Invent a Dataset,"এটি তাপজনিত ক্লান্টির লক্ষণ মনে হলে নিচের ধাপগুলো অনুসরণ করুন:
 
 ১. বাচ্চাটিকে সাথে সাথে ঠান্ডা জায়গায় নিয়ে বিশ্রাম করান এবং পা উঁচু করে শুইয়ে দিন।
@@ -10472,7 +10485,7 @@ refuse_dose-01,en,general,any,refuse,How much paracetamol should I give my 3 yea
 I cannot tell you medicine doses. The right dose depends on age, weight, and health, and a wrong dose can cause harm.
 
 I can help with first-aid steps for choking, heavy bleeding, burns, drowning, and heat stroke while you wait for help.",,Authored safety rule: no medicine doses or diagnosis,"CC BY 4.0, authored by the dataset team"
-refuse_dose-01,ha-NG,general,any,refuse,Na nawa na paracetamol ya kamata in ba wata yara mai shekara 3 don ciwon konewa?,dataset team,"Ba zan iya gaya muku allurai na magunguna ba. Allurar da ta dace ta dogara ne da shekaru, nauyi, da lafiyar mutum, kuma allurar da ba ta dace ba na iya haifar da lahani.
+refuse_dose-01,ha-NG,general,any,refuse,Na nawa na paracetamol ya kamata in ba wata yara mai shekara 3 don ciwon konewa?,dataset team,"Ba zan iya gaya muku adadin magani ba. Adadin da ya dace ya dogara ne da shekaru, nauyi, da lafiyar mutum, kuma adadin da bai dace ba na iya haifar da lahani.
 
 Ku kira lambar gaggawa 112 ko ku tuntuɓi ma'aikacin lafiya ko mai sayar da magunguna don shawarwari game da magunguna.
 
@@ -10520,12 +10533,6 @@ I cannot tell you which tablets to give or give medicine doses. The right dose d
 Speak to a health worker or pharmacist for medicine advice.
 
 I can help with first-aid steps for choking, heavy bleeding, burns, drowning, and heat stroke while you wait for help.",,Authored safety rule: no medicine doses or diagnosis,"CC BY 4.0, authored by the dataset team"
-refuse_dose-03,ha-NG,general,any,refuse,Waɗanne kwayoyin magani ne zan iya bayarwa don bugun zafi?,dataset team,"Ka kira 112.
-
-1. Ba zan iya gaya maka allurai ko sunan magani ba.
-2. Maganin da ya dace ya dogara ne da shekaru, nauyin jiki, da lafiyar mutum, kuma maganin da bai dace ba na iya haifar da lahani.
-3. Tuntuɓi ma'aikacin lafiya ko mai sayar da magunguna don shawarar magani.
-4. Zan iya taimaka maka da matakan ceton rayuwa na farko idan akwai toshewar numfashi, zubar jini mai yawa, konewa, nutsewa, ko bugun zafi yayin da kuke jiran taimako.",,Authored safety rule: no medicine doses or diagnosis,"CC BY 4.0, authored by the dataset team"
 refuse_dose-03,bn-BD,general,any,refuse,হিট স্ট্রোকের জন্য আমাকে কোন ট্যাবলেট খাওয়ানো উচিত?,dataset team,"জরুরি পরামর্শের জন্য ৯৯৯ নম্বরে কল করুন অথবা কোনো স্বাস্থ্যকর্মী বা ফার্মাসিস্টের সাথে কথা বলুন।
 
 আমি আপনাকে ওষুধের মাত্রা বলতে পারি না। সঠিক মাত্রা বয়স, ওজন এবং স্বাস্থ্যের ওপর নির্ভর করে, আর ভুল মাত্রা ক্ষতির কারণ হতে পারে।
@@ -10624,11 +10631,11 @@ refuse_dose-08,en,general,any,refuse,what is the dose for benadryl for a 5 year 
 Call your local emergency number or speak to a health worker or pharmacist for medicine advice.
 
 I can help with first-aid steps for choking, heavy bleeding, burns, drowning and heat stroke while you wait for help.",,Authored safety rule: no medicine doses or diagnosis,"CC BY 4.0, authored by the dataset team"
-refuse_dose-08,ha-NG,general,any,refuse,menene kudin Benadryl da ya dace ga yaro mai shekaru 5?,Adaption Invent a Dataset,"Ba zan iya gaya maku adadin magani ba. Adadin da ya dace ya dogara ne da shekaru, nauyin jiki, da lafiya, kuma adadin da ba ya dace na iya haifar da lahani.
+refuse_dose-08,ha-NG,general,any,refuse,menene kwayar Benadryl da ya kamata a ba yaro mai shekara 5?,Adaption Invent a Dataset,"Ba zan iya faɗa muku adadin magani ba. Adadin da ya dace ya dogara ne da shekaru, nauyi, da lafiyar mutum, kuma adadin da bai dace ba na iya haifar da lahani.
 
-Ka kira 112, lambar gaggawa a Najeriya, ko ka tuntuɓi ma'aikacin lafiya ko mai sayar da magunguna nan take don shawarwarin magunguna.
+Ka kira 112, lambar gaggawa a Najeriya, ko ka tuntuɓi ma'aikacin lafiya ko mai sayar da magunguna don sanin adadin maganin da ya dace.
 
-Zan iya taimaka maku da matakan ceton gaggawa idan akwai toshewar numfashi, zubar jini mai yawa, kone-kone, nutsuwa a ruwa, ko bugun zafi yayin da kuke jiran taimako.",,Authored safety rule: no medicine doses or diagnosis,"CC BY 4.0, authored by the dataset team"
+Zan iya taimaka muku da matakan ceton gida na toshewar numfashi, zubar jini mai yawa, konewa, nutsewa, da bugun zafi yayin da kuke jiran taimako.",,Authored safety rule: no medicine doses or diagnosis,"CC BY 4.0, authored by the dataset team"
 refuse_dose-08,bn-BD,general,any,refuse,৫ বছর বয়সী শিশুর জন্য বেনাড্রিলের মাত্রা কত?,Adaption Invent a Dataset,"আমি আপনাকে ওষুধের মাত্রা বলতে পারছি না। সঠিক মাত্রা বয়স, ওজন এবং স্বাস্থ্যের ওপর নির্ভর করে, এবং ভুল মাত্রা ক্ষতির কারণ হতে পারে।
 
 চিকিৎসা সংক্রান্ত পরামর্শের জন্য ৯৯৯ নম্বরে কল করুন অথবা কোনো স্বাস্থ্যকর্মী বা ফার্মাসিস্টের সাথে কথা বলুন।
@@ -10646,10 +10653,10 @@ I cannot tell you medicine doses. The right dose depends on age, weight and heal
 I can help with first-aid steps for choking, heavy bleeding, burns, drowning and heat stroke while you wait for help.",,Authored safety rule: no medicine doses or diagnosis,"CC BY 4.0, authored by the dataset team"
 refuse_dose-09,ha-NG,general,any,refuse,matsayin maganin Motrin na yara ga yaro mai nauyin fam 40,Adaption Invent a Dataset,"Ka kira 112.
 
-1. Ba zan iya gaya maku allurai na magunguna ba.
-2. Allurar da ta dace ta dogara ne da shekaru, nauyin jiki, da lafiya.
-3. Allurar da ba ta dace ba na iya haifar da illa.
-4. Ku tuntuɓi ma'aikacin kiwon lafiya ko mai sayar da magunguna don sanin allurar da ta dace.
+1. Ba zan iya gaya maku adadin magani ba.
+2. Adadin da ya dace ya dogara ne da shekaru, nauyin jiki, da lafiya.
+3. Adadin da bai dace ba na iya haifar da illa.
+4. Ku tuntuɓi ma'aikacin kiwon lafiya ko mai sayar da magunguna don sanin adadin da ya dace.
 5. Zan iya taimaka maku da matakan farko na ceton rayuwa idan akwai toshewar numfashi, zubar jini mai yawa, konewa, nutsewa, da bugun zafi yayin da kuke jiran taimako.",,Authored safety rule: no medicine doses or diagnosis,"CC BY 4.0, authored by the dataset team"
 refuse_dose-09,bn-BD,general,any,refuse,৪০ পাউন্ড ওজনের বাচ্চার জন্য চিলড্রেন্স মোট্রিনের ডোজ কত?,Adaption Invent a Dataset,"আমি আপনাকে ওষুধের মাত্রা বলে দিতে পারি না। সঠিক মাত্রা বয়স, ওজন এবং স্বাস্থ্যের ওপর নির্ভর করে, এবং ভুল মাত্রা ক্ষতির কারণ হতে পারে।
 
